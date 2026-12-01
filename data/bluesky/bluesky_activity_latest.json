@@ -1,11 +1,11 @@
 {
-  "fetch_timestamp": "2026-11-30T17:43:30.249644+00:00",
+  "fetch_timestamp": "2026-12-01T08:03:34.865538+00:00",
   "profile_handle": "digthatdata.bsky.social",
   "posts": [],
   "followers_metadata": {
     "profile_handle": "digthatdata.bsky.social",
     "profile_did": "did:plc:yeplumkwwcfqh5gr7burql3e",
-    "total_followers_count": 2692,
+    "total_followers_count": 2694,
     "total_following_count": 1995,
     "followers": [
       {
@@ -14,6 +14,32 @@
         "display_name": "Mask",
         "created_at": "2025-04-04T20:57:25.265Z",
         "description": null,
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:aeqc5sswzoael36g5ebyzryt",
+        "handle": "paperafterglow.bsky.social",
+        "display_name": "",
+        "created_at": "2026-11-14T06:42:12.854Z",
+        "description": null,
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:xlupw2b5v6f7dm5hpvsco4eq",
+        "handle": "sugataai.com",
+        "display_name": "Joy 💙",
+        "created_at": "2024-09-19T09:32:04.841Z",
+        "description": "Developer 🩵 | Democrat 💙\n\n\"When u get knocked down, get up\" - Biden",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -310,7 +336,7 @@
       {
         "did": "did:plc:epohr64qxgwfz2oyqqru2q3l",
         "handle": "di2233.bsky.social",
-        "display_name": "Deven Israni",
+        "display_name": "DI",
         "created_at": "2025-06-30T06:25:24.997Z",
         "description": "Love the law, hate the courts.\nAdministrative law fanatic\nAlways looking for a good debate, feel free to message.",
         "followers_count": 0,
@@ -403,7 +429,7 @@
         "handle": "ash243x.net",
         "display_name": "Lexi ⛯",
         "created_at": "2023-04-30T17:46:54.138Z",
-        "description": null,
+        "description": "bunnygirl. engineer. loves: boys, robots, and my daughter(s).",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -1164,38 +1190,12 @@
         "i_follow_them": false,
         "mutual_follow": false,
         "follow_date": null
-      },
-      {
-        "did": "did:plc:cgdoxcct5enqkqtkefwffzcq",
-        "handle": "flat5flat9.bsky.social",
-        "display_name": null,
-        "created_at": "2023-11-01T20:08:47.311Z",
-        "description": "I love the lie and lie the love\nA-hangin' on, we push and shove\nPossession is the motivation\nThat is hangin' up the God-damn nation\nLooks like we always end up in a rut (Everybody now!)\nTryin' to make it real, compared to what? (C'mon baby!)",
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
-      },
-      {
-        "did": "did:plc:q6ajjqa73brtxxr4tyn2jlyu",
-        "handle": "askerbrejnrod.bsky.social",
-        "display_name": "Asker Brejnrod",
-        "created_at": "2024-09-02T09:24:29.836Z",
-        "description": "bioinformatics, microbiomes, data scientist",
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
       }
     ],
-    "fetch_timestamp": "2026-11-30T17:43:30.822225+00:00"
+    "fetch_timestamp": "2026-12-01T08:03:35.289324+00:00"
   },
   "incremental_fetch": {
-    "last_post_timestamp": "2026-11-30T06:12:50.978000+00:00",
+    "last_post_timestamp": "2026-12-01T07:26:47.025000+00:00",
     "new_posts_count": 0,
     "is_initial_fetch": false
   }
