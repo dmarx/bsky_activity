@@ -1,11 +1,11 @@
 {
-  "fetch_timestamp": "2026-12-02T09:42:38.315653+00:00",
+  "fetch_timestamp": "2026-12-03T14:04:31.853348+00:00",
   "profile_handle": "digthatdata.bsky.social",
   "posts": [],
   "followers_metadata": {
     "profile_handle": "digthatdata.bsky.social",
     "profile_did": "did:plc:yeplumkwwcfqh5gr7burql3e",
-    "total_followers_count": 2695,
+    "total_followers_count": 2698,
     "total_following_count": 1995,
     "followers": [
       {
@@ -14,6 +14,32 @@
         "display_name": "Mask",
         "created_at": "2025-04-04T20:57:25.265Z",
         "description": null,
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:6wp6gbezujscqk7omrdlr7qe",
+        "handle": "dagas-gio.bsky.social",
+        "display_name": "Dagas Gio",
+        "created_at": "2026-11-28T20:02:35.260Z",
+        "description": "STEM, English, Greek tutor, e-ducator 🧑‍🏫🛜🧑‍💻 MSc Data Science, cognitive (neuro)science 🧠🧪 graduate researcher 📈🧑‍🔬 philosophy & history of sci&tech MSc BSc 📜 progressive neuroLGBTQ+ 🌈🧠🏳️‍⚧️ classical music 🎻 early adopter 🤖 computer-(&)-loving 🩷 person (cis man)",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:gtiydtetgfsqdqtrvw7dtmeg",
+        "handle": "moments2remember.link",
+        "display_name": "News to Remember",
+        "created_at": "2026-01-05T14:05:41.990Z",
+        "description": "Breaking U.S. news, politics and the stories behind the headlines. Independent reporting, historical context and verified updates.",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -52,7 +78,7 @@
         "handle": "sugataai.com",
         "display_name": "Joy 💙",
         "created_at": "2024-09-19T09:32:04.841Z",
-        "description": "Developer 🩵 | Democrat 💙\n\n\"When u get knocked down, get up\" - Biden",
+        "description": "Developer 🩵 | Democrat 💙\n\n\"When u get knocked down, get up\" - Biden\n\nhttps://sugataai.com/play\n\nAdult content creators,  please do not follow me 🙏🏻",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -1151,51 +1177,12 @@
         "i_follow_them": false,
         "mutual_follow": false,
         "follow_date": null
-      },
-      {
-        "did": "did:plc:yvnpvysjkaow3xun6227c67r",
-        "handle": "puffandretti.bsky.social",
-        "display_name": "Mark 🌊🌊🌊",
-        "created_at": "2024-11-06T13:37:21.211Z",
-        "description": "No Kings, No Oligarchs, Tax the rich at Eisenhower rates (91%) | 🇺🇦 | Previously in legal & scientific professions | 💙 in Texas | No DMs",
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
-      },
-      {
-        "did": "did:plc:3gxlxk3amjly6j2jraww3prf",
-        "handle": "bmasters.bsky.social",
-        "display_name": "Brandon M",
-        "created_at": "2024-10-25T05:47:41.047Z",
-        "description": "Tech. Facts > Narrative, Discussion > Echoes, Kindness > Legalists, Persistence > Dopamine. Equality for All obviously",
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
-      },
-      {
-        "did": "did:plc:u3xfjqlim3fro3tq2huhqa2h",
-        "handle": "blockrecursiveqm.bsky.social",
-        "display_name": "",
-        "created_at": "2025-12-08T19:23:07.090Z",
-        "description": null,
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
       }
     ],
-    "fetch_timestamp": "2026-12-02T09:42:38.702639+00:00"
+    "fetch_timestamp": "2026-12-03T14:04:32.699929+00:00"
   },
   "incremental_fetch": {
-    "last_post_timestamp": "2026-12-02T07:00:22.813000+00:00",
+    "last_post_timestamp": "2026-12-03T06:42:03.063000+00:00",
     "new_posts_count": 0,
     "is_initial_fetch": false
   }
