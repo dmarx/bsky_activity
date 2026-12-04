@@ -1,5 +1,5 @@
 {
-  "fetch_timestamp": "2026-12-04T09:22:56.692664+00:00",
+  "fetch_timestamp": "2026-12-04T20:02:47.811913+00:00",
   "profile_handle": "digthatdata.bsky.social",
   "posts": [],
   "followers_metadata": {
@@ -22,11 +22,11 @@
         "follow_date": null
       },
       {
-        "did": "did:plc:6wp6gbezujscqk7omrdlr7qe",
-        "handle": "dagas-gio.bsky.social",
-        "display_name": "Dagas Gio",
-        "created_at": "2026-11-28T20:02:35.260Z",
-        "description": "STEM, English, Greek tutor, e-ducator 🧑‍🏫🛜🧑‍💻 MSc Data Science, cognitive (neuro)science 🧠🧪 graduate researcher 📈🧑‍🔬 philosophy & history of sci&tech MSc BSc 📜 progressive neuroLGBTQ+ 🌈🧠🏳️‍⚧️ classical music 🎻 early adopter 🤖 computer-(&)-loving 🩷 person (cis man)",
+        "did": "did:plc:3ylyea6v5gljykiywnlhrp7s",
+        "handle": "sarahcoldobar1.bsky.social",
+        "display_name": "Dr Sarah Coldobar",
+        "created_at": "2026-12-04T14:26:23.755Z",
+        "description": "Being brave doesn't mean we aren't afraid; it means we keep going despite the fear.",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -35,11 +35,24 @@
         "follow_date": null
       },
       {
-        "did": "did:plc:gtiydtetgfsqdqtrvw7dtmeg",
-        "handle": "moments2remember.link",
-        "display_name": "News to Remember",
-        "created_at": "2026-01-05T14:05:41.990Z",
-        "description": "Breaking U.S. news, politics and the stories behind the headlines. Independent reporting, historical context and verified updates.",
+        "did": "did:plc:w3qn7uwczm57pbmot7a5uauz",
+        "handle": "sawulinda02.bsky.social",
+        "display_name": "Linda debby",
+        "created_at": "2026-12-04T12:06:27.958Z",
+        "description": "Am from Florida single no kids am here for friend and more",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:6wp6gbezujscqk7omrdlr7qe",
+        "handle": "dagas-gio.bsky.social",
+        "display_name": "Dagas Gio",
+        "created_at": "2026-11-28T20:02:35.260Z",
+        "description": "STEM, English, Greek tutor, e-ducator 🧑‍🏫🛜🧑‍💻 MSc Data Science, cognitive (neuro)science 🧠🧪 graduate researcher 📈🧑‍🔬 philosophy & history of sci&tech MSc BSc 📜 progressive neuroLGBTQ+ 🌈🧠🏳️‍⚧️ classical music 🎻 early adopter 🤖 computer-(&)-loving 🩷 person (cis man)",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -78,7 +91,7 @@
         "handle": "sugataai.com",
         "display_name": "Joy 💙",
         "created_at": "2024-09-19T09:32:04.841Z",
-        "description": "Developer 🩵 | Democrat 💙\n\n\"When u get knocked down, get up\" - Biden\n\nhttps://sugataai.com/play 🪅♟️",
+        "description": "Developer 🩵 | Democrat 💙\n\n\"When u get knocked down, get up\" - Biden\n\nhttps://sugataai.com/play 🪅♟️⚽",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -222,19 +235,6 @@
         "display_name": "Awiros",
         "created_at": "2026-11-05T10:01:43.765Z",
         "description": "Vision AI for the physical world. For teams that inspect, secure and operate at any scale.\naura.awiros.com · awiros.com",
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
-      },
-      {
-        "did": "did:plc:x3ffzomgojiubynvfx3co5ly",
-        "handle": "58bugeye.bsky.social",
-        "display_name": "BlueDream",
-        "created_at": "2024-11-10T14:36:11.519Z",
-        "description": "POLITICALLY INDEPENDENT | PRO-DEMOCRACY | ANTI FASCIST | LAW & ORDER | CLIMATE CHANGE | PRO-CHOICE | GUN REFORM | RESIST | FUCK PUTIN | 🌊🌊🌊🌊🌊🌊🌊🌊\n\nBlueDream @58bugeye on Twitter",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -1179,10 +1179,10 @@
         "follow_date": null
       }
     ],
-    "fetch_timestamp": "2026-12-04T09:22:58.501862+00:00"
+    "fetch_timestamp": "2026-12-04T20:02:48.484439+00:00"
   },
   "incremental_fetch": {
-    "last_post_timestamp": "2026-12-04T02:35:48.160000+00:00",
+    "last_post_timestamp": "2026-12-04T19:40:32.189000+00:00",
     "new_posts_count": 0,
     "is_initial_fetch": false
   }
