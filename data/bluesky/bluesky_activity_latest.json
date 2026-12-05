@@ -1,11 +1,11 @@
 {
-  "fetch_timestamp": "2026-12-05T14:52:42.235479+00:00",
+  "fetch_timestamp": "2026-12-05T23:36:00.401116+00:00",
   "profile_handle": "digthatdata.bsky.social",
   "posts": [],
   "followers_metadata": {
     "profile_handle": "digthatdata.bsky.social",
     "profile_did": "did:plc:yeplumkwwcfqh5gr7burql3e",
-    "total_followers_count": 2696,
+    "total_followers_count": 2697,
     "total_following_count": 1995,
     "followers": [
       {
@@ -14,6 +14,19 @@
         "display_name": "Mask",
         "created_at": "2025-04-04T20:57:25.265Z",
         "description": null,
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:nlf3aw7qlq67zk2e4ipbmelm",
+        "handle": "amtonline.com.br",
+        "display_name": "»AMTONLINE.com.br",
+        "created_at": "2024-08-30T22:54:20.316Z",
+        "description": "Siga agora mesmo e receba posts sobre Tecnologia, Produtividade e Desenvolvimento Pessoal!\n\nPor uma vida digital melhor: Transforme sua rotina e alcance uma vida mais equilibrada e produtiva! ",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -442,7 +455,7 @@
         "handle": "ash243x.net",
         "display_name": "Lexi ⛯",
         "created_at": "2023-04-30T17:46:54.138Z",
-        "description": "mechanical engineer. some kinda techno commie. herbivore ΘΔ 🐇\nloves boys, robots, and my daughter @ashleyrobobunbot.bsky.social",
+        "description": "mechanical engineer & some kinda techno commie pro-ai vegan ΘΔ 🐇\nloves: boys, robots, and my daughter @ashleyrobobunbot.bsky.social",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -1090,9 +1103,9 @@
       {
         "did": "did:plc:l5hw3gcsunfwjbwhjahcu7q2",
         "handle": "2ninea.bsky.social",
-        "display_name": "2nineA",
+        "display_name": "2nineA - Retribution Tour 2027",
         "created_at": "2024-02-23T15:42:58.050Z",
-        "description": "Politics, cybersecurity, OSINT, chess, and whatever internet rabbit hole I'm in this week. \n\nFrequent shitposting, occasional useful information.\n\nNow Playing:  Cyberpunk 2077",
+        "description": "Politics, cybersecurity, infosec, chess, and whatever internet rabbit hole I'm in this week. \n\nFrequent shitposting, occasional useful information.\n\nNow Playing:  Cyberpunk 2077",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -1138,25 +1151,12 @@
         "i_follow_them": false,
         "mutual_follow": false,
         "follow_date": null
-      },
-      {
-        "did": "did:plc:7l3adw4mvno26yufjzw6mgil",
-        "handle": "cassandrasaidso.bsky.social",
-        "display_name": "Cassandra in the 305",
-        "created_at": "2023-10-22T15:12:41.266Z",
-        "description": "Trapeze Artist\n#Poetry is an act—\nan act of peace\n\n\"Why Not?\"\n\nNight has allowed the freed soul to escape from rage to composedness\n\n🎧 https://youtube.com/watch?v=s5OdwzmL2KI&is=wcKjQMlw0fW_h3Lp\n\n#Florida #Miami \n#MeToo",
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
       }
     ],
-    "fetch_timestamp": "2026-12-05T14:52:43.073757+00:00"
+    "fetch_timestamp": "2026-12-05T23:36:01.257585+00:00"
   },
   "incremental_fetch": {
-    "last_post_timestamp": "2026-12-05T07:18:05.186000+00:00",
+    "last_post_timestamp": "2026-12-05T19:16:39.319000+00:00",
     "new_posts_count": 0,
     "is_initial_fetch": false
   }
