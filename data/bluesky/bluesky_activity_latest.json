@@ -1,11 +1,11 @@
 {
-  "fetch_timestamp": "2026-12-04T20:02:47.811913+00:00",
+  "fetch_timestamp": "2026-12-05T05:06:47.780357+00:00",
   "profile_handle": "digthatdata.bsky.social",
   "posts": [],
   "followers_metadata": {
     "profile_handle": "digthatdata.bsky.social",
     "profile_did": "did:plc:yeplumkwwcfqh5gr7burql3e",
-    "total_followers_count": 2697,
+    "total_followers_count": 2696,
     "total_following_count": 1995,
     "followers": [
       {
@@ -14,32 +14,6 @@
         "display_name": "Mask",
         "created_at": "2025-04-04T20:57:25.265Z",
         "description": null,
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
-      },
-      {
-        "did": "did:plc:3ylyea6v5gljykiywnlhrp7s",
-        "handle": "sarahcoldobar1.bsky.social",
-        "display_name": "Dr Sarah Coldobar",
-        "created_at": "2026-12-04T14:26:23.755Z",
-        "description": "Being brave doesn't mean we aren't afraid; it means we keep going despite the fear.",
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
-      },
-      {
-        "did": "did:plc:w3qn7uwczm57pbmot7a5uauz",
-        "handle": "sawulinda02.bsky.social",
-        "display_name": "Linda debby",
-        "created_at": "2026-12-04T12:06:27.958Z",
-        "description": "Am from Florida single no kids am here for friend and more",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -1179,10 +1153,10 @@
         "follow_date": null
       }
     ],
-    "fetch_timestamp": "2026-12-04T20:02:48.484439+00:00"
+    "fetch_timestamp": "2026-12-05T05:06:48.573881+00:00"
   },
   "incremental_fetch": {
-    "last_post_timestamp": "2026-12-04T19:40:32.189000+00:00",
+    "last_post_timestamp": "2026-12-05T04:47:13.140000+00:00",
     "new_posts_count": 0,
     "is_initial_fetch": false
   }
