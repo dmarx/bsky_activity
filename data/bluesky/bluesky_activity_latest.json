@@ -1,5 +1,5 @@
 {
-  "fetch_timestamp": "2026-12-05T05:06:47.780357+00:00",
+  "fetch_timestamp": "2026-12-05T14:52:42.235479+00:00",
   "profile_handle": "digthatdata.bsky.social",
   "posts": [],
   "followers_metadata": {
@@ -14,6 +14,19 @@
         "display_name": "Mask",
         "created_at": "2025-04-04T20:57:25.265Z",
         "description": null,
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:3k5kweas2uib3ewd6kw677ir",
+        "handle": "tkerhughes.bsky.social",
+        "display_name": "Teresa",
+        "created_at": "2024-11-14T12:20:32.409Z",
+        "description": "Interested in art, literacy, photography, science, medicine, education, environmental awareness & needlework. Married, parent of 3, daughter of an Air Force engineer & a nurse. Not a fan of crass language.",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -1079,7 +1092,7 @@
         "handle": "2ninea.bsky.social",
         "display_name": "2nineA",
         "created_at": "2024-02-23T15:42:58.050Z",
-        "description": "Politics, cybersecurity, OSINT, chess, and whatever internet rabbit hole I'm in this week. \n\nFrequent shitposting, occasional useful information.\n\nNow Playing:  Baldur's Gate III",
+        "description": "Politics, cybersecurity, OSINT, chess, and whatever internet rabbit hole I'm in this week. \n\nFrequent shitposting, occasional useful information.\n\nNow Playing:  Cyberpunk 2077",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -1138,25 +1151,12 @@
         "i_follow_them": false,
         "mutual_follow": false,
         "follow_date": null
-      },
-      {
-        "did": "did:plc:3s7lryyc7ti33bkxwbmp3gbz",
-        "handle": "bonniegray372.bsky.social",
-        "display_name": "Bonnie",
-        "created_at": "2026-10-28T20:07:48.868Z",
-        "description": "❤️💋",
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
       }
     ],
-    "fetch_timestamp": "2026-12-05T05:06:48.573881+00:00"
+    "fetch_timestamp": "2026-12-05T14:52:43.073757+00:00"
   },
   "incremental_fetch": {
-    "last_post_timestamp": "2026-12-05T04:47:13.140000+00:00",
+    "last_post_timestamp": "2026-12-05T07:18:05.186000+00:00",
     "new_posts_count": 0,
     "is_initial_fetch": false
   }
