@@ -1,5 +1,5 @@
 {
-  "fetch_timestamp": "2026-12-06T04:46:26.726041+00:00",
+  "fetch_timestamp": "2026-12-06T14:51:29.697905+00:00",
   "profile_handle": "digthatdata.bsky.social",
   "posts": [],
   "followers_metadata": {
@@ -22,11 +22,11 @@
         "follow_date": null
       },
       {
-        "did": "did:plc:xn5udgvtz74pys5k74o4ong5",
-        "handle": "joelosteen407.bsky.social",
-        "display_name": "Joel Osteen",
-        "created_at": "2026-12-06T00:52:19.154Z",
-        "description": "The office account of Joel Osteen.",
+        "did": "did:plc:osnbkqadybnhx3lcl7es4llh",
+        "handle": "sandrakate10136.bsky.social",
+        "display_name": "",
+        "created_at": "2026-12-05T20:49:29.154Z",
+        "description": null,
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -352,19 +352,6 @@
         "display_name": "Paul Halpern",
         "created_at": "2023-08-27T00:49:21.821Z",
         "description": "Physicist and Science Writer. Author of nineteen books, most recently THE GREAT ATOM DEBATE: ERNST MACH, LUDWIG BOLTZMANN, AND THE BATTLE FOR THE ESSENCE OF REALITY https://greatatomdebate.com/",
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
-      },
-      {
-        "did": "did:plc:xaxa2ufbh55a2veq7oinqfwi",
-        "handle": "pa-dev.bsky.social",
-        "display_name": "PA Ulander",
-        "created_at": "2025-08-02T14:30:21.164Z",
-        "description": "Full Snack Developer\nOnce got code to run on the first try\nHighly trained in fika breaks ☕🧁 \n\n🛠️ #Dev  🐧 #Linux\n\nhttps://github.com/pa-ulander\nhttps://linkedin.com/in/paulander/\n\n📍Stockholm, Sweden 🇸🇪",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -1166,10 +1153,10 @@
         "follow_date": null
       }
     ],
-    "fetch_timestamp": "2026-12-06T04:46:27.295723+00:00"
+    "fetch_timestamp": "2026-12-06T14:51:30.154605+00:00"
   },
   "incremental_fetch": {
-    "last_post_timestamp": "2026-12-06T04:06:39.336000+00:00",
+    "last_post_timestamp": "2026-12-06T09:20:19.715000+00:00",
     "new_posts_count": 0,
     "is_initial_fetch": false
   }
