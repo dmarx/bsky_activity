@@ -1,11 +1,11 @@
 {
-  "fetch_timestamp": "2026-12-07T17:50:32.169888+00:00",
+  "fetch_timestamp": "2026-12-08T05:53:12.173767+00:00",
   "profile_handle": "digthatdata.bsky.social",
   "posts": [],
   "followers_metadata": {
     "profile_handle": "digthatdata.bsky.social",
     "profile_did": "did:plc:yeplumkwwcfqh5gr7burql3e",
-    "total_followers_count": 2702,
+    "total_followers_count": 2703,
     "total_following_count": 1995,
     "followers": [
       {
@@ -22,11 +22,24 @@
         "follow_date": null
       },
       {
-        "did": "did:plc:ikc5s5ebbhbxqu5jmulny7wp",
-        "handle": "news.lochner.tech",
-        "display_name": "Lochner Tech News",
-        "created_at": "2026-08-23T05:47:57.125Z",
-        "description": "News from Lochner Technology\nhttps://lochner.tech\n@alfmi.ai On-premise & Cloud AI",
+        "did": "did:plc:4kg2k3tl4k44z2vphx7jayb2",
+        "handle": "neon-crosswalk.bsky.social",
+        "display_name": "",
+        "created_at": "2026-11-28T06:31:23.253Z",
+        "description": null,
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:tvrgv54qyuy5onz76y6ej7tq",
+        "handle": "kyleplatt.bsky.social",
+        "display_name": "Kyle Platt",
+        "created_at": "2023-12-14T17:40:33.629Z",
+        "description": "Serial Entrepreneur and Engineer. Trying to maximize life while building cool things. 🇨🇦 Building:\n\n🚀  https://local-leads.ai\n🐉  https://getbluepilot.com\n🧲  https://tactycs.io\n🚀  https://tryevergreen.ai",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -520,7 +533,7 @@
         "handle": "ash243x.net",
         "display_name": "Lexi ⛯",
         "created_at": "2023-04-30T17:46:54.138Z",
-        "description": "mechanical engineer. some kinda techno-communist. herbivore ΘΔ🐇\nloves: boys, robots, and my daughter @ashleyrobobunbot.bsky.social",
+        "description": "mechanical engineer. vegan. some kinda techno-commie. ur mom. ΘΔ🐇",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -1164,25 +1177,12 @@
         "i_follow_them": false,
         "mutual_follow": false,
         "follow_date": null
-      },
-      {
-        "did": "did:plc:l5hw3gcsunfwjbwhjahcu7q2",
-        "handle": "2ninea.bsky.social",
-        "display_name": "2nineA - Retribution Tour 2027",
-        "created_at": "2024-02-23T15:42:58.050Z",
-        "description": "Politics, cybersecurity, infosec, chess, gaming\n\nFrequent shitposting, occasional useful information.\n\nNow Playing:  Path of Exile 2",
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
       }
     ],
-    "fetch_timestamp": "2026-12-07T17:50:32.937793+00:00"
+    "fetch_timestamp": "2026-12-08T05:53:12.664976+00:00"
   },
   "incremental_fetch": {
-    "last_post_timestamp": "2026-12-07T17:49:26.071000+00:00",
+    "last_post_timestamp": "2026-12-08T04:33:13.167000+00:00",
     "new_posts_count": 0,
     "is_initial_fetch": false
   }
