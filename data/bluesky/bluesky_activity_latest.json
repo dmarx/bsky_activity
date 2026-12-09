@@ -1,11 +1,11 @@
 {
-  "fetch_timestamp": "2026-12-08T17:24:41.193079+00:00",
+  "fetch_timestamp": "2026-12-09T03:00:30.905759+00:00",
   "profile_handle": "digthatdata.bsky.social",
   "posts": [],
   "followers_metadata": {
     "profile_handle": "digthatdata.bsky.social",
     "profile_did": "did:plc:yeplumkwwcfqh5gr7burql3e",
-    "total_followers_count": 2703,
+    "total_followers_count": 2704,
     "total_following_count": 1995,
     "followers": [
       {
@@ -14,6 +14,32 @@
         "display_name": "Mask",
         "created_at": "2025-04-04T20:57:25.265Z",
         "description": null,
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:4f3z2iqqesd4c7s47h24bzci",
+        "handle": "johnbillydawson.bsky.social",
+        "display_name": null,
+        "created_at": "2026-12-02T11:48:03.454Z",
+        "description": null,
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:4x3q5se3c2bmqy46jl5rzjez",
+        "handle": "theworksla.bsky.social",
+        "display_name": "Omar Ureta | theworksla",
+        "created_at": "2024-02-12T19:39:31.596Z",
+        "description": "🗺️ Maps, dataviz & design | From LA to wherever the data takes us\n🧙🏻‍♂️ Founder of theworksLA\n🔭 Amateur astronomer & 🎹 synthwave enthusiast",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -105,19 +131,6 @@
         "display_name": "",
         "created_at": "2026-12-05T20:49:29.154Z",
         "description": null,
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
-      },
-      {
-        "did": "did:plc:nlf3aw7qlq67zk2e4ipbmelm",
-        "handle": "amtonline.com.br",
-        "display_name": "»AMTONLINE.com.br",
-        "created_at": "2024-08-30T22:54:20.316Z",
-        "description": "Siga agora mesmo e receba posts sobre Tecnologia, Produtividade e Desenvolvimento Pessoal!\n\nPor uma vida digital melhor: Transforme sua rotina e alcance uma vida mais equilibrada e produtiva! ",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -1179,10 +1192,10 @@
         "follow_date": null
       }
     ],
-    "fetch_timestamp": "2026-12-08T17:24:41.676585+00:00"
+    "fetch_timestamp": "2026-12-09T03:00:31.351226+00:00"
   },
   "incremental_fetch": {
-    "last_post_timestamp": "2026-12-08T04:33:13.167000+00:00",
+    "last_post_timestamp": "2026-12-08T22:53:15.413000+00:00",
     "new_posts_count": 0,
     "is_initial_fetch": false
   }
