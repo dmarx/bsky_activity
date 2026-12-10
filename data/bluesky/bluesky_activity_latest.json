@@ -1,5 +1,5 @@
 {
-  "fetch_timestamp": "2026-12-09T19:37:36.015697+00:00",
+  "fetch_timestamp": "2026-12-10T11:58:33.901915+00:00",
   "profile_handle": "digthatdata.bsky.social",
   "posts": [],
   "followers_metadata": {
@@ -14,6 +14,19 @@
         "display_name": "Mask",
         "created_at": "2025-04-04T20:57:25.265Z",
         "description": null,
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:4mkgiyxsvp5xwm7osdzovtbc",
+        "handle": "rfamerica.bsky.social",
+        "display_name": "Radio Free America",
+        "created_at": "2024-11-14T15:24:55.272Z",
+        "description": "Resistance Radio!",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -66,19 +79,6 @@
         "display_name": "Omar Ureta | theworksla",
         "created_at": "2024-02-12T19:39:31.596Z",
         "description": "🗺️ Maps, dataviz & design | From LA to wherever the data takes us\n🧙🏻‍♂️ Founder of theworksLA\n🔭 Amateur astronomer & 🎹 synthwave enthusiast",
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
-      },
-      {
-        "did": "did:plc:4kg2k3tl4k44z2vphx7jayb2",
-        "handle": "neon-crosswalk.bsky.social",
-        "display_name": "",
-        "created_at": "2026-11-28T06:31:23.253Z",
-        "description": null,
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -1177,25 +1177,12 @@
         "i_follow_them": false,
         "mutual_follow": false,
         "follow_date": null
-      },
-      {
-        "did": "did:plc:6r4quvrrhhumogwetzwzj7qf",
-        "handle": "dominar16.bsky.social",
-        "display_name": "Dominar",
-        "created_at": "2025-04-08T09:27:39.664Z",
-        "description": "post 'sky <City>' for sun and moon times, and moon phase, for today\npost 'air <City>' for air quality now\npost 'iss <City>' for next ISS pass, with a sky chart",
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
       }
     ],
-    "fetch_timestamp": "2026-12-09T19:37:36.709071+00:00"
+    "fetch_timestamp": "2026-12-10T11:58:34.767138+00:00"
   },
   "incremental_fetch": {
-    "last_post_timestamp": "2026-12-09T19:23:03.008000+00:00",
+    "last_post_timestamp": "2026-12-10T03:28:16.604000+00:00",
     "new_posts_count": 0,
     "is_initial_fetch": false
   }
