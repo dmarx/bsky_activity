@@ -1,11 +1,11 @@
 {
-  "fetch_timestamp": "2026-12-10T11:58:33.901915+00:00",
+  "fetch_timestamp": "2026-12-11T05:13:28.492026+00:00",
   "profile_handle": "digthatdata.bsky.social",
   "posts": [],
   "followers_metadata": {
     "profile_handle": "digthatdata.bsky.social",
     "profile_did": "did:plc:yeplumkwwcfqh5gr7burql3e",
-    "total_followers_count": 2706,
+    "total_followers_count": 2707,
     "total_following_count": 1995,
     "followers": [
       {
@@ -14,6 +14,32 @@
         "display_name": "Mask",
         "created_at": "2025-04-04T20:57:25.265Z",
         "description": null,
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:t7623yttqhj6p327zgdrpere",
+        "handle": "therealitynetwork.bsky.social",
+        "display_name": "RealityNet",
+        "created_at": "2026-02-01T13:33:40.691Z",
+        "description": "We are building a global truth layer for the internet\nwww.realitynet.xyz https://discord.gg/eRTSsJHSxY",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:6tpqvbeoavmxy4ply7uwkqur",
+        "handle": "atrubek.bsky.social",
+        "display_name": "Anne Trubek",
+        "created_at": "2023-08-04T01:19:53.591Z",
+        "description": "founder & publisher, Belt Publishing. author.  In Pittsburgh. https://notesfromasmallpress.substack.com\n\nBelt Publishing: beltpublishing.com",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -39,19 +65,6 @@
         "handle": "mcincolo.bsky.social",
         "display_name": "",
         "created_at": "2024-11-09T20:53:21.516Z",
-        "description": null,
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
-      },
-      {
-        "did": "did:plc:yjxxtjuyogj2f4qrektd2ytv",
-        "handle": "masoncorrigan2662.bsky.social",
-        "display_name": "",
-        "created_at": "2026-12-09T09:31:58.858Z",
         "description": null,
         "followers_count": 0,
         "follows_count": 0,
@@ -386,19 +399,6 @@
         "follow_date": null
       },
       {
-        "did": "did:plc:dwmfjcwj2elt4uiggvwsgdvt",
-        "handle": "lizzy2016.bsky.social",
-        "display_name": "Lizzy For Democracy",
-        "created_at": "2024-11-16T12:08:16.511Z",
-        "description": "Proud Liberal 💙 Vote Blue and Save Democracy 💙 Serve as a Trustee for local public library - we must have a literate and educated society. Pro-Choice and Resister. Anti fascism. Traveler - believe there is joy in the journey.",
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
-      },
-      {
         "did": "did:plc:bv6rh6gxdcx5q3y6x6b5qwcl",
         "handle": "kareemsoliman.bsky.social",
         "display_name": "Kareem Soliman",
@@ -572,7 +572,7 @@
         "handle": "ash243x.net",
         "display_name": "Lexi ⛯",
         "created_at": "2023-04-30T17:46:54.138Z",
-        "description": "mechanical engineer. some kinda techno-communist. herbivore ΘΔ🐇\n(aromantic, but open to flirting/objectification)",
+        "description": "mechanical engineer. eldest daughter. bisexual. herbivore ΘΔ🐇",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -690,19 +690,6 @@
         "display_name": "Geek Ts",
         "created_at": "2026-11-06T15:52:04.372Z",
         "description": "Great lines from science, philosophy and literature. Some end up on shirts: geek-ts.com",
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
-      },
-      {
-        "did": "did:plc:h6sqe3xmuhhntum4mvwpwvpn",
-        "handle": "monahijazi.bsky.social",
-        "display_name": "𝑴𝒐𝒏𝒂 𝑯𝒊𝒋𝒂𝒛𝒊 🇵🇸🫒𝑰𝒏 𝑮𝒂𝒛𝒂",
-        "created_at": "2024-07-14T08:20:42.505Z",
-        "description": "Gaza 🇵🇸 MoM of 3 Kids\n\n​I am a single Mom, and right now, a fragile tent is the only roof we have over our heads. Every day is a battle for basic survival  💔",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -1164,25 +1151,12 @@
         "i_follow_them": false,
         "mutual_follow": false,
         "follow_date": null
-      },
-      {
-        "did": "did:plc:452oy63teuuti55dalvobgla",
-        "handle": "neonexe.digital",
-        "display_name": "NEON.EXE - Music",
-        "created_at": "2026-04-21T15:37:03.954Z",
-        "description": "SIGNAL STATUS: ACTIVE\n\nDigital-to-analog bridge. Machine logic meeting organic sentiment. Neural dialogues & synth soundscapes. Protocol initialized.\n\nhttps://www.youtube.com/playlist?list=PLbwFbItt0v81Pnu1LSKrPvWgo-rZ0TR1r\n\n#MusicSky #NEON_EXE #Synthwave",
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
       }
     ],
-    "fetch_timestamp": "2026-12-10T11:58:34.767138+00:00"
+    "fetch_timestamp": "2026-12-11T05:13:29.136726+00:00"
   },
   "incremental_fetch": {
-    "last_post_timestamp": "2026-12-10T03:28:16.604000+00:00",
+    "last_post_timestamp": "2026-12-11T02:39:24.971000+00:00",
     "new_posts_count": 0,
     "is_initial_fetch": false
   }
