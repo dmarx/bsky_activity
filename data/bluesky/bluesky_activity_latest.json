@@ -1,5 +1,5 @@
 {
-  "fetch_timestamp": "2026-12-11T22:39:49.223101+00:00",
+  "fetch_timestamp": "2026-12-12T12:55:08.971723+00:00",
   "profile_handle": "digthatdata.bsky.social",
   "posts": [],
   "followers_metadata": {
@@ -91,19 +91,6 @@
         "handle": "mcincolo.bsky.social",
         "display_name": "",
         "created_at": "2024-11-09T20:53:21.516Z",
-        "description": null,
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
-      },
-      {
-        "did": "did:plc:4f3z2iqqesd4c7s47h24bzci",
-        "handle": "johnbillydawson.bsky.social",
-        "display_name": null,
-        "created_at": "2026-12-02T11:48:03.454Z",
         "description": null,
         "followers_count": 0,
         "follows_count": 0,
@@ -585,7 +572,7 @@
         "handle": "ash243x.net",
         "display_name": "Lexi ⛯",
         "created_at": "2023-04-30T17:46:54.138Z",
-        "description": "mechanical engineer. eldest daughter. bisexual. herbivore ΘΔ🐇",
+        "description": "mechanical engineer. some kinda techno-commie. ur mom. vegan. ΘΔ🐇",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -1153,10 +1140,10 @@
         "follow_date": null
       }
     ],
-    "fetch_timestamp": "2026-12-11T22:39:50.108389+00:00"
+    "fetch_timestamp": "2026-12-12T12:55:09.961274+00:00"
   },
   "incremental_fetch": {
-    "last_post_timestamp": "2026-12-11T22:09:26.640000+00:00",
+    "last_post_timestamp": "2026-12-12T06:59:06.942000+00:00",
     "new_posts_count": 0,
     "is_initial_fetch": false
   }
