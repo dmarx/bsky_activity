@@ -1,11 +1,11 @@
 {
-  "fetch_timestamp": "2026-12-14T02:52:58.265708+00:00",
+  "fetch_timestamp": "2026-12-14T23:50:56.000090+00:00",
   "profile_handle": "digthatdata.bsky.social",
   "posts": [],
   "followers_metadata": {
     "profile_handle": "digthatdata.bsky.social",
     "profile_did": "did:plc:yeplumkwwcfqh5gr7burql3e",
-    "total_followers_count": 2717,
+    "total_followers_count": 2718,
     "total_following_count": 1995,
     "followers": [
       {
@@ -22,10 +22,10 @@
         "follow_date": null
       },
       {
-        "did": "did:plc:rqko6b66lxt5gw5mdmnpl5ri",
-        "handle": "spirobuba.bsky.social",
+        "did": "did:plc:wtpdvegvw2xwubiftjqlgxed",
+        "handle": "sassy-molassy.bsky.social",
         "display_name": "",
-        "created_at": "2026-09-26T20:25:41.377Z",
+        "created_at": "2024-12-03T21:50:47.907Z",
         "description": null,
         "followers_count": 0,
         "follows_count": 0,
@@ -35,10 +35,10 @@
         "follow_date": null
       },
       {
-        "did": "did:plc:gej5m7iqlibwb7ftxmehn4pa",
-        "handle": "nellysharonn.bsky.social",
+        "did": "did:plc:rqko6b66lxt5gw5mdmnpl5ri",
+        "handle": "spirobuba.bsky.social",
         "display_name": "",
-        "created_at": "2026-12-13T21:46:16.861Z",
+        "created_at": "2026-09-26T20:25:41.377Z",
         "description": null,
         "followers_count": 0,
         "follows_count": 0,
@@ -702,7 +702,7 @@
         "handle": "ash243x.net",
         "display_name": "Lexi ⛯",
         "created_at": "2023-04-30T17:46:54.138Z",
-        "description": "mechanical engineer. vegan. some kinda techno-commie. mom. ΘΔ🐇🏳️‍⚧️",
+        "description": "mechanical engineer 🏳️‍⚧️ ΘΔ🐇 ⓥ",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -1114,19 +1114,6 @@
         "follow_date": null
       },
       {
-        "did": "did:plc:x3xqnf452ytcso47ossxzli3",
-        "handle": "janelle96.bsky.social",
-        "display_name": "",
-        "created_at": "2026-11-06T06:24:25.465Z",
-        "description": null,
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
-      },
-      {
         "did": "did:plc:6wrn7zf476yxuw7v7bvfquvh",
         "handle": "democracyhere.bsky.social",
         "display_name": "@DemocracyHere",
@@ -1151,25 +1138,12 @@
         "i_follow_them": false,
         "mutual_follow": false,
         "follow_date": null
-      },
-      {
-        "did": "did:plc:qq745vbopq65jt3ffee6445b",
-        "handle": "bigjerry1121.bsky.social",
-        "display_name": "BigJerry1121",
-        "created_at": "2024-10-28T05:02:35.241Z",
-        "description": "Looking for interesting posts and building a community here. I never used that fascist hellscape, formerly known as twitter, owned by the Nazi scumbag.\n\nAny trolls, bigots, rightoids, bots, AI, MAGAts, bootlickers, and fascists will be blocked immediately.",
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
       }
     ],
-    "fetch_timestamp": "2026-12-14T02:52:59.159301+00:00"
+    "fetch_timestamp": "2026-12-14T23:50:56.910326+00:00"
   },
   "incremental_fetch": {
-    "last_post_timestamp": "2026-12-13T23:53:14.609000+00:00",
+    "last_post_timestamp": "2026-12-14T19:59:37.637000+00:00",
     "new_posts_count": 0,
     "is_initial_fetch": false
   }
