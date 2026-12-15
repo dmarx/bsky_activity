@@ -1,11 +1,11 @@
 {
-  "fetch_timestamp": "2026-12-14T23:50:56.000090+00:00",
+  "fetch_timestamp": "2026-12-15T17:32:21.521158+00:00",
   "profile_handle": "digthatdata.bsky.social",
   "posts": [],
   "followers_metadata": {
     "profile_handle": "digthatdata.bsky.social",
     "profile_did": "did:plc:yeplumkwwcfqh5gr7burql3e",
-    "total_followers_count": 2718,
+    "total_followers_count": 2720,
     "total_following_count": 1995,
     "followers": [
       {
@@ -14,6 +14,32 @@
         "display_name": "Mask",
         "created_at": "2025-04-04T20:57:25.265Z",
         "description": null,
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:lzye457wdnpflbknxzx264ry",
+        "handle": "steinberg.nu",
+        "display_name": "Lior Steinberg",
+        "created_at": "2024-03-13T13:52:24.718Z",
+        "description": "Planning cities that make people smile; \nCo-founder @ humankind\n\nAuthor of The Car That Wanted to be a Bike: http://humankind.city/car\n\n📍 Rotterdam, The Netherlands",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:yvayitn2ghskrapka5acnwsp",
+        "handle": "trashedcoast.bsky.social",
+        "display_name": "trashedcoast",
+        "created_at": "2023-09-07T20:43:08.229Z",
+        "description": "I'm just out here havin' a good one",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -362,7 +388,7 @@
       {
         "did": "did:plc:xlupw2b5v6f7dm5hpvsco4eq",
         "handle": "sugataai.com",
-        "display_name": "Joy 💙",
+        "display_name": "Joy",
         "created_at": "2024-09-19T09:32:04.841Z",
         "description": "Developer 🩵 | Democrat 💙\n\n\"When u get knocked down, get up\" - Biden\n\nhttps://sugataai.com/play 🪅♟️⚽",
         "followers_count": 0,
@@ -1040,7 +1066,7 @@
         "handle": "khacn.bsky.social",
         "display_name": "KharYsma Coins (KHACN)",
         "created_at": "2026-11-07T11:46:08.563Z",
-        "description": "KHACN, utility token of the KharYsma art ecosystem, coming to Base on 15 Dec 2026 (public auction 14:00 UTC, moved from 1 Dec), bridged 1:1 from Ethereum (reserve provable on-chain). Official url of the project https://startarcoins.com",
+        "description": "KHACN, utility token of the KharYsma art ecosystem, now LIVE on Base, bridged 1:1 from Ethereum (reserve provable on-chain). Automated account run by the project: data posts, launch news, answers to mentions. The team never DMs first and never asks for a r",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -1112,38 +1138,12 @@
         "i_follow_them": false,
         "mutual_follow": false,
         "follow_date": null
-      },
-      {
-        "did": "did:plc:6wrn7zf476yxuw7v7bvfquvh",
-        "handle": "democracyhere.bsky.social",
-        "display_name": "@DemocracyHere",
-        "created_at": "2023-10-03T14:25:07.126Z",
-        "description": "💙Democrat on a mission to fight the right!💙Stand with Ukraine🇺🇦💙Animal Rescuer🐕‍🦺🐈‍⬛. 💙LBGTQIA Ally🌈\n💙No bio-No posts=No follow💙\n🚫Crypto🚫DM🚫Smut-🚫Go Fund Yourself💙       💙VOTE💙\n💙Inflation is temporary-Fascism is permanent!💙impeachtherapist💙\n#Blues",
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
-      },
-      {
-        "did": "did:plc:vzagaqx6vie7vql6l4x5o3kc",
-        "handle": "research-quotes.bsky.social",
-        "display_name": null,
-        "created_at": "2026-10-29T14:50:51.169Z",
-        "description": "Probably approximately correct",
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
       }
     ],
-    "fetch_timestamp": "2026-12-14T23:50:56.910326+00:00"
+    "fetch_timestamp": "2026-12-15T17:32:22.477081+00:00"
   },
   "incremental_fetch": {
-    "last_post_timestamp": "2026-12-14T19:59:37.637000+00:00",
+    "last_post_timestamp": "2026-12-15T17:29:43.599000+00:00",
     "new_posts_count": 0,
     "is_initial_fetch": false
   }
