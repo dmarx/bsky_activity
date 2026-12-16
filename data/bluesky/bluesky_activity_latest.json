@@ -1,11 +1,11 @@
 {
-  "fetch_timestamp": "2026-12-16T08:14:24.153321+00:00",
+  "fetch_timestamp": "2026-12-16T20:33:21.595883+00:00",
   "profile_handle": "digthatdata.bsky.social",
   "posts": [],
   "followers_metadata": {
     "profile_handle": "digthatdata.bsky.social",
     "profile_did": "did:plc:yeplumkwwcfqh5gr7burql3e",
-    "total_followers_count": 2721,
+    "total_followers_count": 2724,
     "total_following_count": 1995,
     "followers": [
       {
@@ -14,6 +14,32 @@
         "display_name": "Mask",
         "created_at": "2025-04-04T20:57:25.265Z",
         "description": null,
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:sb3qxf62z3treoe7klnkf6mi",
+        "handle": "robfromboulder.bsky.social",
+        "display_name": "Rob Dickinson",
+        "created_at": "2024-11-15T20:29:41.755Z",
+        "description": "Staff Engineer at Starburst, building agent platforms and long-term project memory systems. Author of mini-brain-toolkit and virtual views for Trino. Founder of Resurface Labs and pmemkv. Boulder, CO 🏔️🇺🇸",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:4l4jesegovu7p3ptghuq5ewb",
+        "handle": "99exceptions.bsky.social",
+        "display_name": "Liberal fren 🏳️‍🌈",
+        "created_at": "2026-10-18T20:14:32.678Z",
+        "description": "If I made you smile, then my day was successful. If I made you laugh, then you have to follow me pretty please thank you. Liberal antifa & anti-capitalist. Have a beautiful day. One love ❤️🏳️‍🌈🇺🇦 🇺🇸 🇵🇸 🇫🇮 🗽",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -351,7 +377,7 @@
         "handle": "tkerhughes.bsky.social",
         "display_name": "Teresa",
         "created_at": "2024-11-14T12:20:32.409Z",
-        "description": "Interested in art, literacy, photography, science, medicine, education, environmental awareness & needlework. Married, parent of 3, daughter of an Air Force engineer & a nurse. Not a fan of crass language.",
+        "description": "Interested in art, literacy, photography, science, medicine, education, environmental awareness & needlework. Married, parent of 3, daughter of an Air Force engineer & a nurse. Not a fan of crass language. *Do not tag me & ask for money.*",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -728,7 +754,7 @@
         "handle": "ash243x.net",
         "display_name": "Lexi ⛯",
         "created_at": "2023-04-30T17:46:54.138Z",
-        "description": "mechanical engineer 🏳️‍⚧️ ΘΔ🐇 ⓥ",
+        "description": "mechanical engineer. bunny milf. some kinda techno commie 🏳️‍⚧️ ΘΔ🐇 ⓥ",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -1099,51 +1125,12 @@
         "i_follow_them": false,
         "mutual_follow": false,
         "follow_date": null
-      },
-      {
-        "did": "did:plc:weizynbs42yzl4y6de3z4dvu",
-        "handle": "mschauer.bsky.social",
-        "display_name": "Moritz Schauer",
-        "created_at": "2023-09-19T15:52:10.314Z",
-        "description": "Statistician, Associate Professor (Lektor) at University of Gothenburg and Chalmers; inference and conditional distributions for anything \n\nhttps://mschauer.github.io\n\nhttp://orcid.org/0000-0003-3310-7915\n\n[ˈmoː/r/ɪts ˈʃaʊ̯ɐ]",
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
-      },
-      {
-        "did": "did:plc:6siswjc5x6ncx4t6nd6cjah5",
-        "handle": "swiag.bsky.social",
-        "display_name": "Just Another News Junkie",
-        "created_at": "2024-11-04T19:10:33.713Z",
-        "description": "Moved to BlueSky after 10 years of using the other platform. I don't expect to post much. Just looking for a way to be a part of the world, stay informed and learn a thing or two. Thank you to all the wonderful people posting here!",
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
-      },
-      {
-        "did": "did:plc:q675zkhhrg3k5wtpcp457akk",
-        "handle": "nhirschfeld.bsky.social",
-        "display_name": "Na'aman Hirschfeld",
-        "created_at": "2024-11-30T14:39:01.108Z",
-        "description": "Co-Founder & CTO @ xberg.io. Document AI and extraction, polyglot Rust cores. Building basemind. Creator of Litestar & Polyfactory. Open source. Opinionated and strongly typed.",
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
       }
     ],
-    "fetch_timestamp": "2026-12-16T08:14:24.931748+00:00"
+    "fetch_timestamp": "2026-12-16T20:33:23.544937+00:00"
   },
   "incremental_fetch": {
-    "last_post_timestamp": "2026-12-16T05:47:59.614000+00:00",
+    "last_post_timestamp": "2026-12-16T20:04:59.210000+00:00",
     "new_posts_count": 0,
     "is_initial_fetch": false
   }
