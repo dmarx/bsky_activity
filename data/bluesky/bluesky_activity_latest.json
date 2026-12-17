@@ -1,11 +1,11 @@
 {
-  "fetch_timestamp": "2026-12-17T03:51:29.172734+00:00",
+  "fetch_timestamp": "2026-12-17T12:02:44.031384+00:00",
   "profile_handle": "digthatdata.bsky.social",
   "posts": [],
   "followers_metadata": {
     "profile_handle": "digthatdata.bsky.social",
     "profile_did": "did:plc:yeplumkwwcfqh5gr7burql3e",
-    "total_followers_count": 2725,
+    "total_followers_count": 2726,
     "total_following_count": 1995,
     "followers": [
       {
@@ -13,6 +13,19 @@
         "handle": "justmask.bsky.social",
         "display_name": "Mask",
         "created_at": "2025-04-04T20:57:25.265Z",
+        "description": null,
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:qp5mmq27xcnz2vdox7dcmj3s",
+        "handle": "tessaava82.bsky.social",
+        "display_name": "",
+        "created_at": "2026-12-16T15:31:08.862Z",
         "description": null,
         "followers_count": 0,
         "follows_count": 0,
@@ -1112,25 +1125,12 @@
         "i_follow_them": false,
         "mutual_follow": false,
         "follow_date": null
-      },
-      {
-        "did": "did:plc:37pgkdht6d2pmyww5mhh7ivu",
-        "handle": "rebeccajenny2819.bsky.social",
-        "display_name": "Rebecca jenny",
-        "created_at": "2026-11-01T19:05:25.366Z",
-        "description": "Single, loving, and loyal ❤️ Looking for genuine love and a meaningful connection. 💕",
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
       }
     ],
-    "fetch_timestamp": "2026-12-17T03:51:30.162016+00:00"
+    "fetch_timestamp": "2026-12-17T12:02:44.710536+00:00"
   },
   "incremental_fetch": {
-    "last_post_timestamp": "2026-12-17T02:38:47.309000+00:00",
+    "last_post_timestamp": "2026-12-17T10:32:17.923000+00:00",
     "new_posts_count": 0,
     "is_initial_fetch": false
   }
