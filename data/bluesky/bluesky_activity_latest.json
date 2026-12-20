@@ -1,11 +1,11 @@
 {
-  "fetch_timestamp": "2026-12-20T16:29:47.348940+00:00",
+  "fetch_timestamp": "2026-12-20T20:54:02.295327+00:00",
   "profile_handle": "digthatdata.bsky.social",
   "posts": [],
   "followers_metadata": {
     "profile_handle": "digthatdata.bsky.social",
     "profile_did": "did:plc:yeplumkwwcfqh5gr7burql3e",
-    "total_followers_count": 2731,
+    "total_followers_count": 2733,
     "total_following_count": 1995,
     "followers": [
       {
@@ -14,6 +14,32 @@
         "display_name": "Mask",
         "created_at": "2025-04-04T20:57:25.265Z",
         "description": null,
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:nlpxp6luox4cu44npin37q4n",
+        "handle": "clackamite.bsky.social",
+        "display_name": "Uncle Clack",
+        "created_at": "2024-11-09T20:49:13.913Z",
+        "description": "Hate stinks. Love is better.\n\nDemocratic socialism curious. Pacifist, anti-fascist, humanist. Wishing for a stronger democracy.\n\nHusband, father, uncle, caregiver, friend, neighbor, American, musician, Phillies phan, techie, listener",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:4iknql537j3warcpdg2lgh7a",
+        "handle": "brentlythomas.bsky.social",
+        "display_name": "brentlythomas",
+        "created_at": "2023-09-20T15:13:33.864Z",
+        "description": "jack-of-all-trades, master-of-none, as my dear sainted mother used to say\n\nsomewhere between slappy the squirrel and dorothy zbornak\n\n“is it any wonder that no truly respectable society has ever trusted its artists?” le guin\n\n🏳️‍🌈🏳️‍⚧️✊🖤🍉",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -65,7 +91,7 @@
         "handle": "lapkaaaa.bsky.social",
         "display_name": "Lapka",
         "created_at": "2026-12-18T07:38:52.059Z",
-        "description": "idk xd\nml engineer, hoping to change that to research soon",
+        "description": "idk xd\nml engineer, hoping to change that to research soon\nI like dune",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -583,9 +609,9 @@
       {
         "did": "did:plc:amj4ofqfh4rheeic5qrtgo6c",
         "handle": "joemuggs.bsky.social",
-        "display_name": "UK Prime Minister, Some Say Sinister",
+        "display_name": "Bah Hum-Muggs 🎄",
         "created_at": "2023-05-04T06:20:16.179Z",
-        "description": "\nJOEMUGGS.UK\n\n--\n\nLike Icarus ascending on beautiful foolish arms\n\nI poop too much... and then I get tired.\n\n#MDANT\n\nbassmidstopsandtherest.substack.com\njoemuggs.substack.com\ntheartsdesk.com\nmixcloud.com/joemuggs\nrovr.live/#/curator/joe-muggs\n\netc",
+        "description": "Writing a book that will blow your MIND nobody’s written before \n\n--\n\nLike Icarus ascending on beautiful foolish arms\n\nI poop too much... and then I get tired.\n\n#MDANT",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -1047,38 +1073,12 @@
         "i_follow_them": false,
         "mutual_follow": false,
         "follow_date": null
-      },
-      {
-        "did": "did:plc:nfqmiqy47c3urr6pz3f2gpxs",
-        "handle": "traviskorte.bsky.social",
-        "display_name": "Travis Korte",
-        "created_at": "2023-08-13T02:19:42.729Z",
-        "description": "Methods, metaphors, measurement, \"impact,\" etc. Send me a weird diagram.",
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
-      },
-      {
-        "did": "did:plc:jjurrjw2gao7rddq27jnu4ay",
-        "handle": "abenomicon.bsky.social",
-        "display_name": "abenomicon",
-        "created_at": "2024-09-28T13:02:15.844Z",
-        "description": "proud graduate of Macgoblin university",
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
       }
     ],
-    "fetch_timestamp": "2026-12-20T16:29:47.849342+00:00"
+    "fetch_timestamp": "2026-12-20T20:54:02.826211+00:00"
   },
   "incremental_fetch": {
-    "last_post_timestamp": "2026-12-20T06:12:43.250000+00:00",
+    "last_post_timestamp": "2026-12-20T20:53:35.064000+00:00",
     "new_posts_count": 0,
     "is_initial_fetch": false
   }
