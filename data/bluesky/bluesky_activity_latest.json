@@ -1,11 +1,11 @@
 {
-  "fetch_timestamp": "2026-12-20T20:54:02.295327+00:00",
+  "fetch_timestamp": "2026-12-21T03:01:16.411711+00:00",
   "profile_handle": "digthatdata.bsky.social",
   "posts": [],
   "followers_metadata": {
     "profile_handle": "digthatdata.bsky.social",
     "profile_did": "did:plc:yeplumkwwcfqh5gr7burql3e",
-    "total_followers_count": 2733,
+    "total_followers_count": 2736,
     "total_following_count": 1995,
     "followers": [
       {
@@ -14,6 +14,32 @@
         "display_name": "Mask",
         "created_at": "2025-04-04T20:57:25.265Z",
         "description": null,
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:ktmb3ut4tk4oqrbwrn3yvqtm",
+        "handle": "bymayachen.bsky.social",
+        "display_name": "bymayachen.bsky.social",
+        "created_at": "2026-05-03T18:53:14.169Z",
+        "description": "AI integration consultant. Self-taught. Austin, TX. Twelve years in, six on AI systems. Most companies don't have a model problem — they have a data problem. Opinions held loosely, updated often. Probably wrong about something right now.",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:s7kfnedshobtwucsz6m3hfcl",
+        "handle": "ecotist.bsky.social",
+        "display_name": "Lisa Rose",
+        "created_at": "2024-08-16T11:10:20.419Z",
+        "description": "Now: Global Digital Engagement Lead at 350. Then: Patagonia, Avaaz, Greenpeace. Bermudian/Brit in Amsterdam. Born at 333ppm.",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -819,7 +845,7 @@
         "handle": "biologyjoe87.bsky.social",
         "display_name": "Joe Brennan",
         "created_at": "2024-12-06T18:21:31.009Z",
-        "description": "Community ecology & theoretical population biology 🪴🧬 🧮\nEcological, evolutionary, and environmental mechanisms of coexistence 🤝, community assembly ⬆️ , and community disassembly ⬇️\nUC Davis Population Biology PhD Candidate 🐄\n\nhttps://biologyjoe87.github.io/",
+        "description": "Incoming UMontana Postdoc 🐻\nCommunity ecology & theoretical population biology 🪴🧬 🧮\nEcological, evolutionary, and environmental mechanisms of coexistence 🤝, community assembly ⬆️ , and community disassembly ⬇️\nPhD in Population Biology from UC Davis 🐄",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -1034,51 +1060,12 @@
         "i_follow_them": false,
         "mutual_follow": false,
         "follow_date": null
-      },
-      {
-        "did": "did:plc:6euwy3ye5oigxvdg3xrbtzqn",
-        "handle": "aiprogresstracker.com",
-        "display_name": "AI Progress Tracker",
-        "created_at": "2026-10-18T13:59:14.076Z",
-        "description": "Tracking the predictions in Dario Amodei's essay \"Machines of Loving Grace\" against the news, every week. Scores go up and down. Independent project. https://aiprogresstracker.com",
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
-      },
-      {
-        "did": "did:plc:lagecr3piayuy7bq5lxrf5sb",
-        "handle": "faindnews.bsky.social",
-        "display_name": "FAIND",
-        "created_at": "2026-11-09T17:53:54.965Z",
-        "description": "AI news, hour by hour, always with the source. Independent, free, no ads. Italian, English, French, German.",
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
-      },
-      {
-        "did": "did:plc:tqtyw54tl47qeob5gsov67dz",
-        "handle": "sesso.bsky.social",
-        "display_name": "k-means demon hunter",
-        "created_at": "2023-08-30T15:11:47.527Z",
-        "description": "it needn't have been that way",
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
       }
     ],
-    "fetch_timestamp": "2026-12-20T20:54:02.826211+00:00"
+    "fetch_timestamp": "2026-12-21T03:01:17.167947+00:00"
   },
   "incremental_fetch": {
-    "last_post_timestamp": "2026-12-20T20:53:35.064000+00:00",
+    "last_post_timestamp": "2026-12-21T02:39:40.345000+00:00",
     "new_posts_count": 0,
     "is_initial_fetch": false
   }
