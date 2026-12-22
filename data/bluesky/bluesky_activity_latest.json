@@ -1,11 +1,11 @@
 {
-  "fetch_timestamp": "2026-12-22T13:09:18.699434+00:00",
+  "fetch_timestamp": "2026-12-22T22:37:13.911283+00:00",
   "profile_handle": "digthatdata.bsky.social",
   "posts": [],
   "followers_metadata": {
     "profile_handle": "digthatdata.bsky.social",
     "profile_did": "did:plc:yeplumkwwcfqh5gr7burql3e",
-    "total_followers_count": 2738,
+    "total_followers_count": 2737,
     "total_following_count": 1996,
     "followers": [
       {
@@ -196,19 +196,6 @@
         "display_name": "Liberal fren 🏳️‍🌈",
         "created_at": "2026-10-18T20:14:32.678Z",
         "description": "If I made you smile, then my day was successful. If I made you laugh, then you have to follow me pretty please thank you. Liberal antifa & anti-capitalist. Have a beautiful day. One love ❤️🏳️‍🌈🇺🇦 🇺🇸 🇵🇸 🇫🇮 🗽",
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
-      },
-      {
-        "did": "did:plc:lzye457wdnpflbknxzx264ry",
-        "handle": "steinberg.nu",
-        "display_name": "Lior Steinberg",
-        "created_at": "2024-03-13T13:52:24.718Z",
-        "description": "Planning cities that make people smile; \nCo-founder @ humankind\n\nAuthor of The Car That Wanted to be a Bike: http://humankind.city/car\n\n📍 Rotterdam, The Netherlands",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -1060,12 +1047,25 @@
         "i_follow_them": false,
         "mutual_follow": false,
         "follow_date": null
+      },
+      {
+        "did": "did:plc:upokpblqhe4oixh634sm67do",
+        "handle": "js-53.bsky.social",
+        "display_name": "John Saunders",
+        "created_at": "2024-08-14T20:04:40.220Z",
+        "description": "I've been around a while.  \nSucker for pithy turns-of-phrase.\nToo much time on AI. \nhttps://corsirosenthalfoundation.org/\n\"The first lie of fascism is its own inevitability. \" @jeffsharlet.bsky.social\nNO KINGS NO NAZIS NO SLAVES NO VILLIANAIRES",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
       }
     ],
-    "fetch_timestamp": "2026-12-22T13:09:19.248978+00:00"
+    "fetch_timestamp": "2026-12-22T22:37:14.398202+00:00"
   },
   "incremental_fetch": {
-    "last_post_timestamp": "2026-12-22T08:04:31.699000+00:00",
+    "last_post_timestamp": "2026-12-22T19:49:37.919000+00:00",
     "new_posts_count": 0,
     "is_initial_fetch": false
   }
