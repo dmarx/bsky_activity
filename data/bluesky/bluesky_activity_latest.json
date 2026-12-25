@@ -1,11 +1,11 @@
 {
-  "fetch_timestamp": "2026-12-25T12:48:19.784612+00:00",
+  "fetch_timestamp": "2026-12-25T22:17:12.598664+00:00",
   "profile_handle": "digthatdata.bsky.social",
   "posts": [],
   "followers_metadata": {
     "profile_handle": "digthatdata.bsky.social",
     "profile_did": "did:plc:yeplumkwwcfqh5gr7burql3e",
-    "total_followers_count": 2744,
+    "total_followers_count": 2745,
     "total_following_count": 1996,
     "followers": [
       {
@@ -14,6 +14,19 @@
         "display_name": "Mask",
         "created_at": "2025-04-04T20:57:25.265Z",
         "description": null,
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:4q557suha36v4zh4qvjuhsig",
+        "handle": "woke--af.bsky.social",
+        "display_name": "𝐖𝐨𝐤𝐞 𝐀𝐅 🇺🇸",
+        "created_at": "2026-12-09T09:02:18.153Z",
+        "description": "𝐈'𝐦 𝐚 𝐜𝐨𝐦𝐦𝐞𝐫𝐜𝐢𝐚𝐥 𝐝𝐢𝐯𝐞𝐫 𝐥𝐢𝐯𝐢𝐧𝐠 𝐢𝐧 𝐅𝐨𝐫𝐭 𝐋𝐚𝐮𝐝𝐞𝐫𝐝𝐚𝐥𝐞 𝐅𝐥𝐨𝐫𝐢𝐝𝐚. 𝐇𝐮𝐬𝐛𝐚𝐧𝐝, 𝐟𝐚𝐭𝐡𝐞𝐫 𝐚𝐧𝐝 𝐠𝐫𝐚𝐧𝐝𝐟𝐚𝐭𝐡𝐞𝐫. 𝐖𝐚𝐫𝐫𝐢𝐨𝐫 𝐟𝐨𝐫 𝐰𝐨𝐦𝐞𝐧’𝐬 𝐫𝐢𝐠𝐡𝐭𝐬. 𝐓𝐫𝐮𝐞-𝐁𝐥𝐮𝐞 𝐃𝐞𝐦𝐨𝐜𝐫𝐚𝐭. 𝐀𝐧𝐭𝐢-𝐅𝐚𝐬𝐜𝐢𝐬𝐭. 𝐃𝐚𝐫𝐤 𝐖𝐨𝐤𝐞. 𝐏𝐫𝐨-𝐂𝐡𝐨𝐢𝐜𝐞. 𝐈 𝐬𝐭𝐚𝐧𝐝 𝐰𝐢𝐭𝐡 𝐔𝐤𝐫𝐚𝐢𝐧𝐞.\n\n🚫𝐃𝐌𝐬",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -65,7 +78,7 @@
         "handle": "hershgupta.com",
         "display_name": "hersh",
         "created_at": "2023-11-20T14:01:09.243Z",
-        "description": "Applied AI | Open-source contributor\n\nOpinions are my own",
+        "description": "Applied AI @ BCGX | Open-source contributor\n\nOpinions are my own\n\n📍BOS",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -1060,25 +1073,12 @@
         "i_follow_them": false,
         "mutual_follow": false,
         "follow_date": null
-      },
-      {
-        "did": "did:plc:4ovvlt3pxns66nqfwtlvkznu",
-        "handle": "giqu.bsky.social",
-        "display_name": "",
-        "created_at": "2024-11-12T12:16:02.337Z",
-        "description": null,
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
       }
     ],
-    "fetch_timestamp": "2026-12-25T12:48:20.341860+00:00"
+    "fetch_timestamp": "2026-12-25T22:17:13.185581+00:00"
   },
   "incremental_fetch": {
-    "last_post_timestamp": "2026-12-25T02:07:17.242000+00:00",
+    "last_post_timestamp": "2026-12-25T19:22:56.824000+00:00",
     "new_posts_count": 0,
     "is_initial_fetch": false
   }
