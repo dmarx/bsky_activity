@@ -1,5 +1,5 @@
 {
-  "fetch_timestamp": "2026-12-25T03:48:10.032395+00:00",
+  "fetch_timestamp": "2026-12-25T12:48:19.784612+00:00",
   "profile_handle": "digthatdata.bsky.social",
   "posts": [],
   "followers_metadata": {
@@ -726,9 +726,9 @@
       {
         "did": "did:plc:tyqnvox72sdrb6bvsrlqmh7c",
         "handle": "mandrake21.bsky.social",
-        "display_name": "",
+        "display_name": null,
         "created_at": "2024-02-06T15:27:26.500Z",
-        "description": null,
+        "description": "Whatever happens they can’t take being myself away from me",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -1075,7 +1075,7 @@
         "follow_date": null
       }
     ],
-    "fetch_timestamp": "2026-12-25T03:48:10.449971+00:00"
+    "fetch_timestamp": "2026-12-25T12:48:20.341860+00:00"
   },
   "incremental_fetch": {
     "last_post_timestamp": "2026-12-25T02:07:17.242000+00:00",
