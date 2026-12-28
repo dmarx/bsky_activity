@@ -1,5 +1,5 @@
 {
-  "fetch_timestamp": "2026-12-27T21:40:33.220770+00:00",
+  "fetch_timestamp": "2026-12-28T03:50:33.129442+00:00",
   "profile_handle": "digthatdata.bsky.social",
   "posts": [],
   "followers_metadata": {
@@ -14,6 +14,19 @@
         "display_name": "Mask",
         "created_at": "2025-04-04T20:57:25.265Z",
         "description": null,
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:zmvn2d5vpuy6ywhitztnwhqq",
+        "handle": "sweref.bsky.social",
+        "display_name": "Software Engineer Reference",
+        "created_at": "2026-12-18T07:42:58.554Z",
+        "description": "Practical reference for software engineers: system design and engineering fundamentals, based on what production systems actually use.",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -1060,25 +1073,12 @@
         "i_follow_them": false,
         "mutual_follow": false,
         "follow_date": null
-      },
-      {
-        "did": "did:plc:fckz6mgqd7ewnwizcfsmkhka",
-        "handle": "rosekadi779.bsky.social",
-        "display_name": "rosekadi779.bsky.social",
-        "created_at": "2026-09-22T01:38:24.476Z",
-        "description": "God bless America\n\nLooking for friends with benefits \nOnly 🛜",
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
       }
     ],
-    "fetch_timestamp": "2026-12-27T21:40:33.956718+00:00"
+    "fetch_timestamp": "2026-12-28T03:50:33.897337+00:00"
   },
   "incremental_fetch": {
-    "last_post_timestamp": "2026-12-27T21:18:52.961000+00:00",
+    "last_post_timestamp": "2026-12-28T03:27:18.253000+00:00",
     "new_posts_count": 0,
     "is_initial_fetch": false
   }
