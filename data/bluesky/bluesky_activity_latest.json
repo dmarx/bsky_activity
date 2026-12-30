@@ -1,11 +1,11 @@
 {
-  "fetch_timestamp": "2026-12-30T13:21:52.793245+00:00",
+  "fetch_timestamp": "2026-12-30T23:03:58.252502+00:00",
   "profile_handle": "digthatdata.bsky.social",
   "posts": [],
   "followers_metadata": {
     "profile_handle": "digthatdata.bsky.social",
     "profile_did": "did:plc:yeplumkwwcfqh5gr7burql3e",
-    "total_followers_count": 2749,
+    "total_followers_count": 2750,
     "total_following_count": 1996,
     "followers": [
       {
@@ -14,6 +14,32 @@
         "display_name": "Mask",
         "created_at": "2025-04-04T20:57:25.265Z",
         "description": null,
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:rqwt6taewj3orzz7zmixg6l5",
+        "handle": "alryrie.bsky.social",
+        "display_name": "",
+        "created_at": "2025-01-15T09:48:42.613Z",
+        "description": null,
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:7szudiprlr76mkmfku5xvoh6",
+        "handle": "amb-markab.bsky.social",
+        "display_name": "johnson hung",
+        "created_at": "2024-09-22T20:19:32.247Z",
+        "description": "A cosmopolitan dumbass. Special Envoy to The Dispensaries Of America.",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -893,19 +919,6 @@
         "follow_date": null
       },
       {
-        "did": "did:plc:j4rqpa3kfsufufl7ywkbfju3",
-        "handle": "stridingtech.bsky.social",
-        "display_name": "Striding Tech",
-        "created_at": "2026-08-14T12:36:18.220Z",
-        "description": "Tech, AI, science & cybersecurity without the hype. Daily 2-minute audio briefings, plain-English research breakdowns, live CVE Threat Radar, and Today in Images.\n\nRead & listen: stridingtech.com",
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
-      },
-      {
         "did": "did:plc:3soxccyzncng7ap4wbman44m",
         "handle": "domesticshoggoth.bsky.social",
         "display_name": "Alt Boo-reau of Lake-Monster Spook-tistics",
@@ -1073,25 +1086,12 @@
         "i_follow_them": false,
         "mutual_follow": false,
         "follow_date": null
-      },
-      {
-        "did": "did:plc:rgshqkl4gqmfh5wx7jdrpcdl",
-        "handle": "hchadlane.bsky.social",
-        "display_name": "H. Chad Lane",
-        "created_at": "2023-06-19T21:20:18.513Z",
-        "description": "Professor of Educational Psychology & Computer Science\nUniversity of Illinois, Urbana-Champaign\n\nhchadlane.net  |  invite.illinois.edu  |  whimc.org",
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
       }
     ],
-    "fetch_timestamp": "2026-12-30T13:21:53.347573+00:00"
+    "fetch_timestamp": "2026-12-30T23:03:58.850298+00:00"
   },
   "incremental_fetch": {
-    "last_post_timestamp": "2026-12-30T07:56:01.835000+00:00",
+    "last_post_timestamp": "2026-12-30T22:12:50.370000+00:00",
     "new_posts_count": 0,
     "is_initial_fetch": false
   }
