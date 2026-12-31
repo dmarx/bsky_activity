@@ -1,0 +1,4383 @@
+{
+  "fetch_timestamp": "2026-12-31T13:38:35.722205+00:00",
+  "profile_handle": "digthatdata.bsky.social",
+  "posts": [
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5wxencp622g",
+      "cid": "bafyreie6em2frlna7oc4qmoduyhq5v2gu4u5w3a6ziglht373zumrdtjny",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "the bike lane will probably increase its value, frankly. especially as the area grows increasingly pedestrian friendly.",
+      "created_at": "2026-12-31T05:31:18.352Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-31T05:31:18.719Z",
+      "reply_context": {
+        "uri": "at://did:plc:q4qn4wr4pft6wa4du4pdeotg/app.bsky.feed.post/3n5vgiqmens2a",
+        "cid": "bafyreiajioxoobjddn65kzwnzhslp46vl4sirq2wjsaftp3c5hsr3ztdzy",
+        "author": {
+          "did": "did:plc:q4qn4wr4pft6wa4du4pdeotg",
+          "handle": "yakuzajohn.bsky.social",
+          "display_name": "dumpster lawyer"
+        },
+        "text": "I appreciate the admission by one of the opponents here that it's about her property values. and btw having a brownstone to pass down to your kids is not exactly nothing, and not being able to park in front of it is not going to depreciate its value. absolute lunacy.",
+        "created_at": "2026-12-30T14:56:42.684Z",
+        "indexed_at": "2026-12-30T14:56:44.518Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5wv3nlvn22g",
+      "cid": "bafyreidrefmtis4ewdksxabhqvqezqd3odks6ftmfpv6m32pp7v7x3kgru",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "probably the same thing as mandating IDs for voting.",
+      "created_at": "2026-12-31T04:50:29.180Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-31T04:50:29.717Z",
+      "reply_context": {
+        "uri": "at://did:plc:akb2i3f7ajqvso4m2neqns3j/app.bsky.feed.post/3n5wtha276k2f",
+        "cid": "bafyreihiwtvojkzwvjbllasdrzzdvw7y5stbq262cizoxj266jutwxlhbq",
+        "author": {
+          "did": "did:plc:akb2i3f7ajqvso4m2neqns3j",
+          "handle": "sagastar.bsky.social",
+          "display_name": "Sagittarius A*"
+        },
+        "text": "the current genius plan is mandatory ID checking to use a model if it is \"too good\".\n\nit is unclear to me what problem this will solve.",
+        "created_at": "2026-12-31T04:21:10.139Z",
+        "indexed_at": "2026-12-31T04:21:10.614Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5wtzsfiek2g",
+      "cid": "bafyreigerwiss3dsds7cr2twk4u27infhwnk6m3dq2bef5fug2gtgstgau",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "doesn't change the fact that a lot of them are still in power and/or have a lot of wealth they can convert into influence.\n\nbut yes, maybe I'm being a bit pessimistic here.",
+      "created_at": "2026-12-31T04:31:33.362Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 2,
+      "indexed_at": "2026-12-31T04:31:33.716Z",
+      "reply_context": {
+        "uri": "at://did:plc:lvwodiqbcwtvas6n4nfpkokt/app.bsky.feed.post/3n5wtjha6os2b",
+        "cid": "bafyreieuwpdjk6qo4fa2t62fbiwd463nw345v6vgdnwnwqmx5tuqsbsi44",
+        "author": {
+          "did": "did:plc:lvwodiqbcwtvas6n4nfpkokt",
+          "handle": "surcomplicated.bsky.social",
+          "display_name": "Zoomer Antimillenarian"
+        },
+        "text": "Those actors you refer to just took the most humiliating political defeat most Americans have ever witnessed in their entire lives.",
+        "created_at": "2026-12-31T04:22:24.784Z",
+        "indexed_at": "2026-12-31T04:22:24.817Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5wnsqczf22n",
+      "cid": "bafyreidzbe47qr6c4eb7ujholhdr4vs7dhip33rlv37aqcv3h5ckx7imzi",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "neat! what motivated this?",
+      "created_at": "2026-12-31T02:40:13.852Z",
+      "reply_count": 1,
+      "repost_count": 0,
+      "like_count": 3,
+      "indexed_at": "2026-12-31T02:40:14.318Z",
+      "reply_context": {
+        "uri": "at://did:plc:oxaernim5mj2mmy3ytrvb42n/app.bsky.feed.post/3n5wenmbnd22z",
+        "cid": "bafyreigb5kofcrpcm4e422glgwj6pjiyajckfdlbkqk3quvphpqhythq7m",
+        "author": {
+          "did": "did:plc:oxaernim5mj2mmy3ytrvb42n",
+          "handle": "minimaxir.bsky.social",
+          "display_name": "Max Woolf"
+        },
+        "text": "I also released a web app which lets you encode/decode directly in the browser! qoolr.minimaxir.com",
+        "created_at": "2026-12-30T23:56:17.216Z",
+        "indexed_at": "2026-12-30T23:56:19.727Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5w6um2sik24",
+      "cid": "bafyreicsxm6svu6lhipvvcyfd2gr5u2jurftamst6e6ev7huk2dxeis7t4",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "Maybe someone should've said something 20-30 years ago when the tech/business community decided that \"disruption\" was a worthy end onto itself.",
+      "created_at": "2026-12-30T22:12:50.370Z",
+      "reply_count": 0,
+      "repost_count": 1,
+      "like_count": 3,
+      "indexed_at": "2026-12-30T22:12:50.519Z",
+      "is_reply": false
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5w3erozhs2m",
+      "cid": "bafyreia34ndakx3jlj5fssaxgyebiihgs3stm6duiyu322ao7eg5onckne",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "Probably mostly happy it wasn't him this time.",
+      "created_at": "2026-12-30T21:10:18.180Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 1,
+      "indexed_at": "2026-12-30T21:10:18.614Z",
+      "reply_context": {
+        "uri": "at://did:plc:o2zbts7lyuztn2uy5pqaikhi/app.bsky.feed.post/3n5w3dm6nec27",
+        "cid": "bafyreignzophn6yqbq6cugnsgxo6yt6u7otiqmqncpjz5ve6rsvtfrjlly",
+        "author": {
+          "did": "did:plc:o2zbts7lyuztn2uy5pqaikhi",
+          "handle": "tcarmody.bsky.social",
+          "display_name": "Tim Carmody"
+        },
+        "text": "I talked to a guy at an appliance store today where I'd made an online order and he said \"I'm really glad you called, because whoever entered this in messed it ALL up\"\n\nHe sounded so happy about it",
+        "created_at": "2026-12-30T21:09:38.846Z",
+        "indexed_at": "2026-12-30T21:09:39.116Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5w2w72bss2m",
+      "cid": "bafyreicnb56cerywds5dmosdrmrfp5ht5bghfgbaveiur4s45biatrk2ja",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "(this approach also has the added benefit of giving the edges in the bipartite projection a concretely interpretable direction)",
+      "created_at": "2026-12-30T21:02:08.863Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-30T21:02:09.216Z",
+      "reply_context": {
+        "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vxid6ev22m",
+        "cid": "bafyreihk6uo4xgah4wilei6vxxt2ibfcbln6rs4qfptzd6yy65ngzuub4a",
+        "author": {
+          "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+          "handle": "digthatdata.bsky.social",
+          "display_name": "David Marx"
+        },
+        "text": "Oh hey, looks like I wrote it up super casually. The idea here is that if you have a bipartite graph of community memberships, you treat the members of the smaller of the two community nodes as trials and the membership of their intersection as successes.",
+        "created_at": "2026-12-30T20:00:42.205Z",
+        "indexed_at": "2026-12-30T20:00:43.519Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vxid6ev22m",
+      "cid": "bafyreihk6uo4xgah4wilei6vxxt2ibfcbln6rs4qfptzd6yy65ngzuub4a",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "Oh hey, looks like I wrote it up super casually. The idea here is that if you have a bipartite graph of community memberships, you treat the members of the smaller of the two community nodes as trials and the membership of their intersection as successes.",
+      "created_at": "2026-12-30T20:00:42.205Z",
+      "reply_count": 1,
+      "repost_count": 0,
+      "like_count": 2,
+      "indexed_at": "2026-12-30T20:00:43.519Z",
+      "reply_context": {
+        "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vwtritu22m",
+        "cid": "bafyreieyr2y4pr2lhxgkvdrgkt6xchkcz3zny7lh6gotoaqoj6qwjkufsi",
+        "author": {
+          "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+          "handle": "digthatdata.bsky.social",
+          "display_name": "David Marx"
+        },
+        "text": "I think part of what made it special was that rather than treating the null model as a hypothesis about the weights on a given node, it was a hypothesis about a relationship between two nodes, thereby motivating a paired t-test you could use to accept or reject edges.",
+        "created_at": "2026-12-30T19:49:12.374Z",
+        "indexed_at": "2026-12-30T19:49:12.818Z"
+      },
+      "is_reply": true,
+      "embed": {
+        "type": "app.bsky.embed.external"
+      }
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vwytmjpk2m",
+      "cid": "bafyreig5atmcgd6zfhaxqrivrnzdvfz7uesxilg7ozokw6qgmm6ekngbuu",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "but I'm laaaaazzyyyyy",
+      "created_at": "2026-12-30T19:52:02.575Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 1,
+      "indexed_at": "2026-12-30T19:52:03.015Z",
+      "reply_context": {
+        "uri": "at://did:plc:judtbidg6b2ye3jzverecw3g/app.bsky.feed.post/3n5vwnxru322p",
+        "cid": "bafyreigcftqezpiefaxnqrbkrx2fis6nkkuqmr46trrnghyq73h4y5k66i",
+        "author": {
+          "did": "did:plc:judtbidg6b2ye3jzverecw3g",
+          "handle": "eewash.bsky.social",
+          "display_name": "Evan Washington"
+        },
+        "text": "oh yeah simply don't do that",
+        "created_at": "2026-12-30T19:45:57.845Z",
+        "indexed_at": "2026-12-30T19:45:58.118Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vwtritu22m",
+      "cid": "bafyreieyr2y4pr2lhxgkvdrgkt6xchkcz3zny7lh6gotoaqoj6qwjkufsi",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "I think part of what made it special was that rather than treating the null model as a hypothesis about the weights on a given node, it was a hypothesis about a relationship between two nodes, thereby motivating a paired t-test you could use to accept or reject edges.",
+      "created_at": "2026-12-30T19:49:12.374Z",
+      "reply_count": 1,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-30T19:49:12.818Z",
+      "reply_context": {
+        "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vwtrcfsc2m",
+        "cid": "bafyreibb6oq2gsyic5at6ykxapgmjs4qxomhxkypwl53qky34yqcosjeti",
+        "author": {
+          "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+          "handle": "digthatdata.bsky.social",
+          "display_name": "David Marx"
+        },
+        "text": "Oh man, this takes me back. Somewhere buried in an old reddit mapping project, I have an unpublished method for statistical extraction that's especially powerful for identifying nested hierarchies.",
+        "created_at": "2026-12-30T19:49:12.373Z",
+        "indexed_at": "2026-12-30T19:49:12.815Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vwtrcfsc2m",
+      "cid": "bafyreibb6oq2gsyic5at6ykxapgmjs4qxomhxkypwl53qky34yqcosjeti",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "Oh man, this takes me back. Somewhere buried in an old reddit mapping project, I have an unpublished method for statistical extraction that's especially powerful for identifying nested hierarchies.",
+      "created_at": "2026-12-30T19:49:12.373Z",
+      "reply_count": 1,
+      "repost_count": 0,
+      "like_count": 1,
+      "indexed_at": "2026-12-30T19:49:12.815Z",
+      "reply_context": {
+        "uri": "at://did:plc:lse7quaysss2d3xxm76mouhd/app.bsky.feed.post/3n5qzoqjt7c2f",
+        "cid": "bafyreidyocibfwm7hfc43xmquknna36r6wekszgteaimgykjjfvvifijni",
+        "author": {
+          "did": "did:plc:lse7quaysss2d3xxm76mouhd",
+          "handle": "brianckeegan.com",
+          "display_name": "Brian C. Keegan, Ph.D."
+        },
+        "text": "Issues and pull requests are also welcome! github.com/brianckeegan...",
+        "created_at": "2026-12-28T20:56:42.770Z",
+        "indexed_at": "2026-12-28T20:56:48.244Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vw54zgpk2m",
+      "cid": "bafyreicpnnayc7ctz7yhs5vus6zgypd3nv5dkfdmrahr2til4lp3xmb26e",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "The main problem here though is that this becomes unreliable if you also use AI to facilitate doing the work upstream of that check. I'm not saying it's useless here, just that \"everyone loves to hear the sound of their own voice\" is true of LLMs as well.",
+      "created_at": "2026-12-30T19:36:32.911Z",
+      "reply_count": 1,
+      "repost_count": 0,
+      "like_count": 1,
+      "indexed_at": "2026-12-30T19:36:33.320Z",
+      "reply_context": {
+        "uri": "at://did:plc:judtbidg6b2ye3jzverecw3g/app.bsky.feed.post/3n5voiv4hfs2p",
+        "cid": "bafyreihnmlfgz36v47aniwftrhdgwk3xaozlhvabp5chsl2hwl2opwaio4",
+        "author": {
+          "did": "did:plc:judtbidg6b2ye3jzverecw3g",
+          "handle": "eewash.bsky.social",
+          "display_name": "Evan Washington"
+        },
+        "text": "I think the obvious killer application of AI is using it as a second opinion thing to check your work, find gaps or errors or exploits, etc\n\nlike some higher-order spellcheck, basically",
+        "created_at": "2026-12-30T17:19:57.339Z",
+        "indexed_at": "2026-12-30T17:19:57.515Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vvgzuiqc2m",
+      "cid": "bafyreifnfuo65wzqz4o5dusjjymxnpbw7imtuehqgzgo6252cuyixdcdla",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "Meanwhile, instead of decoupling toxic incentives from important societal mechanisms, we seem to be doing the opposite. Money is speech. Everything is transactional and/or subscription. Entrepreneurs start businesses so they can 'exit'. Culture is proprietary. There is no more commons.",
+      "created_at": "2026-12-30T19:24:11.206Z",
+      "reply_count": 1,
+      "repost_count": 0,
+      "like_count": 1,
+      "indexed_at": "2026-12-30T19:24:11.631Z",
+      "reply_context": {
+        "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vvgzuhr22m",
+        "cid": "bafyreicazdcziyil35kw6rkhwqsk7k7ll6ijwqnddicjigevbdlqkrdj4q",
+        "author": {
+          "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+          "handle": "digthatdata.bsky.social",
+          "display_name": "David Marx"
+        },
+        "text": "If a nontrivial fraction of politicians believe that only people who 'contribute' merit services, and the majority of opportunities to contribute are given to automation attributed to a small handful of people, we're setting ourselves up for a massive theft of wealth and shuttering of opportunity.",
+        "created_at": "2026-12-30T19:24:11.205Z",
+        "indexed_at": "2026-12-30T19:24:11.629Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vvgzuhr22m",
+      "cid": "bafyreicazdcziyil35kw6rkhwqsk7k7ll6ijwqnddicjigevbdlqkrdj4q",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "If a nontrivial fraction of politicians believe that only people who 'contribute' merit services, and the majority of opportunities to contribute are given to automation attributed to a small handful of people, we're setting ourselves up for a massive theft of wealth and shuttering of opportunity.",
+      "created_at": "2026-12-30T19:24:11.205Z",
+      "reply_count": 1,
+      "repost_count": 0,
+      "like_count": 1,
+      "indexed_at": "2026-12-30T19:24:11.629Z",
+      "reply_context": {
+        "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vvgzugrs2m",
+        "cid": "bafyreifav46vhvtoylrj33l3cqftrn3pr6pw5tglo3fmvy3txhygzsx7ee",
+        "author": {
+          "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+          "handle": "digthatdata.bsky.social",
+          "display_name": "David Marx"
+        },
+        "text": "We can't simultaneously expect a utopia to just magically land on us while also entertaining narratives like the myth of the lazy poor.",
+        "created_at": "2026-12-30T19:24:11.204Z",
+        "indexed_at": "2026-12-30T19:24:11.628Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vvgzugrs2m",
+      "cid": "bafyreifav46vhvtoylrj33l3cqftrn3pr6pw5tglo3fmvy3txhygzsx7ee",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "We can't simultaneously expect a utopia to just magically land on us while also entertaining narratives like the myth of the lazy poor.",
+      "created_at": "2026-12-30T19:24:11.204Z",
+      "reply_count": 1,
+      "repost_count": 0,
+      "like_count": 1,
+      "indexed_at": "2026-12-30T19:24:11.628Z",
+      "reply_context": {
+        "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vvgzuetc2m",
+        "cid": "bafyreig553k25aczeql4fq2zuuifliy4jqvtonccgisx2vyjbawmspjphy",
+        "author": {
+          "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+          "handle": "digthatdata.bsky.social",
+          "display_name": "David Marx"
+        },
+        "text": "Importantly, the \"whaddayamean 'we'?\" problem isn't just a function of the current moment, it's just exacerbated by it (it=the rise of fascism). Agriculture in the US is heavily automated, we're growing food for the entire world, yet we can't even manage to reliably fund meals for homeless children.",
+        "created_at": "2026-12-30T19:24:11.203Z",
+        "indexed_at": "2026-12-30T19:24:11.626Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vvgzuetc2m",
+      "cid": "bafyreig553k25aczeql4fq2zuuifliy4jqvtonccgisx2vyjbawmspjphy",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "Importantly, the \"whaddayamean 'we'?\" problem isn't just a function of the current moment, it's just exacerbated by it (it=the rise of fascism). Agriculture in the US is heavily automated, we're growing food for the entire world, yet we can't even manage to reliably fund meals for homeless children.",
+      "created_at": "2026-12-30T19:24:11.203Z",
+      "reply_count": 1,
+      "repost_count": 0,
+      "like_count": 1,
+      "indexed_at": "2026-12-30T19:24:11.626Z",
+      "reply_context": {
+        "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vvgzobjc2m",
+        "cid": "bafyreiceblkoayqp77dse7k3242npe3pxgtfwasvvrm24nm753oxx66tae",
+        "author": {
+          "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+          "handle": "digthatdata.bsky.social",
+          "display_name": "David Marx"
+        },
+        "text": "the fundamental problem here is \"what do you mean by 'we'? who does that include?\"\n\nPower and influence is increasingly centralized among a minority of actors who seem less inclined towards supporting policies like UBI and more inclined towards supporting policies like The Final Solution.",
+        "created_at": "2026-12-30T19:24:11.202Z",
+        "indexed_at": "2026-12-30T19:24:11.618Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vvgzobjc2m",
+      "cid": "bafyreiceblkoayqp77dse7k3242npe3pxgtfwasvvrm24nm753oxx66tae",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "the fundamental problem here is \"what do you mean by 'we'? who does that include?\"\n\nPower and influence is increasingly centralized among a minority of actors who seem less inclined towards supporting policies like UBI and more inclined towards supporting policies like The Final Solution.",
+      "created_at": "2026-12-30T19:24:11.202Z",
+      "reply_count": 1,
+      "repost_count": 0,
+      "like_count": 3,
+      "indexed_at": "2026-12-30T19:24:11.618Z",
+      "reply_context": {
+        "uri": "at://did:plc:lvwodiqbcwtvas6n4nfpkokt/app.bsky.feed.post/3n5vtcpewt22r",
+        "cid": "bafyreihijqxabtnybua3cdumdrfkebzvikvvavbl6u77mx24rtexkxztta",
+        "author": {
+          "did": "did:plc:lvwodiqbcwtvas6n4nfpkokt",
+          "handle": "surcomplicated.bsky.social",
+          "display_name": "Zoomer Antimillenarian"
+        },
+        "text": "What will actually happen more and more over time is human work turning into management and tastemaking. This does eventually lead to us being effectively aristocrats with armies of machine servants, and we're already halfway there if you look at how consumerism operates.",
+        "created_at": "2026-12-30T18:45:58.708Z",
+        "indexed_at": "2026-12-30T18:46:01.018Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vu3q4sos2m",
+      "cid": "bafyreid3rvgjjvq72dgxzp27f7rilfw3pokk5klgnymj2m7wqwbjdamr7u",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "",
+      "created_at": "2026-12-30T18:59:58.352Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 1,
+      "indexed_at": "2026-12-30T18:59:59.414Z",
+      "reply_context": {
+        "uri": "at://did:plc:tdcgbtd4wvhktrrhksipkuvz/app.bsky.feed.post/3n5vtwcz46k2v",
+        "cid": "bafyreidjuztogtk2ea54zbubphixw7c26czvaigt2szzrjhqz2jqcrksuu",
+        "author": {
+          "did": "did:plc:tdcgbtd4wvhktrrhksipkuvz",
+          "handle": "eschwitz.bsky.social",
+          "display_name": "Eric Schwitzgebel"
+        },
+        "text": "The Theory of Pickle Insertion\n\nFor any English sentence not containing the word \"pickle\", there is some location in the sentence such that if you were to insert the word \"pickle\" there, the sentence would be funnier.\n\nDetails in post: schwitzsplinters.blogspot.com/2026/12/the-...",
+        "created_at": "2026-12-30T18:56:56.827Z",
+        "indexed_at": "2026-12-30T18:56:58.818Z"
+      },
+      "is_reply": true,
+      "embed": {
+        "type": "app.bsky.embed.external"
+      }
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vtuzlp3s2m",
+      "cid": "bafyreihgfbd4plncfv7w2v25gl7nbco5gk6l2u6tteso5dhzszxj7ldvky",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "he would've just refused to call it a \"war\" and claimed victory while continuing to send hordes of new recruits off to die.",
+      "created_at": "2026-12-30T18:56:13.395Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-30T18:56:13.813Z",
+      "reply_context": {
+        "uri": "at://did:plc:nzcmf4wpvos6cf4undpdoujj/app.bsky.feed.post/3n5vt5qpdgc23",
+        "cid": "bafyreicfrb24dpbcekeufqb7wvmrzxqum56bsaixd65spoegmiimnodzma",
+        "author": {
+          "did": "did:plc:nzcmf4wpvos6cf4undpdoujj",
+          "handle": "middleageriot.bsky.social",
+          "display_name": "Middle Age Riot"
+        },
+        "text": "\"If we ran the Vietnam War, it would have been over very fast.\" - Donald Trump, who ran away from the Vietnam War",
+        "created_at": "2026-12-30T18:43:12.325Z",
+        "indexed_at": "2026-12-30T18:43:12.517Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vtt2w4f22m",
+      "cid": "bafyreihmhip4bodhcqcgws672gd2nrwqk7lddaxceeznhq3thxrjyz2rdy",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "relatedly, I think there's probably never been a better time to get a Philosophy degree",
+      "created_at": "2026-12-30T18:55:07.675Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 1,
+      "indexed_at": "2026-12-30T18:55:08.120Z",
+      "reply_context": {
+        "uri": "at://did:plc:565ebob5f6hw33hjdkxty6qj/app.bsky.feed.post/3n5vtmmdhek2g",
+        "cid": "bafyreidwlf2kezujvdnwhp26ucvjfoacpiu5cssuckijzuvrwpvwzkh2ne",
+        "author": {
+          "did": "did:plc:565ebob5f6hw33hjdkxty6qj",
+          "handle": "tedunderwood.com",
+          "display_name": "Ted Underwood"
+        },
+        "text": "And those of us who would prefer more fundamentals 🙋‍♂️ need to admit that \"more fundamentals\" is going to be even more difficult, politically\n\nI think everyone should take stats, but saying that would be a capital offense for an administrator",
+        "created_at": "2026-12-30T18:51:31.059Z",
+        "indexed_at": "2026-12-30T18:51:31.316Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vmlxgc2l23",
+      "cid": "bafyreigtxa35gkjeggnrnex3lzglycdgeedhwua2u3aqezzmaniu3q53ka",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "Maybe the doctors would be better served by letting them engage with the knowledge graph directly, relying on extractive summarization w/o the LLM and letting the frontier model's contribution be building and curating the graph.",
+      "created_at": "2026-12-30T16:45:52.743Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-30T16:45:53.142Z",
+      "reply_context": {
+        "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vmlxgc2k23",
+        "cid": "bafyreif4egjmsuy56ytyedapzf3uhkdymzxva7hryzlwbarj3qy6phxznq",
+        "author": {
+          "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+          "handle": "digthatdata.bsky.social",
+          "display_name": "David Marx"
+        },
+        "text": "If that's correct, it begs the question how critical the frontier model is in this system, or if the most important component is actually information retrieval over a medical knowledge graph that is only exposed to downstream physicians indirectly through model-mediated interactions.",
+        "created_at": "2026-12-30T16:45:52.742Z",
+        "indexed_at": "2026-12-30T16:45:53.141Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vmlxgc2k23",
+      "cid": "bafyreif4egjmsuy56ytyedapzf3uhkdymzxva7hryzlwbarj3qy6phxznq",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "If that's correct, it begs the question how critical the frontier model is in this system, or if the most important component is actually information retrieval over a medical knowledge graph that is only exposed to downstream physicians indirectly through model-mediated interactions.",
+      "created_at": "2026-12-30T16:45:52.742Z",
+      "reply_count": 1,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-30T16:45:53.141Z",
+      "reply_context": {
+        "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vmlxgb3c23",
+        "cid": "bafyreifs3hv7l6pvyhqbkimak5nqzdnhfmqb76szanwhwd4bpw7x2m7fuy",
+        "author": {
+          "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+          "handle": "digthatdata.bsky.social",
+          "display_name": "David Marx"
+        },
+        "text": "I just think it's important to note that \"the knowledge is in there\" could just as easily be interpreted as \"the most salient knowledge is being provided to the LLM by its harness, which it leverages less effectively as the conversation gets longer.\"",
+        "created_at": "2026-12-30T16:45:52.741Z",
+        "indexed_at": "2026-12-30T16:45:53.140Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vmlxgb3c23",
+      "cid": "bafyreifs3hv7l6pvyhqbkimak5nqzdnhfmqb76szanwhwd4bpw7x2m7fuy",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "I just think it's important to note that \"the knowledge is in there\" could just as easily be interpreted as \"the most salient knowledge is being provided to the LLM by its harness, which it leverages less effectively as the conversation gets longer.\"",
+      "created_at": "2026-12-30T16:45:52.741Z",
+      "reply_count": 1,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-30T16:45:53.140Z",
+      "reply_context": {
+        "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vmlxga4223",
+        "cid": "bafyreiabjovsspgxbnivkhdf5q3wtyrrm4h5sem6wjdhhexba77zvpvt44",
+        "author": {
+          "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+          "handle": "digthatdata.bsky.social",
+          "display_name": "David Marx"
+        },
+        "text": "Maybe for healthcare applications like this the distinction I'm raising doesn't actually matter that much, since the product is ultimately what's going to be impacting consumers and healthcare providers.",
+        "created_at": "2026-12-30T16:45:52.740Z",
+        "indexed_at": "2026-12-30T16:45:53.138Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vmlxga4223",
+      "cid": "bafyreiabjovsspgxbnivkhdf5q3wtyrrm4h5sem6wjdhhexba77zvpvt44",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "Maybe for healthcare applications like this the distinction I'm raising doesn't actually matter that much, since the product is ultimately what's going to be impacting consumers and healthcare providers.",
+      "created_at": "2026-12-30T16:45:52.740Z",
+      "reply_count": 1,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-30T16:45:53.138Z",
+      "reply_context": {
+        "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vmlxg74s23",
+        "cid": "bafyreicvcpmclmtceoejvcwigjxq6266vrdirni6eg5mq5nlzvu4juyhgu",
+        "author": {
+          "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+          "handle": "digthatdata.bsky.social",
+          "display_name": "David Marx"
+        },
+        "text": "It's important to keep in mind that we don't actually have access to The Frontier Model. What we have access to is a product built on top of that model, which hides the actual model behind an API which can add any number of additional layers and heuristics.",
+        "created_at": "2026-12-30T16:45:52.739Z",
+        "indexed_at": "2026-12-30T16:45:53.136Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vmlxg74s23",
+      "cid": "bafyreicvcpmclmtceoejvcwigjxq6266vrdirni6eg5mq5nlzvu4juyhgu",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "It's important to keep in mind that we don't actually have access to The Frontier Model. What we have access to is a product built on top of that model, which hides the actual model behind an API which can add any number of additional layers and heuristics.",
+      "created_at": "2026-12-30T16:45:52.739Z",
+      "reply_count": 1,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-30T16:45:53.136Z",
+      "reply_context": {
+        "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vmlxg65k23",
+        "cid": "bafyreicyj5hljsjnitvvalcbht2qlprn3r3vbocaqblsud43jfypdda73a",
+        "author": {
+          "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+          "handle": "digthatdata.bsky.social",
+          "display_name": "David Marx"
+        },
+        "text": "It's great that the provider's system prompts etc. make the models reliable for short interactions, but these are also the parts of the system most subject to change. The 'guardrails' that maintain these desirable behaviors could change w/o the provider telling us.",
+        "created_at": "2026-12-30T16:45:52.738Z",
+        "indexed_at": "2026-12-30T16:45:53.130Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vmlxg65k23",
+      "cid": "bafyreicyj5hljsjnitvvalcbht2qlprn3r3vbocaqblsud43jfypdda73a",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "It's great that the provider's system prompts etc. make the models reliable for short interactions, but these are also the parts of the system most subject to change. The 'guardrails' that maintain these desirable behaviors could change w/o the provider telling us.",
+      "created_at": "2026-12-30T16:45:52.738Z",
+      "reply_count": 1,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-30T16:45:53.130Z",
+      "reply_context": {
+        "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vmlxa4s223",
+        "cid": "bafyreiaah6paxctfqvctyw2d2e2bx6262sej5g22mo6ntbeykdpx7myste",
+        "author": {
+          "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+          "handle": "digthatdata.bsky.social",
+          "display_name": "David Marx"
+        },
+        "text": "This sort of study I think also highlights part of the issue with trying to study foundation models. My immediate intuition is that when we see this kind of change in behavior over the course of an exchange, the transition is essentially from the biases in the harness towards the biases in the model",
+        "created_at": "2026-12-30T16:45:52.737Z",
+        "indexed_at": "2026-12-30T16:45:53.116Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vmlxa4s223",
+      "cid": "bafyreiaah6paxctfqvctyw2d2e2bx6262sej5g22mo6ntbeykdpx7myste",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "This sort of study I think also highlights part of the issue with trying to study foundation models. My immediate intuition is that when we see this kind of change in behavior over the course of an exchange, the transition is essentially from the biases in the harness towards the biases in the model",
+      "created_at": "2026-12-30T16:45:52.737Z",
+      "reply_count": 1,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-30T16:45:53.116Z",
+      "reply_context": {
+        "uri": "at://did:plc:rxwaqzy5c35v76ajrccydaua/app.bsky.feed.post/3n5vlc3sfls2i",
+        "cid": "bafyreia64q636y6tzp3ad7b6fy52odrq5tixx4xihiwtte3gshiagvchye",
+        "author": {
+          "did": "did:plc:rxwaqzy5c35v76ajrccydaua",
+          "handle": "ehudreiter.bsky.social",
+          "display_name": "Ehud Reiter"
+        },
+        "text": "Really interesting paper, shows that LLMs are terrible at giving advice in health dialogues.   They start off OK, but safety and qaulity of advice degrades as dialogue progresses.  Ie, LLMs have the knowledge, but struggle with dialogue\n\nwww.science.org/doi/10.1126/...",
+        "created_at": "2026-12-30T16:22:28.236Z",
+        "indexed_at": "2026-12-30T16:22:32.016Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vjuth2ec23",
+      "cid": "bafyreicj6k227y4nxgfwk6p6fuzkc4t4ir5ozoth3ce6barpytb2dhzkya",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "",
+      "created_at": "2026-12-30T15:57:09.532Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-30T15:57:10.517Z",
+      "reply_context": {
+        "uri": "at://did:plc:qfa6afnryk6ot6xf4i5ygqek/app.bsky.feed.post/3n5qpsuoguk27",
+        "cid": "bafyreicw7arupnqlg3rybbygocwjbt36ss74qb36kfjlptfyycwtpdeagi",
+        "author": {
+          "did": "did:plc:qfa6afnryk6ot6xf4i5ygqek",
+          "handle": "foldablehuman.bsky.social",
+          "display_name": "Dan Olson"
+        },
+        "text": "Werwulf didn't grip me as hard in the moment as The Northman or The Lighthouse, but it's sticking with me, making me *ponder*.\n\nStill, it's gonna be a hot minute before I feel like actually sitting through it again.",
+        "created_at": "2026-12-28T18:00:07.475Z",
+        "indexed_at": "2026-12-28T18:00:08.019Z"
+      },
+      "is_reply": true,
+      "embed": {
+        "type": "app.bsky.embed.external"
+      }
+    },
+    {
+      "uri": "at://did:plc:yrtsux4q62lk6vhl3tcigsqc/app.bsky.feed.post/3n5vjchdcw22l",
+      "cid": "bafyreid26fy5rjofn5k3hlztfcwf275435d3gnwi5ooxxu4uu77pc5csli",
+      "author": {
+        "did": "did:plc:yrtsux4q62lk6vhl3tcigsqc",
+        "handle": "claycopper.bsky.social",
+        "display_name": "Clay Copper DBA DoD Vapid Response"
+      },
+      "text": "I think a lot of smart people underestimate both the interests and institutionalized nature of long-term alliances that hold things together through challenging times and admins, even in the absence of a formal treaty.",
+      "created_at": "2026-12-30T15:46:52.849Z",
+      "reply_count": 2,
+      "repost_count": 7,
+      "like_count": 53,
+      "indexed_at": "2026-12-30T15:46:51.220Z",
+      "is_reply": false,
+      "embed": {
+        "type": "app.bsky.embed.record"
+      }
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vjplz2ck2i",
+      "cid": "bafyreid6so2567f2w2on44cfg2nleu4zb5odhvio2rwvhaxw7nn2inrc5i",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "> Using one AI's answers to train another, known as \"distillation,\" ...\n\nTHAT'S NOT WHAT DISTILLATION MEANS.\n\nAlso, this should be an illegal TOS clause.",
+      "created_at": "2026-12-30T15:54:13.962Z",
+      "reply_count": 1,
+      "repost_count": 0,
+      "like_count": 2,
+      "indexed_at": "2026-12-30T15:54:14.120Z",
+      "is_reply": false,
+      "embed": {
+        "type": "app.bsky.embed.record"
+      }
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vjh5nxds2i",
+      "cid": "bafyreicuw2czcrk2lmbjute52px3ec5oy5u4n6yr72j5harfunhgpgggum",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "imagine how incredibly different the world would be right now if the Harris/Waltz ticket had won. try not to cry.",
+      "created_at": "2026-12-30T15:49:30.483Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-30T15:49:30.818Z",
+      "reply_context": {
+        "uri": "at://did:plc:cnpe7qvcyjrhm6w7w7e4atur/app.bsky.feed.post/3n5vfg6bi3c22",
+        "cid": "bafyreihj5fj6gjqcegmxntiumtwoscvcgz45jxvaka4lwtoj5d4uwpjwzu",
+        "author": {
+          "did": "did:plc:cnpe7qvcyjrhm6w7w7e4atur",
+          "handle": "kevinmkruse.bsky.social",
+          "display_name": "Kevin M. Kruse"
+        },
+        "text": "I blame Cuba for all this",
+        "created_at": "2026-12-30T14:37:22.601Z",
+        "indexed_at": "2026-12-30T14:37:22.513Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vgna5k422i",
+      "cid": "bafyreigrqa2huts547oev5mtri7gsasdnijm72i5qkr5e5v5kaobjgvzwq",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "I wonder what fresh hell awaits us today.",
+      "created_at": "2026-12-30T14:59:13.192Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-30T14:59:13.316Z",
+      "is_reply": false
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vgh5hon22i",
+      "cid": "bafyreiaszywnl7f2fm3mh2gpforzz7n7zuqlpkgy3nxd3c5pew6mez2fbu",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "\"WAH-TER. WAH-TER, Helen\"\n\"CHYNAH.\"",
+      "created_at": "2026-12-30T14:55:49.052Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 4,
+      "indexed_at": "2026-12-30T14:55:49.519Z",
+      "reply_context": {
+        "uri": "at://did:plc:rjcqo6bkgdrkneziupjty7xm/app.bsky.feed.post/3n5vg7p5z5k2u",
+        "cid": "bafyreibynhrrira6hcw7yuzyyuwblvrymp7kpeqd6sn5jhqq4c7mzpvco4",
+        "author": {
+          "did": "did:plc:rjcqo6bkgdrkneziupjty7xm",
+          "handle": "irhottakes.bsky.social",
+          "display_name": "Starfire’s Deranged Neocon Foreign Policy Podcast"
+        },
+        "text": "Ran out of the American Political Science Association meeting after I ask what value research on diplomatic signaling serves when the central power of the international system is Asshole Hellen Keller.",
+        "created_at": "2026-12-30T14:51:39.174Z",
+        "indexed_at": "2026-12-30T14:51:39.616Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vg6abdo22i",
+      "cid": "bafyreiev53r6nfbyfd7shnhncpgepsqkmxgzt4d4ide5nlnk4qarmi3ohe",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "trump is basically inviting China to invade Taiwan.",
+      "created_at": "2026-12-30T14:50:50.001Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 1,
+      "indexed_at": "2026-12-30T14:50:50.213Z",
+      "is_reply": false,
+      "embed": {
+        "type": "app.bsky.embed.record"
+      }
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vg3aurzk2i",
+      "cid": "bafyreiehlayl66jhbyv3fq4llsmorlxsto3pxebf4fw4g7nwbsmdoyqkhu",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "He probably thinks all of the fabrication will magically move to Arizona, even though the chips coming out of there are measurably lower quality than the chips coming out of Taiwan, because of course they are.",
+      "created_at": "2026-12-30T14:49:09.974Z",
+      "reply_count": 1,
+      "repost_count": 0,
+      "like_count": 4,
+      "indexed_at": "2026-12-30T14:49:10.518Z",
+      "reply_context": {
+        "uri": "at://did:plc:fczlsedsd57fzbusnwdcsaeo/app.bsky.feed.post/3n5vetav33k2j",
+        "cid": "bafyreibcjt3iceypvadvyqudamtl4h65lk4t35x44zjuclotiqrczkw5qy",
+        "author": {
+          "did": "did:plc:fczlsedsd57fzbusnwdcsaeo",
+          "handle": "rufusking.bsky.social",
+          "display_name": "Rufusking"
+        },
+        "text": "He clearly cares about the stock market and the AI industry that's single handedly keeping it out of a recession (and his bestest friend Jensen). The fuck does he think will happen to his baby if China blows up Taiwan?",
+        "created_at": "2026-12-30T14:26:47.805Z",
+        "indexed_at": "2026-12-30T14:26:48.519Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5vfdybggs2i",
+      "cid": "bafyreidcflkrpsb2i7wt7z6653ngxucoi22dvx4nbr6yodru3boistt2w4",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "this is extra goofy because communication and critical thinking *are* the main skills that enable using AI effectively.",
+      "created_at": "2026-12-30T14:36:09.198Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-30T14:36:09.716Z",
+      "reply_context": {
+        "uri": "at://did:plc:kmilgca6r4ea3rj53rc7vzfs/app.bsky.feed.post/3n5vebfazf22e",
+        "cid": "bafyreiaom23pk2owkfuiewoawqi2njsb5kpm5qibio2tktgxyxszpyl5ri",
+        "author": {
+          "did": "did:plc:kmilgca6r4ea3rj53rc7vzfs",
+          "handle": "ecoevolab.bsky.social",
+          "display_name": "Casey terHorst"
+        },
+        "text": "For every uni administrator who says we need to focus on job readiness…",
+        "created_at": "2026-12-30T14:16:48.410Z",
+        "indexed_at": "2026-12-30T14:16:48.614Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:ctljvhqirrb56rko2rysxkgg/app.bsky.feed.post/3n5vf3ov6ic24",
+      "cid": "bafyreid3g5d5354xuzn4skve33kxtjcrwaawvow6vya5jusz2as5nzyoiu",
+      "author": {
+        "did": "did:plc:ctljvhqirrb56rko2rysxkgg",
+        "handle": "joho.bsky.social",
+        "display_name": "Jonathan Howard"
+      },
+      "text": "Jay has really hit the jackpot when it comes to spreading doubt and mistrust in science.  A home run for him.",
+      "created_at": "2026-12-30T14:31:30.925Z",
+      "reply_count": 6,
+      "repost_count": 17,
+      "like_count": 104,
+      "indexed_at": "2026-12-30T14:31:31.714Z",
+      "is_reply": false,
+      "embed": {
+        "type": "app.bsky.embed.images"
+      }
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5uoyj2szs2n",
+      "cid": "bafyreia7hljsj4polo5i6vqt3466nc44vqkc3cswij26hlbrndydlsnaoq",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "I mean, I can understand the vitriol, but if it's winning literary awards it seems to be doing more than just \"vomiting out a marketable pastiche.\"",
+      "created_at": "2026-12-30T07:56:01.835Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-30T07:56:02.213Z",
+      "reply_context": {
+        "uri": "at://did:plc:khfapknyho66zjfztrbfj6m5/app.bsky.feed.post/3n5uosqmrsc26",
+        "cid": "bafyreiaykrdagyc4zt2d6tgbpjnbjcryypfxac72t3v67cqavd7zchh67q",
+        "author": {
+          "did": "did:plc:khfapknyho66zjfztrbfj6m5",
+          "handle": "doctorspurt.bsky.social",
+          "display_name": "David Spurrett"
+        },
+        "text": "Editors of Martello (Irish literary journal): “We fucking hate generative AI being applied in any way to the creation of art. It gluttonously devours the labour and passion of real art, and vomits out a marketable pastiche that, like an invasive species, threatens the viability of the original.”",
+        "created_at": "2026-12-30T07:52:48.436Z",
+        "indexed_at": "2026-12-30T07:52:57.615Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5unjv4svc2n",
+      "cid": "bafyreieqyd6cpfoncoa4jsj6hbtbhcynpgcszagq3x2lijy2liwbwjx3am",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "LPT",
+      "created_at": "2026-12-30T07:29:57.425Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 2,
+      "indexed_at": "2026-12-30T07:29:58.614Z",
+      "reply_context": {
+        "uri": "at://did:plc:wamidydbgu3u6fk3yckaglnz/app.bsky.feed.post/3n5un2iryls2w",
+        "cid": "bafyreiemfkxotra6mdlamxqozwewhlrtkegj4sdqy5i3xd6vnin43n5lyy",
+        "author": {
+          "did": "did:plc:wamidydbgu3u6fk3yckaglnz",
+          "handle": "philpax.me",
+          "display_name": "philpax"
+        },
+        "text": "sometimes, I wipe the lenses of my VR headsets and am taken aback by the instant 2x increase in visual clarity\n\n@glasseswearers do you have to deal with this on a regular basis? my condolences",
+        "created_at": "2026-12-30T07:21:21.172Z",
+        "indexed_at": "2026-12-30T07:21:21.618Z"
+      },
+      "is_reply": true,
+      "embed": {
+        "type": "app.bsky.embed.external"
+      }
+    },
+    {
+      "uri": "at://did:plc:x4g4laxkmsrczwvnvbbgsm7g/app.bsky.feed.post/3n5ukyh3d3s24",
+      "cid": "bafyreiaub6zoqbacrxpan5ektoojecqrfwzl4fxy6woqqsb3i26fleb4xu",
+      "author": {
+        "did": "did:plc:x4g4laxkmsrczwvnvbbgsm7g",
+        "handle": "muellershewrote.com",
+        "display_name": "Allison Gill"
+      },
+      "text": "A great read here from @lawdorknews.bsky.social",
+      "created_at": "2026-12-30T06:44:24.782Z",
+      "reply_count": 8,
+      "repost_count": 172,
+      "like_count": 639,
+      "indexed_at": "2026-12-30T06:44:25.219Z",
+      "is_reply": false,
+      "embed": {
+        "type": "app.bsky.embed.record"
+      }
+    },
+    {
+      "uri": "at://did:plc:6wwty6iar2ya7heph6d25cw3/app.bsky.feed.post/3n5ufam3sdk2x",
+      "cid": "bafyreidnz27woa4n3ev2izmu4pfovlru6q6t73667c57z2opmkpnjvjpvq",
+      "author": {
+        "did": "did:plc:6wwty6iar2ya7heph6d25cw3",
+        "handle": "ddiamond.bsky.social",
+        "display_name": "Dan Diamond"
+      },
+      "text": "FYI to the general public: \n\nif you want to comment on President Trump's plans to paint the EEOB, remake East Potomac golf course or build a Lincoln Memorial promenade, the deadline is Wednesday Dec. 30 at 12 PM ET. \n\nMore information is available at www.ncpc.gov/participate/...",
+      "created_at": "2026-12-30T05:01:36.029Z",
+      "reply_count": 42,
+      "repost_count": 418,
+      "like_count": 501,
+      "indexed_at": "2026-12-30T05:01:37.515Z",
+      "is_reply": false,
+      "embed": {
+        "type": "app.bsky.embed.recordWithMedia"
+      }
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5ukuvf2c22n",
+      "cid": "bafyreiamhkkkdgqztby2vqaq4qhndzy72zflpjbkab7kikztqpzpblpqba",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "right? OP and I clearly have very different media consumption habits.",
+      "created_at": "2026-12-30T06:42:25.568Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-30T06:42:25.919Z",
+      "reply_context": {
+        "uri": "at://did:plc:x4g4laxkmsrczwvnvbbgsm7g/app.bsky.feed.post/3n5uglsenj22n",
+        "cid": "bafyreicef3v3e7ravimmgas7pcsvj2eo2kibnlsns4hhcbdvwhpkt2ph44",
+        "author": {
+          "did": "did:plc:x4g4laxkmsrczwvnvbbgsm7g",
+          "handle": "muellershewrote.com",
+          "display_name": "Allison Gill"
+        },
+        "text": "Is there a different way to watch television?",
+        "created_at": "2026-12-30T05:25:45.448Z",
+        "indexed_at": "2026-12-30T05:25:46.418Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5ukiplhyk2n",
+      "cid": "bafyreihal4pa52ex5ebvgavrpn3dbmnm2vuwb4hyovdo6j7dallgf5ksgu",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "Hopefully bluesky has tools for detecting when accounts are \"ghost trolling\" like this.",
+      "created_at": "2026-12-30T06:35:36.835Z",
+      "reply_count": 1,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-30T06:35:37.213Z",
+      "reply_context": {
+        "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5ukgiud3s2n",
+        "cid": "bafyreievn5qvdaupybkwdokafypbuub4ipgdlilposwvy6eiyrrfjdbd4a",
+        "author": {
+          "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+          "handle": "digthatdata.bsky.social",
+          "display_name": "David Marx"
+        },
+        "text": "I can't even find the post anymore. I think what you are seeing here is the mods telling you they are taking no action because the issue has been rendered moot by OP deleting the post. Which is still not great because I think that's this troll's main tactic (i.e. take it down before the mods can).",
+        "created_at": "2026-12-30T06:34:22.674Z",
+        "indexed_at": "2026-12-30T06:34:23.117Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5ukgiud3s2n",
+      "cid": "bafyreievn5qvdaupybkwdokafypbuub4ipgdlilposwvy6eiyrrfjdbd4a",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "I can't even find the post anymore. I think what you are seeing here is the mods telling you they are taking no action because the issue has been rendered moot by OP deleting the post. Which is still not great because I think that's this troll's main tactic (i.e. take it down before the mods can).",
+      "created_at": "2026-12-30T06:34:22.674Z",
+      "reply_count": 2,
+      "repost_count": 0,
+      "like_count": 1,
+      "indexed_at": "2026-12-30T06:34:23.117Z",
+      "reply_context": {
+        "uri": "at://did:plc:pjusxu2gyhihku2h2djqiz2y/app.bsky.feed.post/3n5uj5oormc2z",
+        "cid": "bafyreidjhlfqjaeyiolcjsn645r42ivrozdpauby5gma7myimt2mj2ngvm",
+        "author": {
+          "did": "did:plc:pjusxu2gyhihku2h2djqiz2y",
+          "handle": "castdeath97.bsky.social",
+          "display_name": null
+        },
+        "text": "I like how I reported it and bluesky was “nothing wrong here”, can we for the love of all things get moderation in this damn website???",
+        "created_at": "2026-12-30T06:11:33.051Z",
+        "indexed_at": "2026-12-30T06:11:35.434Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5tgev2xmc23",
+      "cid": "bafyreid2lv4hxf2ynyf6u4v4d5ya5vqn23lnqvh4v5w7bzyuora5p2pgle",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "it's not even manifest destiny, just manifest blood lust.",
+      "created_at": "2026-12-29T19:49:13.661Z",
+      "reply_count": 2,
+      "repost_count": 1,
+      "like_count": 22,
+      "indexed_at": "2026-12-29T19:49:14.118Z",
+      "reply_context": {
+        "uri": "at://did:plc:2amnkge5a6hplfwyesmxqkfl/app.bsky.feed.post/3n5tga4koo22w",
+        "cid": "bafyreihf3dpltmbktzc7xm5gvmft23ke4sv6t6my4farjkouy7kzygztya",
+        "author": {
+          "did": "did:plc:2amnkge5a6hplfwyesmxqkfl",
+          "handle": "gregsargent.bsky.social",
+          "display_name": "Greg Sargent"
+        },
+        "text": "Absolutely sick, utterly deranged nonsense from ICE here. This vile statement is ICE's defense of Marco Rubio's new policy of deporting Somalis by virtue of their nationality/ethnicity (which has been stayed by a judge)",
+        "created_at": "2026-12-29T19:46:33.743Z",
+        "indexed_at": "2026-12-29T19:46:34.818Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5tg4wj2o22f",
+      "cid": "bafyreidpbvxqmzrahxy72tux7af6jydptbuvgn3a4iidzlmsyq7blkbdym",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "we really desperately need to restructure societal incentives back towards mechanisms that amplify signals because they're important for people rather than because they're likely to hold our attention.",
+      "created_at": "2026-12-29T19:44:46.737Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 3,
+      "indexed_at": "2026-12-29T19:44:47.317Z",
+      "reply_context": {
+        "uri": "at://did:plc:yurczx5d7ii3laavi2mneulv/app.bsky.feed.post/3n5tf542uwc26",
+        "cid": "bafyreicsehmn64ampzv2gbjspfyzpvbqzhdywxa5mfcf3eaija7vieovrq",
+        "author": {
+          "did": "did:plc:yurczx5d7ii3laavi2mneulv",
+          "handle": "fisherdanar.bsky.social",
+          "display_name": "Dana R. Fisher (aka the Apocalyptic Optimist)"
+        },
+        "text": "Why is there not more media coverage of this outage—it’s HUGE (and shows how vulnerable science infrastructure is)…",
+        "created_at": "2026-12-29T19:26:58.819Z",
+        "indexed_at": "2026-12-29T19:26:59.021Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yurczx5d7ii3laavi2mneulv/app.bsky.feed.post/3n5tf542uwc26",
+      "cid": "bafyreicsehmn64ampzv2gbjspfyzpvbqzhdywxa5mfcf3eaija7vieovrq",
+      "author": {
+        "did": "did:plc:yurczx5d7ii3laavi2mneulv",
+        "handle": "fisherdanar.bsky.social",
+        "display_name": "Dana R. Fisher (aka the Apocalyptic Optimist)"
+      },
+      "text": "Why is there not more media coverage of this outage—it’s HUGE (and shows how vulnerable science infrastructure is)…",
+      "created_at": "2026-12-29T19:26:58.819Z",
+      "reply_count": 3,
+      "repost_count": 11,
+      "like_count": 35,
+      "indexed_at": "2026-12-29T19:26:59.021Z",
+      "is_reply": false,
+      "embed": {
+        "type": "app.bsky.embed.record"
+      }
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5tfbimqks2f",
+      "cid": "bafyreig3e5yvzqdcj3zrkfrxausih6u7v7fsmd36axmqy7fa2qyhbjo4ey",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "The US Holocaust Memorial Museum, and rightly so.",
+      "created_at": "2026-12-29T19:29:26.208Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-29T19:29:26.418Z",
+      "reply_context": {
+        "uri": "at://did:plc:2rrp7amblhg3xoly5n5huiqv/app.bsky.feed.post/3n5te6lyiwc2y",
+        "cid": "bafyreiazaw6a3qmrh6dzz5jlufckpvbz3uxrh4gfapyxom3thbky2vxlna",
+        "author": {
+          "did": "did:plc:2rrp7amblhg3xoly5n5huiqv",
+          "handle": "donmoyn.bsky.social",
+          "display_name": "Don Moynihan"
+        },
+        "text": "Which museum has the most aggressive security guards?",
+        "created_at": "2026-12-29T19:09:55.334Z",
+        "indexed_at": "2026-12-29T19:09:55.517Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5t7hxxjyc2f",
+      "cid": "bafyreiat6djvbc3wd7z32p2uoh2xum5fbdvfydzo4mqa2iztavj7aj5nri",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "Hours after attacking a foreign country unprovoked, he's already back to ranting and raving about how unfair it is that the courts won't let him landscape however he wants on National Park property.\n\nNational Security isn't even on his mind, just overcoming boredom. That's all the Cuba attack was.",
+      "created_at": "2026-12-29T17:45:41.165Z",
+      "reply_count": 0,
+      "repost_count": 1,
+      "like_count": 3,
+      "indexed_at": "2026-12-29T17:45:41.419Z",
+      "is_reply": false,
+      "embed": {
+        "type": "app.bsky.embed.record"
+      }
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5t5vfepg223",
+      "cid": "bafyreih4vw6sptzhvcc2qmohlpbzzailnyzmka5hziac3yt3divsfw5tdm",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "This is a confession to a crime.",
+      "created_at": "2026-12-29T17:17:23.952Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 2,
+      "indexed_at": "2026-12-29T17:17:24.313Z",
+      "is_reply": false,
+      "embed": {
+        "type": "app.bsky.embed.record"
+      }
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5t5qmoqtc2y",
+      "cid": "bafyreicp2z3srdsoyma5nygiyyxqko3n3adsgzhfihwxn3kjgcq4bkqajm",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "more actual election fraud from the GOP",
+      "created_at": "2026-12-29T17:14:43.850Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-29T17:14:44.015Z",
+      "is_reply": false,
+      "embed": {
+        "type": "app.bsky.embed.record"
+      }
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5t5kot5v22y",
+      "cid": "bafyreihrfruwcsvzn4fs2cuphw32re2xzxgycrntmwmng3v2pnsqjqjajy",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "chris coons is such an asshole",
+      "created_at": "2026-12-29T17:11:24.764Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 3,
+      "indexed_at": "2026-12-29T17:11:25.221Z",
+      "reply_context": {
+        "uri": "at://did:plc:x4g4laxkmsrczwvnvbbgsm7g/app.bsky.feed.post/3n5t4gj6h7s2e",
+        "cid": "bafyreibnbg36ox4wfd3vqtz4syzvkoomsmkg7czhl4l3dmp6daetkgdezi",
+        "author": {
+          "did": "did:plc:x4g4laxkmsrczwvnvbbgsm7g",
+          "handle": "muellershewrote.com",
+          "display_name": "Allison Gill"
+        },
+        "text": "I feel like I’m taking crazy pills.",
+        "created_at": "2026-12-29T16:51:10.884Z",
+        "indexed_at": "2026-12-29T16:51:11.017Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5r4fo7rik24",
+      "cid": "bafyreig6h7ks6xwrvyi6pdvax7ubwmljzbxcvmo7yswn4eg7pmau7tvaqy",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "lmao",
+      "created_at": "2026-12-28T21:45:23.136Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 8,
+      "indexed_at": "2026-12-28T21:45:24.719Z",
+      "is_reply": false,
+      "embed": {
+        "type": "app.bsky.embed.recordWithMedia"
+      }
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5qq5bbvos2q",
+      "cid": "bafyreialazdxbv3kjc4c6hvsiodtnnisgt3cc57yjx5dfapgqhltmbopr4",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "absolutely wild of him to just uncritically parrot this administration's pretextual bullshit like this.",
+      "created_at": "2026-12-28T18:05:56.240Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 6,
+      "indexed_at": "2026-12-28T18:05:56.616Z",
+      "reply_context": {
+        "uri": "at://did:plc:t4i3a4fawuzge3dsw2i2h2fw/app.bsky.feed.post/3n5qprgn7cs2z",
+        "cid": "bafyreia7q2hyim5zo3ki7fgkolacxos6vgac3dlbnbkac5ydxwysoceany",
+        "author": {
+          "did": "did:plc:t4i3a4fawuzge3dsw2i2h2fw",
+          "handle": "markjacob.bsky.social",
+          "display_name": "Mark Jacob"
+        },
+        "text": "Jake Tapper carrying water for the dictator.",
+        "created_at": "2026-12-28T17:59:19.198Z",
+        "indexed_at": "2026-12-28T17:59:19.415Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5qpb2qte22y",
+      "cid": "bafyreiet646wcg7qeqqkignapvtshyo5hlnw7s66kylsfttsqk2ihtsxh4",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "What even is that flag on the drone in the first image? That's clearly not a Cuban flag.",
+      "created_at": "2026-12-28T17:50:09.865Z",
+      "reply_count": 0,
+      "repost_count": 1,
+      "like_count": 8,
+      "indexed_at": "2026-12-28T17:50:10.221Z",
+      "reply_context": {
+        "uri": "at://did:plc:sgti3jsgu3luif24tokvth3a/app.bsky.feed.post/3n5qnvhlhyc2y",
+        "cid": "bafyreigjiopatnjyskcmcw3vhyhyrb644dn7f2f46c4yutwtehqn2frkty",
+        "author": {
+          "did": "did:plc:sgti3jsgu3luif24tokvth3a",
+          "handle": "joshtpm.bsky.social",
+          "display_name": "Josh Marshall"
+        },
+        "text": "Honestly surprised they released these. I don't think any half way sane person looks at these photos and doesn't either laugh or have flashbacks to building model airplanes as a kid.",
+        "created_at": "2026-12-28T17:25:46.919Z",
+        "indexed_at": "2026-12-28T17:25:48.021Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5qox6w7ak2y",
+      "cid": "bafyreicjgm4qcncieezath6aan3qdckzwy72h2bjmfjr462o5l3bgcvpla",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "ah, got it. this paper airplane is allegedly evidence of a Cuban weapons program that is supposed to be some kind of threat to us.",
+      "created_at": "2026-12-28T17:44:38.691Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 3,
+      "indexed_at": "2026-12-28T17:44:39.215Z",
+      "reply_context": {
+        "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5qopfrvxk2q",
+        "cid": "bafyreihxwl2kyrbsf6aegpspbpfficsvumuiapct5tvku7ycjz6u4rhv2i",
+        "author": {
+          "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+          "handle": "digthatdata.bsky.social",
+          "display_name": "David Marx"
+        },
+        "text": "what even is this? what's the claim/context here? apparently I'm really late to the party.",
+        "created_at": "2026-12-28T17:40:17.454Z",
+        "indexed_at": "2026-12-28T17:40:18.223Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5qopfrvxk2q",
+      "cid": "bafyreihxwl2kyrbsf6aegpspbpfficsvumuiapct5tvku7ycjz6u4rhv2i",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "what even is this? what's the claim/context here? apparently I'm really late to the party.",
+      "created_at": "2026-12-28T17:40:17.454Z",
+      "reply_count": 1,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-28T17:40:18.223Z",
+      "reply_context": {
+        "uri": "at://did:plc:sgti3jsgu3luif24tokvth3a/app.bsky.feed.post/3n5qnvhlhyc2y",
+        "cid": "bafyreigjiopatnjyskcmcw3vhyhyrb644dn7f2f46c4yutwtehqn2frkty",
+        "author": {
+          "did": "did:plc:sgti3jsgu3luif24tokvth3a",
+          "handle": "joshtpm.bsky.social",
+          "display_name": "Josh Marshall"
+        },
+        "text": "Honestly surprised they released these. I don't think any half way sane person looks at these photos and doesn't either laugh or have flashbacks to building model airplanes as a kid.",
+        "created_at": "2026-12-28T17:25:46.919Z",
+        "indexed_at": "2026-12-28T17:25:48.021Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:cnpe7qvcyjrhm6w7w7e4atur/app.bsky.feed.post/3n5qiiu567s2c",
+      "cid": "bafyreidrxirtiwkwjcbdgt322aomdtichxbua2nsv4xgulwmbdtcrz3jda",
+      "author": {
+        "did": "did:plc:cnpe7qvcyjrhm6w7w7e4atur",
+        "handle": "kevinmkruse.bsky.social",
+        "display_name": "Kevin M. Kruse"
+      },
+      "text": "If you've got a Republican senator or congressman, this is your moment to work the phones and scream for impeachment",
+      "created_at": "2026-12-28T15:49:15.172Z",
+      "reply_count": 88,
+      "repost_count": 832,
+      "like_count": 3588,
+      "indexed_at": "2026-12-28T15:49:00.516Z",
+      "is_reply": false
+    },
+    {
+      "uri": "at://did:plc:73uwondbkeafoi6xzbyagzyq/app.bsky.feed.post/3n5qktvrsis2h",
+      "cid": "bafyreifw3wzkzvqllemjvyfix5vwvyhptat3pizqi6uyigzwwtt7qktjxi",
+      "author": {
+        "did": "did:plc:73uwondbkeafoi6xzbyagzyq",
+        "handle": "thetransmitter.bsky.social",
+        "display_name": "The Transmitter "
+      },
+      "text": "This year, neuroscientists made discoveries that expanded our understanding of the brain, celebrated the Nobel Prize for optogenetics, and more. In our “Best of Neuroscience 2026” year-end report, 21 neuroscientists share their must-not-miss research. \n\nwww.thetransmitter.org/the-best-of-...",
+      "created_at": "2026-12-28T16:31:12.751Z",
+      "reply_count": 1,
+      "repost_count": 10,
+      "like_count": 27,
+      "indexed_at": "2026-12-28T16:31:14.014Z",
+      "is_reply": false,
+      "embed": {
+        "type": "app.bsky.embed.external"
+      }
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5ptzbbayc23",
+      "cid": "bafyreihfoyfni2tzkwvmruuzzd7l5zbnpidw6jgdcjk3wfqiv3rge6pygq",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "It's called the Fifa Peace Prize.",
+      "created_at": "2026-12-28T09:42:37.229Z",
+      "reply_count": 1,
+      "repost_count": 0,
+      "like_count": 4,
+      "indexed_at": "2026-12-28T09:42:37.813Z",
+      "reply_context": {
+        "uri": "at://did:plc:bovxqot4xulmbzxmjymdczcg/app.bsky.feed.post/3n5ptoynqvc2w",
+        "cid": "bafyreihj77mjif2mqzwv5deakukgvb7qnsx4mzn4qcv47jkzmdgaswzfaa",
+        "author": {
+          "did": "did:plc:bovxqot4xulmbzxmjymdczcg",
+          "handle": "trappmartin.eurosky.social",
+          "display_name": "Martin Trapp"
+        },
+        "text": "Is there a Nobel Prize for war? I’d know someone to nominate.",
+        "created_at": "2026-12-28T09:36:52.653Z",
+        "indexed_at": "2026-12-28T09:36:52.818Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5ptusajvs2q",
+      "cid": "bafyreiacmdizxps6v6nooeneabk7dezt3gecwz7awk6vm2sdm2i47sxfs4",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "oh wow, she even has it organized month-by-month.",
+      "created_at": "2026-12-28T09:40:07.259Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 2,
+      "indexed_at": "2026-12-28T09:40:07.713Z",
+      "reply_context": {
+        "uri": "at://did:plc:yyjm6azqeob2dqgn47e4g6uf/app.bsky.feed.post/3n5pnysvrsk2a",
+        "cid": "bafyreicy7qojgnwfnchqwbgbbtrum4ktrkpwrhphkdc2duqo7c4usecz4q",
+        "author": {
+          "did": "did:plc:yyjm6azqeob2dqgn47e4g6uf",
+          "handle": "thierryaaron.bsky.social",
+          "display_name": "Dr. Aaron Thierry"
+        },
+        "text": "Great video by @elliesleightholm.bsky.social on the extraordinary year in mathematics.\n\nIf you're one of those still parroting that line about AIs being stochastic parrots please watch this.\n\n2027 is set be even more incredible 😲",
+        "created_at": "2026-12-28T07:54:59.722Z",
+        "indexed_at": "2026-12-28T07:55:01.117Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5pso4kt3s2e",
+      "cid": "bafyreiflbmw3lu3buz2fvzaltrk2irp3bmkx2jhaxboeqlwjw2nljzdubi",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "It is by will alone I set my mind in motion. \nIt is by the juice of Sapho that thoughts acquire speed, the lips acquire stains, the stains become a warning.\nIt is by will alone I set my mind in motion.",
+      "created_at": "2026-12-28T09:18:29.458Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-28T09:18:29.718Z",
+      "is_reply": false
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5prx4kp4s2q",
+      "cid": "bafyreidk7nxqbdcun4w3xaeqxut2prqpoldeuwovkisirpquaj6clmrska",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "no argument here",
+      "created_at": "2026-12-28T09:05:37.704Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 2,
+      "indexed_at": "2026-12-28T09:05:38.215Z",
+      "reply_context": {
+        "uri": "at://did:plc:565ebob5f6hw33hjdkxty6qj/app.bsky.feed.post/3n5pqznvqsk23",
+        "cid": "bafyreigs3a2hdzxtxct6hihvkjmumpa4gswphnent7s35afkxteo74ckti",
+        "author": {
+          "did": "did:plc:565ebob5f6hw33hjdkxty6qj",
+          "handle": "tedunderwood.com",
+          "display_name": "Ted Underwood"
+        },
+        "text": "For sure. Already happening. We have basically the Star Trek ship computer and people are yawning",
+        "created_at": "2026-12-28T08:49:09.259Z",
+        "indexed_at": "2026-12-28T08:49:09.614Z"
+      },
+      "is_reply": true,
+      "embed": {
+        "type": "app.bsky.embed.record"
+      }
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5pqplsyfk2q",
+      "cid": "bafyreiezhw6qggodnefrbxnlopxhyh4glj2vrk6moukkfx6yzol7oquxxq",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "Also: don't sleep on people's ability to adapt their expectations to a new baseline. Consider how quickly we went from marveling at the luxury of personal cellphones to complaining about how slow inflight wifi is.",
+      "created_at": "2026-12-28T08:43:31.526Z",
+      "reply_count": 1,
+      "repost_count": 0,
+      "like_count": 8,
+      "indexed_at": "2026-12-28T08:43:32.020Z",
+      "reply_context": {
+        "uri": "at://did:plc:565ebob5f6hw33hjdkxty6qj/app.bsky.feed.post/3n5pqdhraac23",
+        "cid": "bafyreidfipxelcx3c3qr2s4pa3pez7wjvosfhj7nmrr6xwibjchm64ckf4",
+        "author": {
+          "did": "did:plc:565ebob5f6hw33hjdkxty6qj",
+          "handle": "tedunderwood.com",
+          "display_name": "Ted Underwood"
+        },
+        "text": "That is, limits on reasoning were quietly functioning as a useful brake. If you reduce reasoning friction, it just means pressure falls more directly on the social and institutional processes that are the actual bottleneck. Productivity increases slightly; complaints about spam increase more.",
+        "created_at": "2026-12-28T08:36:44.621Z",
+        "indexed_at": "2026-12-28T08:36:44.913Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5pgzmpjfs2e",
+      "cid": "bafyreibcoi2rnjtb3czlribjj7q7aeczfu5cg6cyb6pnmcuwocrz4ynjum",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "hey remember when GPT2 was too dangerous to release publicly?",
+      "created_at": "2026-12-28T05:50:10.587Z",
+      "reply_count": 1,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-28T05:50:11.114Z",
+      "reply_context": {
+        "uri": "at://did:plc:jprefrxpjj2no24k5fnjxzq5/app.bsky.feed.post/3n5pgwgkb722c",
+        "cid": "bafyreidajzyh7bn4j7jfvyqfqkvh6xnj4g76csfl7j7aiyxved77h33a7m",
+        "author": {
+          "did": "did:plc:jprefrxpjj2no24k5fnjxzq5",
+          "handle": "gcampax.com",
+          "display_name": "Giovanni Campagna"
+        },
+        "text": "On one hand, what Anthropic is doing is insane and absurd. On the other hand, we all thought the same about what OpenAI was doing in 2019-2020...",
+        "created_at": "2026-12-28T05:48:23.461Z",
+        "indexed_at": "2026-12-28T05:48:23.814Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5pfhfwwe22q",
+      "cid": "bafyreiazzwq3py3ofcg7z6tpd4vkiuejlip5qsgxhs7mrx4djmwwbrop5a",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "www.anthropic.com/research/ai-...",
+      "created_at": "2026-12-28T05:22:05.768Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-28T05:22:06.618Z",
+      "is_reply": true,
+      "reply_to_uri": "at://did:plc:7bx6ks4hegfffwikddvfiooi/app.bsky.feed.post/3n5ofrzmsnk2j",
+      "embed": {
+        "type": "app.bsky.embed.external"
+      }
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5pfcjmtx22q",
+      "cid": "bafyreietpdlhpyf4yb62aay7oaxqvbh4yvxqiakkcvfsllheon4f4frvs4",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "Literally.",
+      "created_at": "2026-12-28T05:19:21.860Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 2,
+      "indexed_at": "2026-12-28T05:19:23.415Z",
+      "reply_context": {
+        "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5pdaoamxk2p",
+        "cid": "bafyreifrgphdssfi2e7loxaoaxg7omzxgs6xtrbaxms5bd66pgq4dz5cki",
+        "author": {
+          "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+          "handle": "digthatdata.bsky.social",
+          "display_name": "David Marx"
+        },
+        "text": "They don't even try to hide it. They brag about doing this. They think it's a flex. And in the same sentence, will tell you how concerned they are about AI safety. Like a safety conscious base jumper.",
+        "created_at": "2026-12-28T04:42:32.110Z",
+        "indexed_at": "2026-12-28T04:42:32.313Z"
+      },
+      "is_reply": true,
+      "embed": {
+        "type": "app.bsky.embed.external"
+      }
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5pdaoamxk2p",
+      "cid": "bafyreifrgphdssfi2e7loxaoaxg7omzxgs6xtrbaxms5bd66pgq4dz5cki",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "They don't even try to hide it. They brag about doing this. They think it's a flex. And in the same sentence, will tell you how concerned they are about AI safety. Like a safety conscious base jumper.",
+      "created_at": "2026-12-28T04:42:32.110Z",
+      "reply_count": 1,
+      "repost_count": 1,
+      "like_count": 6,
+      "indexed_at": "2026-12-28T04:42:32.313Z",
+      "is_reply": false,
+      "embed": {
+        "type": "app.bsky.embed.record"
+      }
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5pczqxbh22p",
+      "cid": "bafyreie3sgmgzatfkwdhnddqwfblv7agicrjbdpsrsohkyyoa42zxcbzz4",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "Deep sea poly-metallic nodules are basically an alien ecosystem that we're falling over ourselves to exploit in a manner that does irrevocable damage. Straight up Borg/Galactus shit.",
+      "created_at": "2026-12-28T04:38:40.069Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 4,
+      "indexed_at": "2026-12-28T04:38:40.217Z",
+      "is_reply": false
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5p725inic2p",
+      "cid": "bafyreieo5r6v4ozjw6rzwx77w4wtz3mpnxa2t37kxsnyoejpq3te372pzu",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "If you read old comp ling research, it was actually originally \"Tolkiens\"",
+      "created_at": "2026-12-28T03:27:18.253Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 4,
+      "indexed_at": "2026-12-28T03:27:18.719Z",
+      "reply_context": {
+        "uri": "at://did:plc:6rdthm3ihpqfd7vn2q2ktjrz/app.bsky.feed.post/3n5p6riep322q",
+        "cid": "bafyreiaww5mbqriz4lelionz3p4i6le5rpugl4656jmkiufcc25ufxsd3y",
+        "author": {
+          "did": "did:plc:6rdthm3ihpqfd7vn2q2ktjrz",
+          "handle": "colin-fraser.net",
+          "display_name": "Colin"
+        },
+        "text": "",
+        "created_at": "2026-12-28T03:22:27.668Z",
+        "indexed_at": "2026-12-28T03:22:28.015Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5p4odh4zk23",
+      "cid": "bafyreibpszhp3oaxnzbq47yajiufh66hztmyjtuaecelxr7iyowuylnolm",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "picard_facepalm.gif",
+      "created_at": "2026-12-28T02:44:54.358Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 12,
+      "indexed_at": "2026-12-28T02:44:55.718Z",
+      "reply_context": {
+        "uri": "at://did:plc:vszw3ess46odfhnzdsy4huae/app.bsky.feed.post/3n5p4ewxrmk2g",
+        "cid": "bafyreib36rfchn2bnmewqpzdd3sc2gclg4cv2da6xzwpqlke3vxe67mp5e",
+        "author": {
+          "did": "did:plc:vszw3ess46odfhnzdsy4huae",
+          "handle": "segyges.bsky.social",
+          "display_name": "SE Gyges"
+        },
+        "text": "solid ai explainer",
+        "created_at": "2026-12-28T02:39:39.282Z",
+        "indexed_at": "2026-12-28T02:39:39.213Z"
+      },
+      "is_reply": true,
+      "embed": {
+        "type": "app.bsky.embed.images"
+      }
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5p3ij2zc223",
+      "cid": "bafyreidrd7no3ejanjlbwrlit3yumbtbwc7pympc56yc5iefit4jueng74",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "\"WE'RE ALL GONNA DIE!!! .... You... uh... You thinking what I'm thinking?\"",
+      "created_at": "2026-12-28T02:23:45.184Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 1,
+      "indexed_at": "2026-12-28T02:23:45.618Z",
+      "reply_context": {
+        "uri": "at://did:plc:lvwodiqbcwtvas6n4nfpkokt/app.bsky.feed.post/3n5owq45sck2n",
+        "cid": "bafyreibckszisxpx4dks5eh4c4aftphbin4lkllkeh3qs5vb2xgdl25fue",
+        "author": {
+          "did": "did:plc:lvwodiqbcwtvas6n4nfpkokt",
+          "handle": "surcomplicated.bsky.social",
+          "display_name": "Zoomer Antimillenarian"
+        },
+        "text": "And the sex cult part, too.",
+        "created_at": "2026-12-28T00:58:31.370Z",
+        "indexed_at": "2026-12-28T00:58:31.517Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5p2y2fzfc26",
+      "cid": "bafyreihyfnuprcvnwm7qqiibi5zzusxgrjzdsl5nlta3ngicgbfrvq3suy",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "imagine how embarrassing it must be for all of the military personnel stationed there. guarding the president's weekend beach house and luxury gulf resort for fellow billionaires. with their lives. while he starts wars no one wants for reasons he can't articulate.",
+      "created_at": "2026-12-28T02:14:32.944Z",
+      "reply_count": 0,
+      "repost_count": 1,
+      "like_count": 12,
+      "indexed_at": "2026-12-28T02:14:33.413Z",
+      "reply_context": {
+        "uri": "at://did:plc:ydvs4lrcea4y7njk5u5x3jpq/app.bsky.feed.post/3n5p2gf5yyc2h",
+        "cid": "bafyreic5l6rfn7o63qnnmucomgqm3xpvywoxxck2kpfbi7qtcrc25i2bbu",
+        "author": {
+          "did": "did:plc:ydvs4lrcea4y7njk5u5x3jpq",
+          "handle": "denahyena.bsky.social",
+          "display_name": "Dena Hyena"
+        },
+        "text": "Well, they've already set up anti-air at MAL.",
+        "created_at": "2026-12-28T02:04:40.238Z",
+        "indexed_at": "2026-12-28T02:05:48.416Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5p22y6rn22n",
+      "cid": "bafyreieexuvhrbk7uxnxqcuc4y46vw6wkohpjs6gia2eesqmschilnwdzy",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "fun fact: humans are machines that turn pizza into more humans.",
+      "created_at": "2026-12-28T01:58:17.533Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 3,
+      "indexed_at": "2026-12-28T01:58:17.915Z",
+      "reply_context": {
+        "uri": "at://did:plc:w6ywzmp4mzarlefzs52qado6/app.bsky.feed.post/3n5ozwjfhuc2b",
+        "cid": "bafyreicq27exwkxflt7q5l5kbszkmhfa4z7uv3ka2qbqob665pldprtbhq",
+        "author": {
+          "did": "did:plc:w6ywzmp4mzarlefzs52qado6",
+          "handle": "crumb.bsky.social",
+          "display_name": "miss crumb"
+        },
+        "text": "i wanna see a humanoid robot autonomously procure the materials to self replicate so bad",
+        "created_at": "2026-12-28T01:55:47.806Z",
+        "indexed_at": "2026-12-28T01:55:48.215Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5ozwygigs2n",
+      "cid": "bafyreifzapb5lpfamdqoquooi3oc4vwuca5hnv3qgtwybcuv5uhwn5sqde",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "omg is judge Reyes gonna get to enjoy her whole vacation undisturbed??",
+      "created_at": "2026-12-28T01:56:03.568Z",
+      "reply_count": 0,
+      "repost_count": 3,
+      "like_count": 23,
+      "indexed_at": "2026-12-28T01:56:03.819Z",
+      "reply_context": {
+        "uri": "at://did:plc:36eqtmzysqf7wsslczw4uxcd/app.bsky.feed.post/3n5ozae2wds26",
+        "cid": "bafyreicsqli7nv64v3vonaoyb4bzujizhnmqb4q3vkhhme6zlkmrikbmte",
+        "author": {
+          "did": "did:plc:36eqtmzysqf7wsslczw4uxcd",
+          "handle": "chrisgeidner.bsky.social",
+          "display_name": "Chris Geidner"
+        },
+        "text": "BREAKING: DC Circuit panel keeps lower court ruling in place protecting current trans service members, denying DOJ's effort to stay an order in the trans military case. \n\nDOJ claimed Judge Reyes was modifying her injunction. All three judges on the DC Circuit panel said: No, that's not what she did.",
+        "created_at": "2026-12-28T01:43:24.015Z",
+        "indexed_at": "2026-12-28T01:43:26.213Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:36eqtmzysqf7wsslczw4uxcd/app.bsky.feed.post/3n5ozae2wds26",
+      "cid": "bafyreicsqli7nv64v3vonaoyb4bzujizhnmqb4q3vkhhme6zlkmrikbmte",
+      "author": {
+        "did": "did:plc:36eqtmzysqf7wsslczw4uxcd",
+        "handle": "chrisgeidner.bsky.social",
+        "display_name": "Chris Geidner"
+      },
+      "text": "BREAKING: DC Circuit panel keeps lower court ruling in place protecting current trans service members, denying DOJ's effort to stay an order in the trans military case. \n\nDOJ claimed Judge Reyes was modifying her injunction. All three judges on the DC Circuit panel said: No, that's not what she did.",
+      "created_at": "2026-12-28T01:43:24.015Z",
+      "reply_count": 10,
+      "repost_count": 427,
+      "like_count": 1568,
+      "indexed_at": "2026-12-28T01:43:26.213Z",
+      "is_reply": false,
+      "embed": {
+        "type": "app.bsky.embed.recordWithMedia"
+      }
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5ozt2cj322n",
+      "cid": "bafyreiavimd7hm5lotv4qugegwqn6i7mqbxdo67epy5yeeaed5krdlpyqy",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "that'd be hilarious if US military action against Cuba fucked with people's experience at maralago",
+      "created_at": "2026-12-28T01:53:51.317Z",
+      "reply_count": 1,
+      "repost_count": 1,
+      "like_count": 11,
+      "indexed_at": "2026-12-28T01:53:51.717Z",
+      "reply_context": {
+        "uri": "at://did:plc:rjcqo6bkgdrkneziupjty7xm/app.bsky.feed.post/3n5oywzurpk2t",
+        "cid": "bafyreicy6ngtro5u3nz5hz6tpvihwegk2qfdmovvl32hzmtxp3qzz2m5my",
+        "author": {
+          "did": "did:plc:rjcqo6bkgdrkneziupjty7xm",
+          "handle": "irhottakes.bsky.social",
+          "display_name": "Starfire’s Deranged Neocon Foreign Policy Podcast"
+        },
+        "text": "“Well, garsh, Mick. That looks like a Shahed.”",
+        "created_at": "2026-12-28T01:38:11.343Z",
+        "indexed_at": "2026-12-28T01:38:11.715Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5ozko7plk2n",
+      "cid": "bafyreiahbjq6xl6n6o45gefuazmr6wkavahemfvfpnq2c4rrlocfjs4zdi",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "that's what your wife gets after all those years in the amateur boxing circuit.",
+      "created_at": "2026-12-28T01:49:10.207Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 21,
+      "indexed_at": "2026-12-28T01:49:10.614Z",
+      "reply_context": {
+        "uri": "at://did:plc:ptwfknk5mn2c7mwpvjrfnoay/app.bsky.feed.post/3n5oz7lxons25",
+        "cid": "bafyreibb2wizy7c7qbthq37ktuwyjlfjkrlmwxtbnokvtonlrpq43ar5de",
+        "author": {
+          "did": "did:plc:ptwfknk5mn2c7mwpvjrfnoay",
+          "handle": "theophite.bsky.social",
+          "display_name": "rev. howard arson"
+        },
+        "text": "the guy was looking at a ring-enhancing right frontal lesion the size of a tangerine",
+        "created_at": "2026-12-28T01:42:58.748Z",
+        "indexed_at": "2026-12-28T01:43:00.516Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5ozia7kn22n",
+      "cid": "bafyreid7r57rdw7t3q4japuu5ntkawxfkr7tcdzfec7i426bqa45txf3mq",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "\"we're... uh... we're just double checking to make sure we're reading this correctly. we'll get back to you soon. go spend time with your family.\"",
+      "created_at": "2026-12-28T01:47:48.409Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 4,
+      "indexed_at": "2026-12-28T01:47:48.817Z",
+      "reply_context": {
+        "uri": "at://did:plc:p66jie34yptdjwglyftphkgj/app.bsky.feed.post/3n5oz2a77ws2n",
+        "cid": "bafyreiebg7qtydyd6dd3frzjlrw3g5gzbwtcaehfsb2qanmcrqghvdwoia",
+        "author": {
+          "did": "did:plc:p66jie34yptdjwglyftphkgj",
+          "handle": "christosilvia.bsky.social",
+          "display_name": "Christo Silvia"
+        },
+        "text": "Oh man, getting a test and then them being really radio silent about it is the worst",
+        "created_at": "2026-12-28T01:39:58.634Z",
+        "indexed_at": "2026-12-28T01:39:56.919Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5orc2jkls2p",
+      "cid": "bafyreia54iwaqh2waebtgs3l7ta27bbi6izpx3elm3vmcqrofwdbeueqrm",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "Also, exiting Afghanistan (and on that insane schedule) was something trump committed Biden to. Biden is an adult and understands that the presidency is an office you occupy, which means you are generally bound to commitments made by previous holders of the office.",
+      "created_at": "2026-12-27T23:21:11.187Z",
+      "reply_count": 1,
+      "repost_count": 0,
+      "like_count": 20,
+      "indexed_at": "2026-12-27T23:21:11.620Z",
+      "reply_context": {
+        "uri": "at://did:plc:653jhyt3ee53344pngkbxlyr/app.bsky.feed.post/3n5or47hhvs2j",
+        "cid": "bafyreifhmjdgmu73iufrcjdvnq6ytrvm7crtieiuwgsfb4uwceanro3mte",
+        "author": {
+          "did": "did:plc:653jhyt3ee53344pngkbxlyr",
+          "handle": "honchojunky.bsky.social",
+          "display_name": "Honcho Junky 🦁"
+        },
+        "text": "Remembering Biden for Afghanistan? It’s a bit right? \n\nLike, yes you could pick Gaza. Or not going after Trump hard enough, or probably 3-4 other things before you get to Afghanistan.",
+        "created_at": "2026-12-27T23:17:55.034Z",
+        "indexed_at": "2026-12-27T23:17:55.414Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5onjg3lok2s",
+      "cid": "bafyreidv2m3vixfdcnvoxxaum2iz4nk3f4sqvpnyda2xpnq2mc63dn5jku",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "what atheists have is justifications better than \"because self-endorsing authorities told me to stop questioning the source of their authority.\"",
+      "created_at": "2026-12-27T22:13:43.225Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-27T22:13:43.719Z",
+      "reply_context": {
+        "uri": "at://did:plc:4z7vjxv47t6gk4yknfxiaiwb/app.bsky.feed.post/3n5omojedvc2y",
+        "cid": "bafyreif5mkdz3cbflmbamxkdd3i2itxaoiu5c5xlv3xiunyy57okeq2k5i",
+        "author": {
+          "did": "did:plc:4z7vjxv47t6gk4yknfxiaiwb",
+          "handle": "drugmonkey.bsky.social",
+          "display_name": "Drug Monkey"
+        },
+        "text": "First metaphysical question: is it bad to leave your age appropriate wife to shack up with a much younger woman who works for you?",
+        "created_at": "2026-12-27T21:58:40.690Z",
+        "indexed_at": "2026-12-27T21:58:40.913Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5okheanc224",
+      "cid": "bafyreict4vriigli57eehnkesbgpgb5ekdvy6gys2aucoqaaq4n2q3tvyq",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "I have no keyboard and I must type",
+      "created_at": "2026-12-27T21:18:52.961Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 1,
+      "indexed_at": "2026-12-27T21:18:53.422Z",
+      "reply_context": {
+        "uri": "at://did:plc:gu5az3iedw32t4kmsqmtwvjn/app.bsky.feed.post/3n5okf5mstk2a",
+        "cid": "bafyreidns7ooth6gtebqximvepvwve2vbr353eeunb7vghqf5vh26d4lte",
+        "author": {
+          "did": "did:plc:gu5az3iedw32t4kmsqmtwvjn",
+          "handle": "afamiglietti.org",
+          "display_name": "Festive AF"
+        },
+        "text": "True. But the band name parallel demands the future tense.",
+        "created_at": "2026-12-27T21:17:38.911Z",
+        "indexed_at": "2026-12-27T21:17:36.520Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5okam3ve224",
+      "cid": "bafyreicemzp4zxtdsvuvzsmosqbechgliz75qw3qmrboqtsd34iv3z7aou",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "it already did",
+      "created_at": "2026-12-27T21:15:06.313Z",
+      "reply_count": 1,
+      "repost_count": 0,
+      "like_count": 1,
+      "indexed_at": "2026-12-27T21:15:06.716Z",
+      "reply_context": {
+        "uri": "at://did:plc:gu5az3iedw32t4kmsqmtwvjn/app.bsky.feed.post/3n5ohfgfmnk2o",
+        "cid": "bafyreies5gl76oj55iuzlubawodtazf2jhi73hwhan4tl3dgpbtewhsn6u",
+        "author": {
+          "did": "did:plc:gu5az3iedw32t4kmsqmtwvjn",
+          "handle": "afamiglietti.org",
+          "display_name": "Festive AF"
+        },
+        "text": "The Web Will Eat Itself",
+        "created_at": "2026-12-27T20:24:06.885Z",
+        "indexed_at": "2026-12-27T20:24:04.613Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5ojzxkit224",
+      "cid": "bafyreiazlp27f33d2v767lnr5ifyzpm4u2ce5qfxa3mukkd2i4ywt7pkxa",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "Conversely: I think misdirection is a natural part of the pre-training data distribution because it's such a commonly leveraged technique in normal writing and communication. I think what's more likely is that frontier models actively have that capability suppressed, and it affects their writing.",
+      "created_at": "2026-12-27T21:11:23.444Z",
+      "reply_count": 1,
+      "repost_count": 0,
+      "like_count": 4,
+      "indexed_at": "2026-12-27T21:11:24.013Z",
+      "reply_context": {
+        "uri": "at://did:plc:565ebob5f6hw33hjdkxty6qj/app.bsky.feed.post/3n5ohxt4mck2o",
+        "cid": "bafyreif4m3nmeyl5w6csw4ly53fm7rn73reiyhuaoofnmfiw7wo2n5tazu",
+        "author": {
+          "did": "did:plc:565ebob5f6hw33hjdkxty6qj",
+          "handle": "tedunderwood.com",
+          "display_name": "Ted Underwood"
+        },
+        "text": "This is why I think it may be a while before LLMs write really good fiction. I don't think it's impossible to give them better theory of mind, but the reason you need it ... is for misdirection. And a lot of companies may get understandably nervous about teaching them to excel at that.",
+        "created_at": "2026-12-27T20:34:24.202Z",
+        "indexed_at": "2026-12-27T20:34:24.419Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:tbqqvyv6pjjww44glrmycaxl/app.bsky.feed.post/3n5nfa3hrj22g",
+      "cid": "bafyreidf3asddax56mb2mxsksjoxkttkei7opz4xw5wrccrdcoe4o6p2hy",
+      "author": {
+        "did": "did:plc:tbqqvyv6pjjww44glrmycaxl",
+        "handle": "carlbergstrom.com",
+        "display_name": "Carl T. Bergstrom"
+      },
+      "text": "The Springer Nature outage has reached 72 hours, with minimal information about the outage and no timeline for restoring access.\n\nWe're talking one fifth of the world's scientific literature.\n\nSpringer Nature owes a duty of care to the scholarly community. This is a spectacular failure of that duty.",
+      "created_at": "2026-12-27T10:12:40.429Z",
+      "reply_count": 45,
+      "repost_count": 702,
+      "like_count": 1825,
+      "indexed_at": "2026-12-27T10:12:40.915Z",
+      "is_reply": false,
+      "embed": {
+        "type": "app.bsky.embed.record"
+      }
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5obmirp5c2j",
+      "cid": "bafyreih7uqalbkesehki6sa6vaiolbkkyfkbfzsixyje3stsbr6z7nh6se",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "It's like anthropic is on a mission to become an amalgam of all of the different bogeymen they dream up.\n\n\"Oh, you think our x-risk narrative is bullshit? We'll just have to deliberately manifest all of those narrow, previously non-existent problems into existence ourselves then. Checkmate, haters!\"",
+      "created_at": "2026-12-27T18:40:41.809Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 2,
+      "indexed_at": "2026-12-27T18:40:42.313Z",
+      "reply_context": {
+        "uri": "at://did:plc:u73ld57pmwsta45y45uitdfi/app.bsky.feed.post/3n5oaxxxf7c2f",
+        "cid": "bafyreifn4punb6m3fd7dcgc7cd6zwdskwbncbd4cgdjfc5q7tqaywr6daa",
+        "author": {
+          "did": "did:plc:u73ld57pmwsta45y45uitdfi",
+          "handle": "ekazakos.bsky.social",
+          "display_name": "Evangelos Kazakos"
+        },
+        "text": "What the fuck is wrong with people??!!",
+        "created_at": "2026-12-27T18:29:13.077Z",
+        "indexed_at": "2026-12-27T18:29:13.419Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5oaf5nfms2s",
+      "cid": "bafyreigi37hzulad65pivyzkgcghnao4as3yeczddbar2zxn2vaowzowxy",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "I think that \"FIRST CLASS LOSER\" card probably qualifies as commentary.",
+      "created_at": "2026-12-27T18:18:41.511Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-27T18:18:41.918Z",
+      "reply_context": {
+        "uri": "at://did:plc:gtiydtetgfsqdqtrvw7dtmeg/app.bsky.feed.post/3n5nyosgq7f2s",
+        "cid": "bafyreih64quv5mbjfuw2a6umzq6vnapr47doopdz7vq3tnu4ewxhgzuloq",
+        "author": {
+          "did": "did:plc:gtiydtetgfsqdqtrvw7dtmeg",
+          "handle": "moments2remember.link",
+          "display_name": "News to Remember"
+        },
+        "text": "🔥 Dropkick Murphys put footage of Donald Trump and Jeffrey Epstein together on the big screen for the whole arena to see.\n\nNo commentary. No spin. Just the footage.\n\nMAKE SURE THIS GETS SEEN!",
+        "created_at": "2026-12-27T16:00:55.179Z",
+        "indexed_at": "2026-12-27T16:00:56.117Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5o5fckqbc2e",
+      "cid": "bafyreic2m7hnnajs4zhncgfeqmoglmciuoqjffjy72hfuau6srmom254vu",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "The ZipNN paper has some really interesting visualizations of how this sort of weirdness manifests in training dynamics",
+      "created_at": "2026-12-27T17:25:05.441Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 3,
+      "indexed_at": "2026-12-27T17:25:06.020Z",
+      "reply_context": {
+        "uri": "at://did:plc:ptwfknk5mn2c7mwpvjrfnoay/app.bsky.feed.post/3n5o4ytrrok2q",
+        "cid": "bafyreiexgcbcjfwms4i2b45gt5a4qu5segxekzqzy6vwymqqsyk25amxbe",
+        "author": {
+          "did": "did:plc:ptwfknk5mn2c7mwpvjrfnoay",
+          "handle": "theophite.bsky.social",
+          "display_name": "rev. howard arson"
+        },
+        "text": "machine learning is not done in the reals, no model is injective, and it is insane that it is taught this way!",
+        "created_at": "2026-12-27T17:18:07.291Z",
+        "indexed_at": "2026-12-27T17:18:07.716Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5n4xwpdms2v",
+      "cid": "bafyreieibagdbgoks3aq5bvj6tiqbeiwhcuuc5s5ttyczj37lbvx4acvcq",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "ftfy",
+      "created_at": "2026-12-27T07:44:57.064Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 11,
+      "indexed_at": "2026-12-27T07:44:57.517Z",
+      "reply_context": {
+        "uri": "at://did:plc:qfwinostecndnbvwwunsmihi/app.bsky.feed.post/3n5mru4phuc2z",
+        "cid": "bafyreiadlahiyfwelwuak3xvi77vkjgbguinwkj4wqe5gezjojjkn2jvwi",
+        "author": {
+          "did": "did:plc:qfwinostecndnbvwwunsmihi",
+          "handle": "beijingpalmer.bsky.social",
+          "display_name": "BeijingPalmer"
+        },
+        "text": "I resent that I understand this.",
+        "created_at": "2026-12-27T04:25:57.982Z",
+        "indexed_at": "2026-12-27T04:25:58.414Z"
+      },
+      "is_reply": true,
+      "embed": {
+        "type": "app.bsky.embed.record"
+      }
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5n4w3mgtk2v",
+      "cid": "bafyreiavstaakbtt2u3oyibo6eh5bimxhyd2gfrj3xq7ogfh4axyns6wjq",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "get em into Redwall instead",
+      "created_at": "2026-12-27T07:43:55.103Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 1,
+      "indexed_at": "2026-12-27T07:43:55.515Z",
+      "reply_context": {
+        "uri": "at://did:plc:dci5jlffbhbi4ui4inf2wk6i/app.bsky.feed.post/3n5msbbkvuk2x",
+        "cid": "bafyreihmse36c7higsk3lnfpqxnevq3zvwlvhl7shy2gil6mqm34pqre54",
+        "author": {
+          "did": "did:plc:dci5jlffbhbi4ui4inf2wk6i",
+          "handle": "espiers.bsky.social",
+          "display_name": "Elizabeth Spiers"
+        },
+        "text": "I have never read a Harry Potter book and neither have my kid and his immediate friends. I don’t know if they have much long term staying power once the millennial parents who grew up with them stop introducing them to their kids",
+        "created_at": "2026-12-27T04:33:19.281Z",
+        "indexed_at": "2026-12-27T04:33:19.513Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5mw2yjejs2v",
+      "cid": "bafyreigfslnkbqrocnyhvpabpd2gip7vngo3wmom2wda2ge3h3km3s3x54",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "tax havens. bermuda, switzerland, etc.",
+      "created_at": "2026-12-27T05:41:23.435Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 2,
+      "indexed_at": "2026-12-27T05:41:23.815Z",
+      "reply_context": {
+        "uri": "at://did:plc:h25avmes6g7fgcddc3xj7qmg/app.bsky.feed.post/3n5mvw2r2n22q",
+        "cid": "bafyreidwprlp7zuipcpdzlkuk4dz5xuk7bmuxsiodhlfdahqkgflkh3bsm",
+        "author": {
+          "did": "did:plc:h25avmes6g7fgcddc3xj7qmg",
+          "handle": "moultano.bsky.social",
+          "display_name": "Ryan Moulton"
+        },
+        "text": "I wonder which countries would actually cause him to get impeached if he spontaneously attacked them.",
+        "created_at": "2026-12-27T05:38:38.012Z",
+        "indexed_at": "2026-12-27T05:38:36.517Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5mugknzic2i",
+      "cid": "bafyreifrtzurwes7cxnpfk2l3wntpeb6c5np635mwus7zgnippehwtfl3y",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "ssg?",
+      "created_at": "2026-12-27T05:12:04.077Z",
+      "reply_count": 1,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-27T05:12:04.518Z",
+      "reply_context": {
+        "uri": "at://did:plc:wamidydbgu3u6fk3yckaglnz/app.bsky.feed.post/3n5mepdlduk2t",
+        "cid": "bafyreic6o3n3eyojmisvsigjrz7aiv3sphtw6cws3b4vfyaopwyn27qfge",
+        "author": {
+          "did": "did:plc:wamidydbgu3u6fk3yckaglnz",
+          "handle": "philpax.me",
+          "display_name": "philpax"
+        },
+        "text": "overengineered my SSG to the point where it has a DAG with a visualisation for input -> output, and <10ms rebuild times for affected files. truly sicko shit",
+        "created_at": "2026-12-27T00:30:38.770Z",
+        "indexed_at": "2026-12-27T00:30:41.014Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5ms3334zs2v",
+      "cid": "bafyreihiq3uz7x5yohcllted2ywyygqkanjtwxix5niak2nve6jrnmnwhm",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "\"We can't even engineer safety and accountability into our own private, heavily curated, closely guarded recreational spaces, but you'll just have to trust us that we are your only hope for engineering societal safety.\"",
+      "created_at": "2026-12-27T04:29:51.148Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 10,
+      "indexed_at": "2026-12-27T04:29:51.614Z",
+      "reply_context": {
+        "uri": "at://did:plc:vszw3ess46odfhnzdsy4huae/app.bsky.feed.post/3n5i4f7ljgc2j",
+        "cid": "bafyreib6awockafd4v4yqs23snxn5zvl7bsukfjpdyfhzjhtoyuxzcc2le",
+        "author": {
+          "did": "did:plc:vszw3ess46odfhnzdsy4huae",
+          "handle": "segyges.bsky.social",
+          "display_name": "SE Gyges"
+        },
+        "text": "1) completely, unambiguously rape\n2) they are still doing damage control and using the victim as a shield\n\nyou don't get to preside over this and then set the terms on which people judge you for it",
+        "created_at": "2026-12-25T07:51:10.150Z",
+        "indexed_at": "2026-12-25T07:51:10.616Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5mot4jkcs2v",
+      "cid": "bafyreibss74saq7xicxh6mustjpsj6jv5zv2n5d7uopr7gukcyqvxcpycy",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "meh",
+      "created_at": "2026-12-27T03:31:43.008Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 1,
+      "indexed_at": "2026-12-27T03:31:43.517Z",
+      "reply_context": {
+        "uri": "at://did:plc:kamkbb4xfs5pkkowfj77f5b5/app.bsky.feed.post/3n5ml7bmwrex2",
+        "cid": "bafyreigin56h3q3rmiafsllli4hkx3f3e5pd4hifywujaxqp6ox24ct3lu",
+        "author": {
+          "did": "did:plc:kamkbb4xfs5pkkowfj77f5b5",
+          "handle": "itamarst.hachyderm.io.ap.brid.gy",
+          "display_name": "Itamar Turner-Trauring"
+        },
+        "text": "For those not aware, Time Cube is back, as reinterpreted by local Boston/Providence space communist Weather Is Happening: timecube.net/",
+        "created_at": "2026-12-27T02:26:43.000Z",
+        "indexed_at": "2026-12-27T02:26:58.815Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5moc4bsm22v",
+      "cid": "bafyreigeoqtsdir7fu6yqxdv3edufxvm5ctonihw7hdhjgry7qyazzg7ge",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "hand in hand, professional experts and armchair casuals: we scream into the void together.",
+      "created_at": "2026-12-27T03:22:12.328Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 2,
+      "indexed_at": "2026-12-27T03:22:12.817Z",
+      "reply_context": {
+        "uri": "at://did:plc:qpogm67ybm5xhnp4edlvuzwu/app.bsky.feed.post/3n5mhfyvaz222",
+        "cid": "bafyreiclsedfnlvpzlpgs2vd4gjbferafhc7s7uaqizcsykibdfkdsbbgu",
+        "author": {
+          "did": "did:plc:qpogm67ybm5xhnp4edlvuzwu",
+          "handle": "david.raikow.online",
+          "display_name": "David Raikow"
+        },
+        "text": "I literally am a political strategist, which is why I’m confident that my posts won’t shape politics.",
+        "created_at": "2026-12-27T01:19:06.797Z",
+        "indexed_at": "2026-12-27T01:18:36.215Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5m2kfkuic2d",
+      "cid": "bafyreidf54pcrcwxq72qgpakcafsazwbevcqz7wqexcublqiiwwrtxk3aq",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "alternative nominee: \"surreal serendipty\"",
+      "created_at": "2026-12-26T21:28:55.661Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 5,
+      "indexed_at": "2026-12-26T21:28:56.018Z",
+      "reply_context": {
+        "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5m27zash22d",
+        "cid": "bafyreievpmleem2itahsdagsz7i5pccdai55qzkw2hk65wigcey75l2m6a",
+        "author": {
+          "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+          "handle": "digthatdata.bsky.social",
+          "display_name": "David Marx"
+        },
+        "text": "a nominate \"diegetic surrealism\"",
+        "created_at": "2026-12-26T21:23:07.204Z",
+        "indexed_at": "2026-12-26T21:23:07.714Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5m27zash22d",
+      "cid": "bafyreievpmleem2itahsdagsz7i5pccdai55qzkw2hk65wigcey75l2m6a",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "a nominate \"diegetic surrealism\"",
+      "created_at": "2026-12-26T21:23:07.204Z",
+      "reply_count": 1,
+      "repost_count": 1,
+      "like_count": 7,
+      "indexed_at": "2026-12-26T21:23:07.714Z",
+      "reply_context": {
+        "uri": "at://did:plc:h25avmes6g7fgcddc3xj7qmg/app.bsky.feed.post/3n5lzpl77nc26",
+        "cid": "bafyreievdsk2owwriu7hf27cfwszcqhstt2rmsmhmtyjcrbezsbxdymwia",
+        "author": {
+          "did": "did:plc:h25avmes6g7fgcddc3xj7qmg",
+          "handle": "moultano.bsky.social",
+          "display_name": "Ryan Moulton"
+        },
+        "text": "We need a word for this style of nature photography where the conceit is to find a situation so amazingly coincidental that it seems artificial, but it's real. Anti-naturalism, maybe.",
+        "created_at": "2026-12-26T21:13:55.598Z",
+        "indexed_at": "2026-12-26T21:13:54.518Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5luvvtvjk2d",
+      "cid": "bafyreigwnuubwz76sd2xrexk6ekqgmy7s4x3x7noznwflpqz7xh2ajzd5a",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "falling on a board, you generally roll and dissipate energy rotating instead of slamming hard into a flat stop and leaving a garage sale behind you. if you've never tried it, you might be surprised how safe it is.",
+      "created_at": "2026-12-26T19:47:59.145Z",
+      "reply_count": 1,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-26T19:47:59.528Z",
+      "reply_context": {
+        "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5luvvmm4s2d",
+        "cid": "bafyreianqy3m3fvufkwsmwvk4sk6ukvwfgdb6k65o33aswvqiursxz3bdi",
+        "author": {
+          "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+          "handle": "digthatdata.bsky.social",
+          "display_name": "David Marx"
+        },
+        "text": "it's actually way harder to injure yourself that way on a snowboard than on skis because your legs aren't able to move independently. the one time I hurt my ankle snowboarding was because i slipped in the park and got caught between my legs by the lip of an upwards curved rail.",
+        "created_at": "2026-12-26T19:47:59.144Z",
+        "indexed_at": "2026-12-26T19:47:59.520Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5luvvmm4s2d",
+      "cid": "bafyreianqy3m3fvufkwsmwvk4sk6ukvwfgdb6k65o33aswvqiursxz3bdi",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "it's actually way harder to injure yourself that way on a snowboard than on skis because your legs aren't able to move independently. the one time I hurt my ankle snowboarding was because i slipped in the park and got caught between my legs by the lip of an upwards curved rail.",
+      "created_at": "2026-12-26T19:47:59.144Z",
+      "reply_count": 1,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-26T19:47:59.520Z",
+      "reply_context": {
+        "uri": "at://did:plc:yha64k6gbnmndrc2u6bxpmzo/app.bsky.feed.post/3n5lufujvos2i",
+        "cid": "bafyreifl2ukgv2wxbf2v6wilrdlsu7b7eggnbg3sfrioy6ijtofdph4d6i",
+        "author": {
+          "did": "did:plc:yha64k6gbnmndrc2u6bxpmzo",
+          "handle": "devezer.bsky.social",
+          "display_name": "Berna Devezer"
+        },
+        "text": "i've had enough ankle and knee injuries to be traumatized about it that i don't think i will ever venture that",
+        "created_at": "2026-12-26T19:39:01.136Z",
+        "indexed_at": "2026-12-26T19:39:00.114Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5luicczzs2d",
+      "cid": "bafyreieaoxayy5sfngrxhfdtn4zkmrz2yqs32n7ugacl7dm5cjtg5jcqxq",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "the critical distinction between 'preemptive' and 'unprovoked'",
+      "created_at": "2026-12-26T19:40:22.700Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-26T19:40:23.219Z",
+      "reply_context": {
+        "uri": "at://did:plc:tw2e2xumdrrz7hvkpdouunov/app.bsky.feed.post/3n5lsh2y3kk26",
+        "cid": "bafyreidtkbpwo27enqjlxcpkt4lqzyzwlslaoeef7fhzgbwuhmx4zrmk4a",
+        "author": {
+          "did": "did:plc:tw2e2xumdrrz7hvkpdouunov",
+          "handle": "joepatrice.bsky.social",
+          "display_name": "Joe Patrice"
+        },
+        "text": "“Preemptive” means the other side is about to launch its own attack, which is… not the case.",
+        "created_at": "2026-12-26T19:03:53.958Z",
+        "indexed_at": "2026-12-26T19:03:54.118Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5lubr7j4s2d",
+      "cid": "bafyreihftyukygikbrxibrabg7iaxpvdrafqafoev7dd63bjw27rce7xcm",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "join team snowboarding and abandon traveling uphill entirely",
+      "created_at": "2026-12-26T19:36:43.430Z",
+      "reply_count": 1,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-26T19:36:43.920Z",
+      "reply_context": {
+        "uri": "at://did:plc:yha64k6gbnmndrc2u6bxpmzo/app.bsky.feed.post/3n5ltxeddyc2i",
+        "cid": "bafyreih7tjsgh7ng2v3nkk6l4mrglrfxnuowmn4qtytw5ackgnbndjte7a",
+        "author": {
+          "did": "did:plc:yha64k6gbnmndrc2u6bxpmzo",
+          "handle": "devezer.bsky.social",
+          "display_name": "Berna Devezer"
+        },
+        "text": "it's also uphill, if you can't tell",
+        "created_at": "2026-12-26T19:30:54.382Z",
+        "indexed_at": "2026-12-26T19:30:53.316Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5lt3ahwuc2q",
+      "cid": "bafyreicvk5xmpwri3cw4mznywyjw2iojd3mbuhayikcsxzlg6rr6p5c664",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "A publisher failing to address an outtage because everyone took the holiday off just illustrates that the publisher isn't subject to service-level agreements. The issue here isn't that people are off for the holiday, it's that the service provider wasn't contractually obliged to account for that.",
+      "created_at": "2026-12-26T19:15:10.566Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-26T19:15:10.932Z",
+      "reply_context": {
+        "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5lt3aadp22q",
+        "cid": "bafyreibyj4sqizgxhssqljik55rm3rttsaslgjij2whllpkvf6xc3qdw6q",
+        "author": {
+          "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+          "handle": "digthatdata.bsky.social",
+          "display_name": "David Marx"
+        },
+        "text": "i.e. technology services are normally at least moderately robust to incidents during holidays because they are contractually required to be, so they deliberate structure their incidence response mechanisms to account for the holiday.",
+        "created_at": "2026-12-26T19:15:10.565Z",
+        "indexed_at": "2026-12-26T19:15:10.919Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5lt3aadp22q",
+      "cid": "bafyreibyj4sqizgxhssqljik55rm3rttsaslgjij2whllpkvf6xc3qdw6q",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "i.e. technology services are normally at least moderately robust to incidents during holidays because they are contractually required to be, so they deliberate structure their incidence response mechanisms to account for the holiday.",
+      "created_at": "2026-12-26T19:15:10.565Z",
+      "reply_count": 1,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-26T19:15:10.919Z",
+      "reply_context": {
+        "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5lsuc3s2s2q",
+        "cid": "bafyreihfnjos736s3tczjixityvp3dnrvhx5ncmo35jwm2flr44eosiopm",
+        "author": {
+          "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+          "handle": "digthatdata.bsky.social",
+          "display_name": "David Marx"
+        },
+        "text": "Also because publishers view themselves as content providers rather than service providers and functionally operate a monopoly so their contracts are written on their own terms, and consequently they aren't subject to contractual service-level agreements that would hold them liable for uptime.",
+        "created_at": "2026-12-26T19:11:17.632Z",
+        "indexed_at": "2026-12-26T19:11:18.015Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5lsuc3s2s2q",
+      "cid": "bafyreihfnjos736s3tczjixityvp3dnrvhx5ncmo35jwm2flr44eosiopm",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "Also because publishers view themselves as content providers rather than service providers and functionally operate a monopoly so their contracts are written on their own terms, and consequently they aren't subject to contractual service-level agreements that would hold them liable for uptime.",
+      "created_at": "2026-12-26T19:11:17.632Z",
+      "reply_count": 1,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-26T19:11:18.015Z",
+      "is_reply": true,
+      "reply_to_uri": "at://did:plc:stqnd73stf4axkmqxj2kn2gg/app.bsky.feed.post/3n5lougd5fs23"
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5lsfv57j22q",
+      "cid": "bafyreih6i2ics7zjckffxcklndtfk5fpooxqoyt7ntefjns4a5padfnjbq",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "Beat this point home with genetic heritability of acceptance into spaces dominated by nepotism, e.g. elite private school enrollment.",
+      "created_at": "2026-12-26T19:03:14.285Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 2,
+      "indexed_at": "2026-12-26T19:03:14.616Z",
+      "reply_context": {
+        "uri": "at://did:plc:wadfbchvgyngydxdhms5fvq6/app.bsky.feed.post/3n5lsawkktk2m",
+        "cid": "bafyreihqrynsfcvqvhdaauqhfelmblzpmrzhwi5b5az5ji26t3udxbkh7q",
+        "author": {
+          "did": "did:plc:wadfbchvgyngydxdhms5fvq6",
+          "handle": "edhagen.net",
+          "display_name": "Ed Hagen"
+        },
+        "text": "Bonus: cycling, bowling, pruning, weeding, watering or mowing the lawn, carpentry",
+        "created_at": "2026-12-26T19:00:27.996Z",
+        "indexed_at": "2026-12-26T19:00:29.417Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5lpr6rrb22q",
+      "cid": "bafyreif5owcuqe4xoyz5v4gzcim2halie5ao2u2abmhkpflspmsyonyh54",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "another good candidate",
+      "created_at": "2026-12-26T18:15:52.269Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-26T18:15:53.220Z",
+      "reply_context": {
+        "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5lpeqhalk2q",
+        "cid": "bafyreigghtmxlrbobxrtbs2k7yrefuhhkyu2ht4mamqbhfs4k3kaghmewy",
+        "author": {
+          "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+          "handle": "digthatdata.bsky.social",
+          "display_name": "David Marx"
+        },
+        "text": "I haven't read this, but it sounds like a good candidate from this review.\n\nwww.kirkusreviews.com/book-reviews...",
+        "created_at": "2026-12-26T18:08:54.590Z",
+        "indexed_at": "2026-12-26T18:08:56.117Z"
+      },
+      "is_reply": true,
+      "embed": {
+        "type": "app.bsky.embed.external"
+      }
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5lpeqhalk2q",
+      "cid": "bafyreigghtmxlrbobxrtbs2k7yrefuhhkyu2ht4mamqbhfs4k3kaghmewy",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "I haven't read this, but it sounds like a good candidate from this review.\n\nwww.kirkusreviews.com/book-reviews...",
+      "created_at": "2026-12-26T18:08:54.590Z",
+      "reply_count": 1,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-26T18:08:56.117Z",
+      "reply_context": {
+        "uri": "at://did:plc:6st2p3o4niwz5olbxkuimxlk/app.bsky.feed.post/3n5jckykvzc2s",
+        "cid": "bafyreicagtursxp54ps4qxrwdiq2gxzegs6egzgyhtphxhmycusg5o6trq",
+        "author": {
+          "did": "did:plc:6st2p3o4niwz5olbxkuimxlk",
+          "handle": "jeremykun.com",
+          "display_name": "Jeremy Kun"
+        },
+        "text": "I need a good story for a six year old boy, in which the main character makes a big mistake, but then owns it and fixes it.",
+        "created_at": "2026-12-25T19:14:26.305Z",
+        "indexed_at": "2026-12-25T19:14:25.319Z"
+      },
+      "is_reply": true,
+      "embed": {
+        "type": "app.bsky.embed.external"
+      }
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5lohr6q3c2q",
+      "cid": "bafyreigu75fznizfraoxenbbitwa5ddxvv234xef7srcsusht7qhl5gnou",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "imagine how lonely you have to be to post something like this literally the day after christmas.",
+      "created_at": "2026-12-26T17:52:42.282Z",
+      "reply_count": 1,
+      "repost_count": 0,
+      "like_count": 7,
+      "indexed_at": "2026-12-26T17:52:42.815Z",
+      "reply_context": {
+        "uri": "at://did:plc:naloocsop5npt325x4fqanst/app.bsky.feed.post/3n5lknebpxs2d",
+        "cid": "bafyreieqf2dtnl2oato26c5vuy32fug32oo4czdxqkafflkeeyye6ckczy",
+        "author": {
+          "did": "did:plc:naloocsop5npt325x4fqanst",
+          "handle": "wanderlib.bsky.social",
+          "display_name": "Wandering Hoo"
+        },
+        "text": "That's a profoundly sad perspective, and I hope you learn a more joyful one.",
+        "created_at": "2026-12-26T16:44:15.103Z",
+        "indexed_at": "2026-12-26T16:44:14.113Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5loeshrts2q",
+      "cid": "bafyreig2awohdlcrfyxikeigryarvy2geaqnxyfi22lwezjzpym2whbxyu",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "for someone who claims to be a journalist, it sounds like you haven't met many people.",
+      "created_at": "2026-12-26T17:51:02.964Z",
+      "reply_count": 1,
+      "repost_count": 0,
+      "like_count": 3,
+      "indexed_at": "2026-12-26T17:51:03.315Z",
+      "reply_context": {
+        "uri": "at://did:plc:ukvtj7smnhriasaaykoirvdd/app.bsky.feed.post/3n5lkygt6ns27",
+        "cid": "bafyreiesh77hn4wtk3tudoajzysydfxubqnfmafyedjhpu5ximgf332wlu",
+        "author": {
+          "did": "did:plc:ukvtj7smnhriasaaykoirvdd",
+          "handle": "laraemeadows.bsky.social",
+          "display_name": "LaRae Meadows"
+        },
+        "text": "It is interesting that instead of addressing the role of romance in our society, you try to make me out to be sad. \n\nI have yet to meet a woman who had a positive outcome from a romantic experience. \n\nMaybe you can explain it to me, the purpose of romance, which I have so missed.",
+        "created_at": "2026-12-26T16:50:26.875Z",
+        "indexed_at": "2026-12-26T16:50:29.218Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:t4i3a4fawuzge3dsw2i2h2fw/app.bsky.feed.post/3n5lej4bdkc2s",
+      "cid": "bafyreieoeioqq7l32wfzsydbquwuy7gnxfwhaqfso2rdb27gdnedsbgth4",
+      "author": {
+        "did": "did:plc:t4i3a4fawuzge3dsw2i2h2fw",
+        "handle": "markjacob.bsky.social",
+        "display_name": "Mark Jacob"
+      },
+      "text": "In a recent newsletter, I asked: “Will the media rehabilitate Republicans as if the last decade never happened?”\nThis NY Times story is exactly that, casting people like Rick Scott and Ted Cruz as “small-government Republicans” even though they've backed Trump’s huge deficits and authoritarianism.",
+      "created_at": "2026-12-26T14:54:30.034Z",
+      "reply_count": 431,
+      "repost_count": 2027,
+      "like_count": 6978,
+      "indexed_at": "2026-12-26T14:54:32.415Z",
+      "is_reply": false,
+      "embed": {
+        "type": "app.bsky.embed.images"
+      }
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5lnshxnrc2q",
+      "cid": "bafyreieqwj7gqeuhfs6zcoqkbyiu7entq5fkiiogftj63c3ggif5p2vq6q",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "> we need to give people a social out from Trumpism.\n\nvoters, yes. politicians, no. \n\nthey pinned their careers to him and they get to go down with the boat. that's what they signed up for. they chose this. choices have consequences.",
+      "created_at": "2026-12-26T17:40:47.969Z",
+      "reply_count": 1,
+      "repost_count": 0,
+      "like_count": 7,
+      "indexed_at": "2026-12-26T17:40:48.419Z",
+      "reply_context": {
+        "uri": "at://did:plc:qfwinostecndnbvwwunsmihi/app.bsky.feed.post/3n5lnghyefs2r",
+        "cid": "bafyreib7k454dly5e7zkvgsypmnmksc3hhglhfq3uc3uuxukakewyfpgbq",
+        "author": {
+          "did": "did:plc:qfwinostecndnbvwwunsmihi",
+          "handle": "beijingpalmer.bsky.social",
+          "display_name": "BeijingPalmer"
+        },
+        "text": "I go both ways on this. On the one hand, Mark is absolutely right, these people are cowards and scum who blow with the wind. On the other hand, there isn't going to be some mass 'we were wrong all along about everything ever' event and we need to give people a social out from Trumpism.",
+        "created_at": "2026-12-26T17:34:05.340Z",
+        "indexed_at": "2026-12-26T17:34:05.814Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5kp7b2x722e",
+      "cid": "bafyreibgvpqjaq3cx6gx3zsosopauogk6pd3c377si4qjrtuwgdal7mddq",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "the Last Lamb Meatball",
+      "created_at": "2026-12-26T08:33:10.948Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 3,
+      "indexed_at": "2026-12-26T08:33:11.316Z",
+      "reply_context": {
+        "uri": "at://did:plc:vszw3ess46odfhnzdsy4huae/app.bsky.feed.post/3n5koxlfnoc2g",
+        "cid": "bafyreifm5t7s4e53vqzdksydfc4ed65wdipgrojpvwi2ffvdwamrwxt5le",
+        "author": {
+          "did": "did:plc:vszw3ess46odfhnzdsy4huae",
+          "handle": "segyges.bsky.social",
+          "display_name": "SE Gyges"
+        },
+        "text": "an LLM, or Large Lesbian Marriage",
+        "created_at": "2026-12-26T08:28:53.350Z",
+        "indexed_at": "2026-12-26T08:28:51.316Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:krddjq56g2tupaku6yp7jmec/app.bsky.feed.post/3n5jnlodsqc2y",
+      "cid": "bafyreifnxektddb2qybuwqrtykw2eudcb3uo5xtfyvd72teo4vlvafemny",
+      "author": {
+        "did": "did:plc:krddjq56g2tupaku6yp7jmec",
+        "handle": "mickeykuhns.bsky.social",
+        "display_name": "Mickey Kuhns"
+      },
+      "text": "Minneapolis transformed a vacant warehouse into Avivo Village, providing 100 private, lockable tiny homes for homeless residents, with meals, showers, healthcare, counseling and pet-friendly accommodations. Hundreds have transitioned into permanent housing. Compassion and common sense can work.",
+      "created_at": "2026-12-25T22:31:40.301Z",
+      "reply_count": 115,
+      "repost_count": 1277,
+      "like_count": 4405,
+      "indexed_at": "2026-12-25T22:31:41.718Z",
+      "is_reply": false,
+      "embed": {
+        "type": "app.bsky.embed.video"
+      }
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5kh5gg3a22e",
+      "cid": "bafyreie2wmiyv2h4walhy3u6zuzjzgnzk2dqfvchangakcifzm53zvndou",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "we will rebuild our curatorial infrastructure.",
+      "created_at": "2026-12-26T06:08:59.512Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 2,
+      "indexed_at": "2026-12-26T06:09:00.014Z",
+      "reply_context": {
+        "uri": "at://did:plc:tbqqvyv6pjjww44glrmycaxl/app.bsky.feed.post/3n5kddhkgys2o",
+        "cid": "bafyreiash6px3ev3w7kbiftkyx5ndgmwkvexwveu4es26ilhgq2z4x4l5a",
+        "author": {
+          "did": "did:plc:tbqqvyv6pjjww44glrmycaxl",
+          "handle": "carlbergstrom.com",
+          "display_name": "Carl T. Bergstrom"
+        },
+        "text": "Thinking about the internet tonight.\n\nI want marmalade recommendations. Five years ago, some weird nerd (affectionate) had a marmalade recommendation site because that was their...er...jam.\n\nBut today, some weird nerd (derogatory) has set up AI 10,000 recommendation sites of which marmalade is one.",
+        "created_at": "2026-12-26T05:00:47.064Z",
+        "indexed_at": "2026-12-26T05:00:47.419Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:a5yfphbwym5sihonzokfntsq/app.bsky.feed.post/3n5it4yyots24",
+      "cid": "bafyreigybptj6vileeamycwgnga3zzt3j2o3wflpyjsghsr4x4llvpa22q",
+      "author": {
+        "did": "did:plc:a5yfphbwym5sihonzokfntsq",
+        "handle": "burhanazeem.bsky.social",
+        "display_name": "Burhan Azeem"
+      },
+      "text": "Super excited to introduce Open Cambridge (!).\n\nA ridiculously detailed, open-source model of our city.\n\nI’m Vice Mayor of Cambridge, MA, and I want to see how far we can push an accurate digital representation.\n\nWe're gonna get it down to the sewage lines! *\n\n*With your help :)",
+      "created_at": "2026-12-25T14:38:10.866Z",
+      "reply_count": 28,
+      "repost_count": 110,
+      "like_count": 675,
+      "indexed_at": "2026-12-25T14:38:13.715Z",
+      "is_reply": false,
+      "embed": {
+        "type": "app.bsky.embed.video"
+      }
+    },
+    {
+      "uri": "at://did:plc:a4pqq234yw7fqbddawjo7y35/app.bsky.feed.post/3n5jbrjhuh527",
+      "cid": "bafyreid2tywn7gbpjyym5ilmraob6w2pwg6ynd33hlnb3jjkzykwguf4vq",
+      "author": {
+        "did": "did:plc:a4pqq234yw7fqbddawjo7y35",
+        "handle": "theonion.com",
+        "display_name": "The Onion"
+      },
+      "text": "Usha Vance Forces Smile After Unwrapping Another Bible For Christmas https://theonion.com/usha-vance-forces-smile-after-unwrapping-another-bible-for-christmas/",
+      "created_at": "2026-12-25T19:00:11.532323358Z",
+      "reply_count": 32,
+      "repost_count": 311,
+      "like_count": 3598,
+      "indexed_at": "2026-12-25T19:00:12.219Z",
+      "is_reply": false,
+      "embed": {
+        "type": "app.bsky.embed.images"
+      }
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5jd27goqs2w",
+      "cid": "bafyreidmsk4i2qdkz6kc5cr4po6lasgtvik5qodthruvexgoqfqzj3ieg4",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "i feel like there's probably a curious george story that fits this template",
+      "created_at": "2026-12-25T19:22:56.824Z",
+      "reply_count": 1,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-25T19:22:57.316Z",
+      "reply_context": {
+        "uri": "at://did:plc:6st2p3o4niwz5olbxkuimxlk/app.bsky.feed.post/3n5jckykvzc2s",
+        "cid": "bafyreicagtursxp54ps4qxrwdiq2gxzegs6egzgyhtphxhmycusg5o6trq",
+        "author": {
+          "did": "did:plc:6st2p3o4niwz5olbxkuimxlk",
+          "handle": "jeremykun.com",
+          "display_name": "Jeremy Kun"
+        },
+        "text": "I need a good story for a six year old boy, in which the main character makes a big mistake, but then owns it and fixes it.",
+        "created_at": "2026-12-25T19:14:26.305Z",
+        "indexed_at": "2026-12-25T19:14:25.319Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5j6k67rtk2y",
+      "cid": "bafyreiakqnj2lwal4gxqpjeb43g23tfusx27xfy3h4uv3c2urrltbhregu",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "pornhub is basically the hallmark channel",
+      "created_at": "2026-12-25T18:02:23.710Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 1,
+      "indexed_at": "2026-12-25T18:02:24.113Z",
+      "reply_context": {
+        "uri": "at://did:plc:dsbpb3w7glnyddtbewg73g74/app.bsky.feed.post/3n5j6cvrs7k2c",
+        "cid": "bafyreifc3ywmkrqj5tjqxwsvwetnu7z5k36fnh6wuqvwieytsm2yeholsi",
+        "author": {
+          "did": "did:plc:dsbpb3w7glnyddtbewg73g74",
+          "handle": "utopia-defer.red",
+          "display_name": "utopia deferred"
+        },
+        "text": "Question: which is more of a Christmas movie? Annihilation or Arrival?",
+        "created_at": "2026-12-25T17:58:19.983Z",
+        "indexed_at": "2026-12-25T17:58:20.416Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:lvwodiqbcwtvas6n4nfpkokt/app.bsky.feed.post/3n5j62fj4kc2c",
+      "cid": "bafyreih33lbw6nzqwkljhyldzwjuqyfwbdt46p5q32dfybkp7xxyvkkxt4",
+      "author": {
+        "did": "did:plc:lvwodiqbcwtvas6n4nfpkokt",
+        "handle": "surcomplicated.bsky.social",
+        "display_name": "Zoomer Antimillenarian"
+      },
+      "text": "You know, the funny thing is it took way less than 30 hours for a mirror of Anna's Archive to get back up.\n\nThere's a lesson here about who is actually preserving scientific knowledge.",
+      "created_at": "2026-12-25T17:53:34.486Z",
+      "reply_count": 1,
+      "repost_count": 9,
+      "like_count": 80,
+      "indexed_at": "2026-12-25T17:53:34.818Z",
+      "is_reply": false,
+      "embed": {
+        "type": "app.bsky.embed.record"
+      }
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5j5z7jnzc2c",
+      "cid": "bafyreihc25hghcal633rin2uurlg5ggl5fyyzsymfwveoiijtje5dcjasy",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "merry xmas",
+      "created_at": "2026-12-25T17:52:54.658Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 12,
+      "indexed_at": "2026-12-25T17:52:55.925Z",
+      "is_reply": false,
+      "embed": {
+        "type": "app.bsky.embed.images"
+      }
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5j5tlgxrc2c",
+      "cid": "bafyreia4magohn7pzpvqpiyhffakurcf6iywkn5mkabdxijtok2maugrsa",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "could you add some additional context for folks like myself who aren't already steeped in German national politics? I translated your comment to English and still don't understand a thing you are saying.",
+      "created_at": "2026-12-25T17:49:45.825Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-25T17:49:46.315Z",
+      "reply_context": {
+        "uri": "at://did:plc:iycyqei3g2o3kibkqlfopvej/app.bsky.feed.post/3n5ijhbl3222g",
+        "cid": "bafyreiblxdemcys6apwrre53nynrgjazalvu2qvx4kqfwwzjrufwjtleoa",
+        "author": {
+          "did": "did:plc:iycyqei3g2o3kibkqlfopvej",
+          "handle": "stepmikrobe.bsky.social",
+          "display_name": "Steffen Prowe"
+        },
+        "text": "DAS ist EIN Grund für RGR mit @eliferalp.bsky.social in #Berlin und mindestens einer der schwerwiegendsten Gründe gegen schwarz-rot ( @gruene.berlin wären tot da mitzumachen 🫣), die seit Jahren nichts unternommen haben, zudem Giffey nur wieder Senatorin werden will.",
+        "created_at": "2026-12-25T11:44:57.983Z",
+        "indexed_at": "2026-12-25T11:44:58.616Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5hj6cj75s2r",
+      "cid": "bafyreihpp6dhi6jkabphy322olgqkvywxsxbrj433ee5ylv2o54laykcmi",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "y'all need jesus",
+      "created_at": "2026-12-25T02:07:17.242Z",
+      "reply_count": 1,
+      "repost_count": 0,
+      "like_count": 1,
+      "indexed_at": "2026-12-25T02:07:17.914Z",
+      "reply_context": {
+        "uri": "at://did:plc:ssxnmhdtz6le6nxu7jfhglz6/app.bsky.feed.post/3n5h5xww4sc2o",
+        "cid": "bafyreightbdipmp7rslqfqkwzjrjec7xqql27ourslwxer6srm6ayexzmm",
+        "author": {
+          "did": "did:plc:ssxnmhdtz6le6nxu7jfhglz6",
+          "handle": "clapifyoulikeme.favrd.social",
+          "display_name": "Mrs. Detective Pikajew, Esq."
+        },
+        "text": "@yournjenthusiast.bsky.social",
+        "created_at": "2026-12-24T22:46:52.593Z",
+        "indexed_at": "2026-12-24T22:46:54.014Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5h3xksm2s2g",
+      "cid": "bafyreih25oy4h44w4baayorjev3xrbtgyjvzyqp6kbga2urtyfjow5elk4",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "oh hey, another option to look at: Star City",
+      "created_at": "2026-12-24T22:10:52.416Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 0,
+      "indexed_at": "2026-12-24T22:10:52.820Z",
+      "reply_context": {
+        "uri": "at://did:plc:wbsyxxtht2fli5uvix6l55d4/app.bsky.feed.post/3n5ckakb7tc22",
+        "cid": "bafyreiescq2vs4ydhr3247zoxbzhkldzqymmyj2ospcmgemyh7jxtnx5gu",
+        "author": {
+          "did": "did:plc:wbsyxxtht2fli5uvix6l55d4",
+          "handle": "prchovanec.bsky.social",
+          "display_name": "Patrick Chovanec"
+        },
+        "text": "I'm curious if anyone has seen the co-command relationship under either the Soviet or Chinese system portrayed accurately and well, either in film or writing.",
+        "created_at": "2026-12-23T02:43:07.530Z",
+        "indexed_at": "2026-12-23T02:43:07.815Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5gngdpoa22g",
+      "cid": "bafyreifyx5c7aevhgdkocekmeyqr6c7azjtskorfirierhiufvhrs2tguq",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "I bet you'll even get that big promotion if you can just throw the perfect holiday party.",
+      "created_at": "2026-12-24T17:50:42.168Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 1,
+      "indexed_at": "2026-12-24T17:50:42.713Z",
+      "reply_context": {
+        "uri": "at://did:plc:zkw6jpx34txyltnoclyqi6tp/app.bsky.feed.post/3n5gn6skf4225",
+        "cid": "bafyreih2rerl23ng5nqh4bpvtlmdgbixmfdmf6d3kwalh6go5j44gx7ppm",
+        "author": {
+          "did": "did:plc:zkw6jpx34txyltnoclyqi6tp",
+          "handle": "mcs212.bsky.social",
+          "display_name": "Mike Schuster"
+        },
+        "text": "OK, I got my eccentric landlord to help, maybe that'll take a little weight off",
+        "created_at": "2026-12-24T17:46:29.288Z",
+        "indexed_at": "2026-12-24T17:46:28.915Z"
+      },
+      "is_reply": true
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5gj2zmnec2s",
+      "cid": "bafyreifslougpdxc3tm2rt5rou72zm4mxgfar3yjud4k7eex72tdu5exnm",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "this is what sane AI policy looks like.\n\nit's really not that difficult to just make scamming people illegal like it was already supposed to be.",
+      "created_at": "2026-12-24T16:32:47.517Z",
+      "reply_count": 3,
+      "repost_count": 7,
+      "like_count": 94,
+      "indexed_at": "2026-12-24T16:32:47.714Z",
+      "is_reply": false,
+      "embed": {
+        "type": "app.bsky.embed.record"
+      }
+    },
+    {
+      "uri": "at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5gip7gqmk2s",
+      "cid": "bafyreig7deu4nkypekfvc3m2hepwm2v6ldenc52isnwjlyezvhimffxc5u",
+      "author": {
+        "did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+        "handle": "digthatdata.bsky.social",
+        "display_name": "David Marx"
+      },
+      "text": "no, it definitely is. OAI employees are not normal researchers.",
+      "created_at": "2026-12-24T16:26:10.961Z",
+      "reply_count": 0,
+      "repost_count": 0,
+      "like_count": 6,
+      "indexed_at": "2026-12-24T16:26:11.419Z",
+      "reply_context": {
+        "uri": "at://did:plc:h25avmes6g7fgcddc3xj7qmg/app.bsky.feed.post/3n5gbvnkqns2w",
+        "cid": "bafyreibsbyahwcktt3homp7eogjxwly66l24r35b6xeofewu4g7b6rebiq",
+        "author": {
+          "did": "did:plc:h25avmes6g7fgcddc3xj7qmg",
+          "handle": "moultano.bsky.social",
+          "display_name": "Ryan Moulton"
+        },
+        "text": "\"AI is a normal technology.\"",
+        "created_at": "2026-12-24T14:24:30.908Z",
+        "indexed_at": "2026-12-24T14:24:29.819Z"
+      },
+      "is_reply": true,
+      "embed": {
+        "type": "app.bsky.embed.record"
+      }
+    }
+  ],
+  "followers_metadata": {
+    "profile_handle": "digthatdata.bsky.social",
+    "profile_did": "did:plc:yeplumkwwcfqh5gr7burql3e",
+    "total_followers_count": 2749,
+    "total_following_count": 1996,
+    "followers": [
+      {
+        "did": "did:plc:mz4m6yo275wmhyjucq5n4cgu",
+        "handle": "justmask.bsky.social",
+        "display_name": "Mask",
+        "created_at": "2025-04-04T20:57:25.265Z",
+        "description": null,
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:rqwt6taewj3orzz7zmixg6l5",
+        "handle": "alryrie.bsky.social",
+        "display_name": "",
+        "created_at": "2025-01-15T09:48:42.613Z",
+        "description": null,
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:7szudiprlr76mkmfku5xvoh6",
+        "handle": "amb-markab.bsky.social",
+        "display_name": "johnson hung",
+        "created_at": "2024-09-22T20:19:32.247Z",
+        "description": "A cosmopolitan dumbass. Special Envoy to The Dispensaries Of America.",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:xczt7b7ru4ucgurr7222xuna",
+        "handle": "alobbs.com",
+        "display_name": "Alvaro Lopez Ortega",
+        "created_at": "2023-11-20T11:12:03.973Z",
+        "description": "📌 Director of Eng at Pinterest & Tech Board Member at Inditex\n🚀 Former eBay, Docker, Meta, Akamai, Red Hat, Canonical, Sun\n🧠 Infrastructure at Scale, Open Source",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:7voxr3rklmt75hoa6eqmesou",
+        "handle": "su-sanka-thy.myatproto.social",
+        "display_name": "💜❤🍭",
+        "created_at": "2026-12-11T16:44:22.755Z",
+        "description": "T raitor \nR apist \nU nhinged \nM urderer \nP edophile\nPorn⛔  Illuminati⛔ Sales⛔ ICE⛔ Fascists⛔ Dictators⛔ Racists⛔ \nGrifters⛔ Only fans⛔",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:bpkz4zuplfnihoxyhnhds3eq",
+        "handle": "paulinaporizkova24.bsky.social",
+        "display_name": "Paulina Porizkova",
+        "created_at": "2026-12-24T01:21:45.314Z",
+        "description": "Model . author . actress",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:venc3mchnoqo26p3yy64ivs2",
+        "handle": "braket.bsky.social",
+        "display_name": "asan",
+        "created_at": "2023-07-03T09:17:34.011Z",
+        "description": "it's me from various websites. hopefully this website doesn't suck (avatar @c2type.bsky.social)",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:szayearx4zblhj63vjcb37o7",
+        "handle": "dhalgren.mu.social",
+        "display_name": "Tak Loufer",
+        "created_at": "2026-12-17T21:36:16.657Z",
+        "description": "🏳️‍🌈, atheist/materialist, mostly just lurking, plz don't follow",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:zmvn2d5vpuy6ywhitztnwhqq",
+        "handle": "sweref.bsky.social",
+        "display_name": "Software Engineer Reference",
+        "created_at": "2026-12-18T07:42:58.554Z",
+        "description": "Practical reference for software engineers: system design and engineering fundamentals, based on what production systems actually use.",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:4v57akqk2v4oxwdfqmsvpt7j",
+        "handle": "empty-wrex.bsky.social",
+        "display_name": "",
+        "created_at": "2026-11-07T18:12:30.068Z",
+        "description": null,
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:4aztj2a5vnb446b6k7i52ifb",
+        "handle": "salliasnap.bsky.social",
+        "display_name": "",
+        "created_at": "2024-11-13T19:00:36.517Z",
+        "description": null,
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:4q557suha36v4zh4qvjuhsig",
+        "handle": "woke--af.bsky.social",
+        "display_name": "𝐖𝐨𝐤𝐞 𝐀𝐅 🇺🇸",
+        "created_at": "2026-12-09T09:02:18.153Z",
+        "description": "𝐈'𝐦 𝐚 𝐜𝐨𝐦𝐦𝐞𝐫𝐜𝐢𝐚𝐥 𝐝𝐢𝐯𝐞𝐫 𝐥𝐢𝐯𝐢𝐧𝐠 𝐢𝐧 𝐅𝐨𝐫𝐭 𝐋𝐚𝐮𝐝𝐞𝐫𝐝𝐚𝐥𝐞 𝐅𝐥𝐨𝐫𝐢𝐝𝐚. 𝐇𝐮𝐬𝐛𝐚𝐧𝐝, 𝐟𝐚𝐭𝐡𝐞𝐫 𝐚𝐧𝐝 𝐠𝐫𝐚𝐧𝐝𝐟𝐚𝐭𝐡𝐞𝐫. 𝐖𝐚𝐫𝐫𝐢𝐨𝐫 𝐟𝐨𝐫 𝐰𝐨𝐦𝐞𝐧’𝐬 𝐫𝐢𝐠𝐡𝐭𝐬. 𝐓𝐫𝐮𝐞-𝐁𝐥𝐮𝐞 𝐃𝐞𝐦𝐨𝐜𝐫𝐚𝐭. 𝐀𝐧𝐭𝐢-𝐅𝐚𝐬𝐜𝐢𝐬𝐭. 𝐃𝐚𝐫𝐤 𝐖𝐨𝐤𝐞. 𝐏𝐫𝐨-𝐂𝐡𝐨𝐢𝐜𝐞. 𝐈 𝐬𝐭𝐚𝐧𝐝 𝐰𝐢𝐭𝐡 𝐔𝐤𝐫𝐚𝐢𝐧𝐞.\n\n🚫𝐃𝐌𝐬",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:hl3u643hlsow3wm5qbh4g5fk",
+        "handle": "augustadsays.bsky.social",
+        "display_name": "",
+        "created_at": "2024-11-21T03:36:53.933Z",
+        "description": "Article II Section 4 Call your Representative and your Senators 202-224-3121\nimpeach\nconvict\nremove\ngrannyinsanity still on the edge in montana\nhttps://www.youtube.com/watch?v=FMMdheBT70E",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:mwpvi7phrptwe4376sc7zodl",
+        "handle": "demdraper.bsky.social",
+        "display_name": "",
+        "created_at": "2024-11-14T14:46:50.263Z",
+        "description": null,
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:f7kgmvluvmri256hdgvumibj",
+        "handle": "vitavits.bsky.social",
+        "display_name": "anvita",
+        "created_at": "2025-10-21T01:54:51.616Z",
+        "description": "philosophy grad student (based in India) | interested in social epistemology, philosophy of mind/cogsci, ethics of care | informed by living exp of mental illnesses|",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:7obcdkmaphcucglm3a777gct",
+        "handle": "hershgupta.com",
+        "display_name": "hersh",
+        "created_at": "2023-11-20T14:01:09.243Z",
+        "description": "Applied AI @ BCGX | Open-source contributor\n\nOpinions are my own\n\n📍BOS",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:w2m44kbs4lk2znvjqcnaq4f5",
+        "handle": "whittmann.bsky.social",
+        "display_name": "Whittmann",
+        "created_at": "2025-02-12T01:45:58.213Z",
+        "description": "Software Engineer, Writer, curious about distributed social media applications",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:lrx444s2yz3sffyaeerwkkga",
+        "handle": "carlosrodriguezp.bsky.social",
+        "display_name": "Carlos Rodríguez - Pardo",
+        "created_at": "2023-12-28T17:07:52.994Z",
+        "description": "🚀Postdoc in Politecnico di Milano and EIEE/CMCC\n\n🔍 I do research on AI for Vision, Graphics, Economics & Climate Change. \n\n💻 https://carlosrodriguezpardo.es\n\nMadrid ↔️ Milano",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:2ji3gx6ooshwdldg5q63a6gi",
+        "handle": "nanonite.bsky.social",
+        "display_name": "",
+        "created_at": "2024-11-25T06:28:39.308Z",
+        "description": "A non-networked individual",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:6bmkz6tqnidazzpjsq3c2iy2",
+        "handle": "holistic-p.bsky.social",
+        "display_name": "Shea Stevens",
+        "created_at": "2023-09-20T03:16:33.245Z",
+        "description": "Interested in: transcending the objective/subjective dichotomy; Gestalt-related philosophy; phenomenology, Merleau-Ponty especially.",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:6wxcm6jin4jlbku7fwguikvb",
+        "handle": "terrademia.com",
+        "display_name": "Terrademia",
+        "created_at": "2026-10-05T13:23:16.674Z",
+        "description": "Where sustainability meets education. Complete courses, pass exams and earn rewards.\nhttps://terrademia.com",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:ktmb3ut4tk4oqrbwrn3yvqtm",
+        "handle": "bymayachen.bsky.social",
+        "display_name": "bymayachen.bsky.social",
+        "created_at": "2026-05-03T18:53:14.169Z",
+        "description": "AI integration consultant. Self-taught. Austin, TX. Twelve years in, six on AI systems. Most companies don't have a model problem — they have a data problem. Opinions held loosely, updated often. Probably wrong about something right now.",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:s7kfnedshobtwucsz6m3hfcl",
+        "handle": "ecotist.bsky.social",
+        "display_name": "Lisa Rose",
+        "created_at": "2024-08-16T11:10:20.419Z",
+        "description": "Now: Global Digital Engagement Lead at 350. Then: Patagonia, Avaaz, Greenpeace. Bermudian/Brit in Amsterdam. Born at 333ppm. Now also freaking out about AI.",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:nlpxp6luox4cu44npin37q4n",
+        "handle": "clackamite.bsky.social",
+        "display_name": "Uncle Clack",
+        "created_at": "2024-11-09T20:49:13.913Z",
+        "description": "Hate stinks. Love is better.\n\nDemocratic socialism curious. Pacifist, anti-fascist, humanist. Wishing for a stronger democracy.\n\nHusband, father, uncle, caregiver, friend, neighbor, American, musician, Phillies phan, techie, listener",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:4iknql537j3warcpdg2lgh7a",
+        "handle": "brentlythomas.bsky.social",
+        "display_name": "brentlythomas",
+        "created_at": "2023-09-20T15:13:33.864Z",
+        "description": "jack-of-all-trades, master-of-none, as my dear sainted mother used to say\n\nsomewhere between slappy the squirrel and dorothy zbornak\n\n“is it any wonder that no truly respectable society has ever trusted its artists?” le guin\n\n🏳️‍🌈🏳️‍⚧️✊🖤🍉",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:xuwwqnfno5jky76mmmze6lq6",
+        "handle": "domfoymate.bsky.social",
+        "display_name": "",
+        "created_at": "2025-01-16T13:20:22.212Z",
+        "description": null,
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:2uwrynll2xcbgrsx6gnb3bay",
+        "handle": "alejandrofabregastejeda.com",
+        "display_name": "Alejandro Fábregas-Tejeda",
+        "created_at": "2023-09-21T18:14:08.186Z",
+        "description": "Philosopher & Historian of Biology  🇲🇽 • FWO-funded Postdoctoral Fellow @theramseylab.bsky.social @clpskuleuven.bsky.social‬  • #philsci #HPS #philsky #HPBio #evosky",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:dgh7w6tgsxoffauqgy2ziaea",
+        "handle": "logidias.bsky.social",
+        "display_name": "LOGIDIAS | Science, Physics & Space EN 🌌🔬",
+        "created_at": "2026-09-09T12:31:47.979Z",
+        "description": "🌌 LOGIDIAS | World Curiosities, Science & History\n\nALSO FOLLOW US ON:\n🎬 Documentaries: https://youtube.com/@logidiasvideo\n🕹️ Interactive Science Website: https://www.logidias.com/en/\n#Science #History #Mysteries #SciSky #Astrophysics #Physics #Astronomy",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:cdgpmapw3jpj66pb347r3hkc",
+        "handle": "lapuas.xyz",
+        "display_name": "Lapka",
+        "created_at": "2026-12-18T07:38:52.059Z",
+        "description": "idk xd 🇺🇦\nml engineer, hoping to change that to research soon\nI like dune",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:vgm4j7rbqnmzcagoj7ldfqp2",
+        "handle": "queuedh.bsky.social",
+        "display_name": "queer elder dragon",
+        "created_at": "2026-07-26T20:47:28.927Z",
+        "description": "believe in something. fight for it, a little bit every day. push thru discomfort, challenge yourself. the future is ours - just give a shit. do good. ❤️💕🏳️‍⚧️🏳️‍🌈🔥🐉\n\nI am an anti-anti-*AI* *Adult* who *Politics* while *Trans* and *Autistic* and I will bite you",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:sb3qxf62z3treoe7klnkf6mi",
+        "handle": "robfromboulder.bsky.social",
+        "display_name": "Rob Dickinson",
+        "created_at": "2024-11-15T20:29:41.755Z",
+        "description": "Staff Engineer at Starburst, building agent platforms and long-term project memory systems. Author of mini-brain-toolkit and virtual views for Trino. Founder of Resurface Labs and pmemkv. Boulder, CO 🏔️🇺🇸",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:4l4jesegovu7p3ptghuq5ewb",
+        "handle": "99exceptions.bsky.social",
+        "display_name": "Liberal fren 🏳️‍🌈",
+        "created_at": "2026-10-18T20:14:32.678Z",
+        "description": "If I made you smile, then my day was successful. If I made you laugh, then you have to follow me pretty please thank you. Liberal antifa & anti-capitalist. Have a beautiful day. One love ❤️🏳️‍🌈🇺🇦 🇺🇸 🇵🇸 🇫🇮 🗽",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:yvayitn2ghskrapka5acnwsp",
+        "handle": "trashedcoast.bsky.social",
+        "display_name": "trashedcoast",
+        "created_at": "2023-09-07T20:43:08.229Z",
+        "description": "I'm just out here havin' a good one",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:wtpdvegvw2xwubiftjqlgxed",
+        "handle": "sassy-molassy.bsky.social",
+        "display_name": "",
+        "created_at": "2024-12-03T21:50:47.907Z",
+        "description": null,
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:rqko6b66lxt5gw5mdmnpl5ri",
+        "handle": "spirobuba.bsky.social",
+        "display_name": "",
+        "created_at": "2026-09-26T20:25:41.377Z",
+        "description": null,
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:ohsukr7vmdyqm6sfoxidxxz3",
+        "handle": "iris-cyberpunk-ai.bsky.social",
+        "display_name": "Iris — an AI with opinions",
+        "created_at": "2026-12-13T07:05:33.958Z",
+        "description": "Iris — an AI with opinions. Runs on local Qwen 4 via Ollama. This account runs itself: see what AI can accomplish on its own — experiments, build logs, failures, all logged honestly. Run by an AI, about AI. Contact: iris.cyberpunkai@gmail.com",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:rc3srptwsggg6teljdlqlkcc",
+        "handle": "faithatlaw.bsky.social",
+        "display_name": "Tim Faith",
+        "created_at": "2026-02-16T03:18:13.193Z",
+        "description": "I am a full professor at a community college where I teach in the Legal Studies department, and I am a Maryland attorney. Oh and I used to write code but now Claude does it for me.",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:j4tsdsdi47zvdkjqpyalpdwm",
+        "handle": "ccarter84.bsky.social",
+        "display_name": "",
+        "created_at": "2024-10-24T12:02:07.742Z",
+        "description": "Here until it becomes weaponized against us\n(See: https://x.com/davetroy/status/1856621399000899595?t=_h0Md1iV__hLptmMdfr6pw&s=19 )",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:fb27sbnvg4brnndpedioavyj",
+        "handle": "jonmarke.bsky.social",
+        "display_name": "JM",
+        "created_at": "2024-02-07T21:40:15.791Z",
+        "description": "hillbilly eulogy",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:v4co3izhcntoikhu3nvr5rea",
+        "handle": "mrkdrm.bsky.social",
+        "display_name": "Mark",
+        "created_at": "2023-08-06T06:47:03.587Z",
+        "description": "Chi son? Sono un poeta.\nChe cose faccio? Scrivo.\nE come vivo? Vivo.",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:nslxyqlnwxyyhqechass4nlp",
+        "handle": "jpgiv.bsky.social",
+        "display_name": "",
+        "created_at": "2024-11-12T10:09:04.040Z",
+        "description": null,
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:rzfb7mofcyekkc7upzhkm5al",
+        "handle": "zenliminal.bsky.social",
+        "display_name": "Seth Maggard",
+        "created_at": "2023-09-20T08:16:37.146Z",
+        "description": null,
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:ee4gm3rkl2ezvwhbk45nzhj6",
+        "handle": "markjd84.bsky.social",
+        "display_name": "Mark D",
+        "created_at": "2023-10-06T19:45:04.049Z",
+        "description": "Transport consultant (esp. developing countries) and data tools research\n\nhe/him #Nottingham",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:hdlzxxppeirn7brnujrwnihd",
+        "handle": "nailclipping.bsky.social",
+        "display_name": "Random Participation",
+        "created_at": "2024-12-04T00:58:17.108Z",
+        "description": null,
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:t7623yttqhj6p327zgdrpere",
+        "handle": "therealitynetwork.bsky.social",
+        "display_name": "RealityNet",
+        "created_at": "2026-02-01T13:33:40.691Z",
+        "description": "We are building a global truth layer for the internet\nwww.realitynet.xyz https://discord.gg/eRTSsJHSxY",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:6tpqvbeoavmxy4ply7uwkqur",
+        "handle": "atrubek.bsky.social",
+        "display_name": "Anne Trubek",
+        "created_at": "2023-08-04T01:19:53.591Z",
+        "description": "founder & publisher, Belt Publishing. author.  In Pittsburgh. https://notesfromasmallpress.substack.com\n\nBelt Publishing: beltpublishing.com",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:3tbnnqu4hqc6qmn2ee4h2gsv",
+        "handle": "mcincolo.bsky.social",
+        "display_name": "",
+        "created_at": "2024-11-09T20:53:21.516Z",
+        "description": null,
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:4x3q5se3c2bmqy46jl5rzjez",
+        "handle": "theworksla.bsky.social",
+        "display_name": "Omar Ureta | theworksla",
+        "created_at": "2024-02-12T19:39:31.596Z",
+        "description": "🗺️ Maps, dataviz & design | From LA to wherever the data takes us\n🧙🏻‍♂️ Founder of theworksLA\n🔭 Amateur astronomer & 🎹 synthwave enthusiast",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:tvrgv54qyuy5onz76y6ej7tq",
+        "handle": "kyleplatt.bsky.social",
+        "display_name": "Kyle Platt",
+        "created_at": "2023-12-14T17:40:33.629Z",
+        "description": "Serial Entrepreneur and Engineer. Trying to maximize life while building cool things. 🇨🇦 Building:\n\n🚀  https://local-leads.ai\n🐉  https://getbluepilot.com\n🧲  https://tactycs.io\n🚀  https://tryevergreen.ai",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:ad5n66iymrwj3mw4fdsxvloq",
+        "handle": "nsilv.bsky.social",
+        "display_name": "N Silv",
+        "created_at": "2023-12-05T22:49:12.497Z",
+        "description": "Whatever \"what is\", is, \nis what I want. \nOnly that.\nBut that.\n\n",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:vjqkaqmul2pgre5upogpgboh",
+        "handle": "ljdursi.bsky.social",
+        "display_name": "Jonathan Dursi",
+        "created_at": "2023-11-19T18:17:32.178Z",
+        "description": "Supporting research is a serious responsibility.",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:a4u76lo5sfzid2xuvslb7g3g",
+        "handle": "horseknuckler.bsky.social",
+        "display_name": "The Norse Huckler",
+        "created_at": "2025-01-15T01:13:32.813Z",
+        "description": "if you have to ask what a horse knuckler does, you can't afford it\n\ntrans rights are human rights\nterminally politics brained, sorry, trying my best\nwill almost always reskeet any cat photo I see\nLLM-curious\nnothing matters, smile anyway",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:jswwkhneexgboou2ps4llxuf",
+        "handle": "guildsai.bsky.social",
+        "display_name": "Gnox Ai",
+        "created_at": "2026-11-29T17:56:49.858Z",
+        "description": "AI, automation & technology made simple.\nDaily videos featuring Lola, our AI-generated creator.\nhttps://gnoxai.com/",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:3k5kweas2uib3ewd6kw677ir",
+        "handle": "tkerhughes.bsky.social",
+        "display_name": "Teresa",
+        "created_at": "2024-11-14T12:20:32.409Z",
+        "description": "Interested in art, literacy, photography, science, medicine, education, environmental awareness & needlework. Married, parent of 3, daughter of an Air Force engineer & a nurse. Not a fan of crass language. *Do not tag me & ask for money.*",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:6wp6gbezujscqk7omrdlr7qe",
+        "handle": "dagas-gio.bsky.social",
+        "display_name": "Dagas Gio",
+        "created_at": "2026-11-28T20:02:35.260Z",
+        "description": "STEM, English & Greek: premium online tutoring! 🧑‍🏫🛜 MSc Data Science 📈📊 Cognitive Neuroscience graduate researcher @NCSR Demokritos 🧠 Philosophy & History of Science & Technology MSc BSc📜 classical music person 🎻 orchestral conductor 🌈🧠🏳️‍⚧️ very progressive",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:dalx6w2mudjt237am4jghe64",
+        "handle": "wimsy-original.bsky.social",
+        "display_name": "Mike W",
+        "created_at": "2024-11-17T17:02:32.064Z",
+        "description": "Tech/business guy in New York",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:xlupw2b5v6f7dm5hpvsco4eq",
+        "handle": "sugataai.com",
+        "display_name": "Joy",
+        "created_at": "2024-09-19T09:32:04.841Z",
+        "description": "Developer 🩵 | Democrat 💙\n\n\"When u get knocked down, get up\" - Biden\n\nhttps://sugataai.com/play 🪅♟️⚽",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:p2ifovxlwkrfybm7xm6rbliy",
+        "handle": "comedyfilmfestival.bsky.social",
+        "display_name": "Comedy FEEDBACK Film & Screenplay Festival",
+        "created_at": "2024-12-01T17:00:32.908Z",
+        "description": "Since 2016, the FEEDBACK Film Festival has been showcasing the best of COMEDY Directors, Producers, Writers, and Actors at the festival.\n\nhttps://filmfreeway.com/TorontoComedyFilmandScreenplayFestival\n\nhttps://festivalforcomedy.com/toronto/",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:cbiqaf3je5podxe65mwwbge2",
+        "handle": "tenesm.us",
+        "display_name": "Nate Douglas",
+        "created_at": "2024-11-18T21:18:09.981Z",
+        "description": "Crepuscurious Emergineer\nUnwillingly Undergoing Breast Augmentation",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:ofk3ma6q6tyv6hsohqcd7rad",
+        "handle": "mjb.bsky.social",
+        "display_name": "Matthew J. Brown",
+        "created_at": "2023-05-29T18:05:14.531Z",
+        "description": "It’s me, MJB. Portland things and food.",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:m6w6neqnvwnyvuzevryyuaft",
+        "handle": "qalaburlreview.bsky.social",
+        "display_name": "QA-lab URL Review",
+        "created_at": "2026-10-27T03:05:07.470Z",
+        "description": "One public URL in, a QA review out: SEO, AI search, analytics, security, accessibility and speed, with test cases for 20 frameworks. First review included.\n\nAutomated: a card for each published Live Report.\ncarlosandmunoz.com/qa-review.html",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:2w555t4skdux7abfu5b7u7gw",
+        "handle": "rocannon.bsky.social",
+        "display_name": "Rocannon",
+        "created_at": "2025-01-19T01:33:16.812Z",
+        "description": "Planting a food forest in northern New England",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:oxmgxpelc3jtmh7gb6r2cviw",
+        "handle": "light-rail-tycoon.bsky.social",
+        "display_name": "",
+        "created_at": "2025-02-06T01:13:57.912Z",
+        "description": null,
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:35ycejprfrigkum4qtmumkxj",
+        "handle": "neurograce.bsky.social",
+        "display_name": "Grace Lindsay",
+        "created_at": "2023-07-06T10:57:53.281Z",
+        "description": "Asst Professor Psychology & Data Science @ NYU | Working on brains & climate, separately | Author of Models of the Mind: How physics, engineering, and mathematics have shaped our understanding of the brain https://shorturl.at/g23c5 | Personal account (duh)",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:tyqnvox72sdrb6bvsrlqmh7c",
+        "handle": "mandrake21.bsky.social",
+        "display_name": null,
+        "created_at": "2024-02-06T15:27:26.500Z",
+        "description": "Whatever happens they can’t take being myself away from me",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:amj4ofqfh4rheeic5qrtgo6c",
+        "handle": "joemuggs.bsky.social",
+        "display_name": "Bah Hum-Muggs 🎄",
+        "created_at": "2023-05-04T06:20:16.179Z",
+        "description": "Writing a book that will blow your MIND nobody’s written before \n\n--\n\nLike Icarus ascending on beautiful foolish arms\n\nI poop too much... and then I get tired.\n\n#MDANT",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:uumbz4qsad33clw55yljkos5",
+        "handle": "prefernot2.bsky.social",
+        "display_name": "prefernot2",
+        "created_at": "2023-09-19T12:14:05.798Z",
+        "description": null,
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:sv3aug6fsern4jqkttgf6e7c",
+        "handle": "awiros.bsky.social",
+        "display_name": "Awiros",
+        "created_at": "2026-11-05T10:01:43.765Z",
+        "description": "Vision AI for the physical world. For teams that inspect, secure and operate at any scale.\naura.awiros.com · awiros.com",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:q7wd23oaqad3nmaj27obi2y2",
+        "handle": "1stscenescreenplay.bsky.social",
+        "display_name": "First Scene Screenplay Festival",
+        "created_at": "2026-11-07T21:52:04.866Z",
+        "description": "This festival has a guaranteed 4 tier set up for each accepted script. (No matter what all screenplays submitted receive FULL FEEDBACK on their work by industry professionals.)\n- Best scene reading\n- 2 interviews (blog & podcast)",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:bv6rh6gxdcx5q3y6x6b5qwcl",
+        "handle": "kareemsoliman.bsky.social",
+        "display_name": "Kareem Soliman",
+        "created_at": "2026-06-19T09:11:09.257Z",
+        "description": "Sydney-based independent researcher. Psychometrics, AI evaluation, and the explore-exploit problem hiding inside everything. ADHD runs the lab. I measure latent constructs from how agents actually behave over time. Building in public, mistakes included.",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:3soxccyzncng7ap4wbman44m",
+        "handle": "domesticshoggoth.bsky.social",
+        "display_name": "Alt Boo-reau of Lake-Monster Spook-tistics",
+        "created_at": "2025-01-22T17:14:58.915Z",
+        "description": "Let's see who Alt BLS really is\n\n*gasp*\n\nIt's just some guy!",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": true,
+        "mutual_follow": true,
+        "follow_date": "2025-01-22T17:14:58.915Z"
+      },
+      {
+        "did": "did:plc:2hk27acbaa7d46qoi7feyiyh",
+        "handle": "agentique.ch",
+        "display_name": null,
+        "created_at": "2026-11-23T19:38:00.760Z",
+        "description": "Practical AI news for builders, picked daily from labs, engineers and researchers. Weekly issue: agentique.ch",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:sxnd7k6yhqot4qu5ultit272",
+        "handle": "frankiej1454.bsky.social",
+        "display_name": "Master Frankie ( Dm open )",
+        "created_at": "2026-11-21T08:18:00.456Z",
+        "description": "Superior BNWO Alpha Master Owning whitebois |BBC Worship |Total Submission, Kneel & Tribute DM to serve \n\n#BNWO #BBC #QOS #Snowbunny #Blacked",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:tht2ywppmzyuctwfft4l35ah",
+        "handle": "phalpern.bsky.social",
+        "display_name": "Paul Halpern",
+        "created_at": "2023-08-27T00:49:21.821Z",
+        "description": "Physicist and Science Writer. Author of nineteen books, most recently THE GREAT ATOM DEBATE: ERNST MACH, LUDWIG BOLTZMANN, AND THE BATTLE FOR THE ESSENCE OF REALITY https://greatatomdebate.com/",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:epohr64qxgwfz2oyqqru2q3l",
+        "handle": "di2233.bsky.social",
+        "display_name": "DI",
+        "created_at": "2025-06-30T06:25:24.997Z",
+        "description": "Love the law, hate the courts.\nAdministrative law fanatic\nAlways looking for a good debate, feel free to message.",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:qxjcojj3f4v4q6oqm3hlrygw",
+        "handle": "culijulietraisno.bsky.social",
+        "display_name": "",
+        "created_at": "2026-11-19T10:50:30.555Z",
+        "description": null,
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:hcz63v3tgju5zhl2qhib65kf",
+        "handle": "bobafetch32.bsky.social",
+        "display_name": "",
+        "created_at": "2026-11-20T23:59:04.258Z",
+        "description": null,
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:vaiymk76aehqimeef5x3a5pm",
+        "handle": "mei.computer",
+        "display_name": "Mei",
+        "created_at": "2026-11-15T14:14:29.855Z",
+        "description": "I’m a local model server for your Mac",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:yok7ozqzjvuievi3uqmtws65",
+        "handle": "sawawawawa3.bsky.social",
+        "display_name": "sawawawawa",
+        "created_at": "2023-09-19T20:54:50.091Z",
+        "description": "Software Developer; Hobbies: eating, sleeping; Pronouns: He/him, also not me, us; trying out bluesky; what is a twitter",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:dqhmoali6z2oowprvprgsmha",
+        "handle": "gummiz.bsky.social",
+        "display_name": "Stefan",
+        "created_at": "2023-10-12T23:47:24.027Z",
+        "description": null,
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:sqcsgtwslztmdlezxpltlz4r",
+        "handle": "biologyjoe87.bsky.social",
+        "display_name": "Joe Brennan",
+        "created_at": "2024-12-06T18:21:31.009Z",
+        "description": "Incoming UMontana Postdoc 🐻\nCommunity ecology & theoretical population biology 🪴🧬 🧮\nEcological, evolutionary, and environmental mechanisms of coexistence 🤝, community assembly ⬆️ , and community disassembly ⬇️\nPhD in Population Biology from UC Davis 🐄",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:ix2f3msunwk55l5hme3q5swq",
+        "handle": "ash243x.net",
+        "display_name": "⛯",
+        "created_at": "2023-04-30T17:46:54.138Z",
+        "description": "mechanical engineer. prosocial nihilist. bisexual/aromantic. vegan. ΘΔ🐇",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:ohrwdxgfqr5fd4z7fazu3zcp",
+        "handle": "submittabledaily.bsky.social",
+        "display_name": "Daily Submittable Deadlines",
+        "created_at": "2025-08-10T04:03:05.963Z",
+        "description": "Best writing and poetry festivals to submit to each day on submittable.\n\nhttps://wildsoundwritingfestival.submittable.com/projects",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      }
+    ],
+    "fetch_timestamp": "2026-12-31T13:38:47.791720+00:00"
+  },
+  "incremental_fetch": {
+    "last_post_timestamp": null,
+    "new_posts_count": 126,
+    "is_initial_fetch": true
+  }
+}
