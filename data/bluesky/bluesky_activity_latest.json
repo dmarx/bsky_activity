@@ -1,12 +1,12 @@
 {
-  "fetch_timestamp": "2026-12-31T13:38:57.616108+00:00",
+  "fetch_timestamp": "2026-12-31T22:56:29.865180+00:00",
   "profile_handle": "digthatdata.bsky.social",
   "posts": [],
   "followers_metadata": {
     "profile_handle": "digthatdata.bsky.social",
     "profile_did": "did:plc:yeplumkwwcfqh5gr7burql3e",
-    "total_followers_count": 2749,
-    "total_following_count": 1996,
+    "total_followers_count": 2747,
+    "total_following_count": 1997,
     "followers": [
       {
         "did": "did:plc:mz4m6yo275wmhyjucq5n4cgu",
@@ -37,7 +37,7 @@
       {
         "did": "did:plc:7szudiprlr76mkmfku5xvoh6",
         "handle": "amb-markab.bsky.social",
-        "display_name": "johnson hung",
+        "display_name": "sam one",
         "created_at": "2024-09-22T20:19:32.247Z",
         "description": "A cosmopolitan dumbass. Special Envoy to The Dispensaries Of America.",
         "followers_count": 0,
@@ -79,19 +79,6 @@
         "display_name": "Paulina Porizkova",
         "created_at": "2026-12-24T01:21:45.314Z",
         "description": "Model . author . actress",
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
-      },
-      {
-        "did": "did:plc:venc3mchnoqo26p3yy64ivs2",
-        "handle": "braket.bsky.social",
-        "display_name": "asan",
-        "created_at": "2023-07-03T09:17:34.011Z",
-        "description": "it's me from various websites. hopefully this website doesn't suck (avatar @c2type.bsky.social)",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -789,19 +776,6 @@
         "follow_date": null
       },
       {
-        "did": "did:plc:m6w6neqnvwnyvuzevryyuaft",
-        "handle": "qalaburlreview.bsky.social",
-        "display_name": "QA-lab URL Review",
-        "created_at": "2026-10-27T03:05:07.470Z",
-        "description": "One public URL in, a QA review out: SEO, AI search, analytics, security, accessibility and speed, with test cases for 20 frameworks. First review included.\n\nAutomated: a card for each published Live Report.\ncarlosandmunoz.com/qa-review.html",
-        "followers_count": 0,
-        "follows_count": 0,
-        "posts_count": 0,
-        "i_follow_them": false,
-        "mutual_follow": false,
-        "follow_date": null
-      },
-      {
         "did": "did:plc:2w555t4skdux7abfu5b7u7gw",
         "handle": "rocannon.bsky.social",
         "display_name": "Rocannon",
@@ -1086,12 +1060,25 @@
         "i_follow_them": false,
         "mutual_follow": false,
         "follow_date": null
+      },
+      {
+        "did": "did:plc:rgshqkl4gqmfh5wx7jdrpcdl",
+        "handle": "hchadlane.bsky.social",
+        "display_name": "H. Chad Lane",
+        "created_at": "2023-06-19T21:20:18.513Z",
+        "description": "Professor of Educational Psychology & Computer Science\nUniversity of Illinois, Urbana-Champaign\n\nhchadlane.net  |  invite.illinois.edu  |  whimc.org",
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
       }
     ],
-    "fetch_timestamp": "2026-12-31T13:38:59.799771+00:00"
+    "fetch_timestamp": "2026-12-31T22:56:30.727104+00:00"
   },
   "incremental_fetch": {
-    "last_post_timestamp": "2026-12-31T05:31:18.352000+00:00",
+    "last_post_timestamp": "2026-12-31T19:05:08.151000+00:00",
     "new_posts_count": 0,
     "is_initial_fetch": false
   }
