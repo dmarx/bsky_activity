@@ -1,12 +1,12 @@
 {
-  "fetch_timestamp": "2027-01-01T14:08:03.080595+00:00",
+  "fetch_timestamp": "2027-01-01T22:59:27.628726+00:00",
   "profile_handle": "digthatdata.bsky.social",
   "posts": [],
   "followers_metadata": {
     "profile_handle": "digthatdata.bsky.social",
     "profile_did": "did:plc:yeplumkwwcfqh5gr7burql3e",
-    "total_followers_count": 2748,
-    "total_following_count": 1997,
+    "total_followers_count": 2749,
+    "total_following_count": 1998,
     "followers": [
       {
         "did": "did:plc:mz4m6yo275wmhyjucq5n4cgu",
@@ -14,6 +14,19 @@
         "display_name": "Mask",
         "created_at": "2025-04-04T20:57:25.265Z",
         "description": null,
+        "followers_count": 0,
+        "follows_count": 0,
+        "posts_count": 0,
+        "i_follow_them": false,
+        "mutual_follow": false,
+        "follow_date": null
+      },
+      {
+        "did": "did:plc:i7kgxm5a3rt4a7lbya2tetql",
+        "handle": "avisghosh.bsky.social",
+        "display_name": "Avishek",
+        "created_at": "2026-02-03T13:59:49.790Z",
+        "description": "I am a self taught artist,living in kolkata india .. I am born in 1991 , here I will post my every days works .",
         "followers_count": 0,
         "follows_count": 0,
         "posts_count": 0,
@@ -1075,10 +1088,10 @@
         "follow_date": null
       }
     ],
-    "fetch_timestamp": "2027-01-01T14:08:03.426405+00:00"
+    "fetch_timestamp": "2027-01-01T22:59:28.178953+00:00"
   },
   "incremental_fetch": {
-    "last_post_timestamp": "2027-01-01T08:47:00.537000+00:00",
+    "last_post_timestamp": "2027-01-01T18:21:32.586000+00:00",
     "new_posts_count": 0,
     "is_initial_fetch": false
   }
